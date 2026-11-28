@@ -128,4 +128,19 @@ today's sources and update it.
 **News tie-breaker.** When two news topics are equally solid and new, choose the one more people are
 likely to search for (benefit payments, CPP/OAS, TFSA/RRSP limits and deadlines usually draw the most).
 
+**Everyday money topics (public awareness).** The owners want guides and timely news pieces on everyday
+personal-finance questions as well as tax: buying a home, mortgages, saving accounts, budgeting, credit and
+debt. Popular social-media "money rules" (for example "a house should cost 3 times your income") are a good
+starting point, but always give the Canadian rules from official sources (FCAC, CMHC, OSFI, CRA, gov.bc.ca)
+instead. Label any shorthand as our own (not an official name), and make any table of figures a clearly
+labelled illustration with its assumptions listed. Never give personalised investment advice.
+
 **Guide backlog** (ordered by estimated search demand, highest first):
+- TFSA vs RRSP vs FHSA: which account to use first (contribution room, over-contribution penalties, withdrawals)
+- Renewing your mortgage: what to check and your rights (FCAC), including switching lenders without the stress test
+- Credit scores and credit reports in Canada: how to check yours for free and improve it (FCAC)
+- Renting vs buying a home in Metro Vancouver: the full costs to compare (FCAC, CMHC, B.C. property transfer tax)
+- Budgeting and emergency funds: a simple Canadian plan (FCAC budget planner), with any rule of thumb labelled as one
+- Paying down debt: credit cards, lines of credit and consumer proposals explained (FCAC, Office of the Superintendent of Bankruptcy)
+- Secondary suites and rental units in B.C.: income tax, GST and available incentives
+- Buying or leasing a vehicle for your business: CCA limits, interest and lease limits, logbooks (CRA)
