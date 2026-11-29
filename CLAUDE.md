@@ -145,8 +145,6 @@ instead. Label any shorthand as our own (not an official name), and make any tab
 labelled illustration with its assumptions listed. Never give personalised investment advice.
 
 **Guide backlog** (ordered by estimated search demand, highest first):
-- TFSA vs RRSP vs FHSA: which account to use first (contribution room, over-contribution penalties, withdrawals)
-- Renewing your mortgage: what to check and your rights (FCAC), including switching lenders without the stress test
 - Credit scores and credit reports in Canada: how to check yours for free and improve it (FCAC)
 - Renting vs buying a home in Metro Vancouver: the full costs to compare (FCAC, CMHC, B.C. property transfer tax)
 - Budgeting and emergency funds: a simple Canadian plan (FCAC budget planner), with any rule of thumb labelled as one
