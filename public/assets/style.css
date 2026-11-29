@@ -71,7 +71,7 @@ p { margin: 0; }
 .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
 .brand-tag { font-size: 12px; font-weight: 500; color: var(--ink-3); letter-spacing: 0.01em; margin-top: 2px; }
 .brand-tag b { color: var(--accent); font-weight: 700; }
-.nav { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 24px; font-size: 15px; font-weight: 500; }
+.nav { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 20px; font-size: 15px; font-weight: 500; }
 .nav a { color: var(--ink); text-decoration: none; padding: 6px 0; }
 .nav a:hover { color: var(--accent); }
 .nav a[aria-current="page"] { color: var(--accent); box-shadow: inset 0 -2px 0 var(--accent); }
@@ -484,3 +484,4 @@ td:first-child { font-weight: 600; white-space: nowrap; }
 .course-banner .more { margin-top: 8px; font-weight: 700; color: var(--accent); }
 .course-banner-wrap { padding: 24px 0 0; }
 .course-banner-wrap + .guide-group { padding-top: 24px; }
+@media (max-width: 1300px) and (min-width: 641px) { .nav { gap: 6px 16px; } }

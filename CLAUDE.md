@@ -144,14 +144,37 @@ starting point, but always give the Canadian rules from official sources (FCAC, 
 instead. Label any shorthand as our own (not an official name), and make any table of figures a clearly
 labelled illustration with its assumptions listed. Never give personalised investment advice.
 
+**Guide backlog** (ordered by estimated search demand, highest first):
+- Credit scores and credit reports in Canada: how to check yours for free and improve it (FCAC)
+- Renting vs buying a home in Metro Vancouver: the full costs to compare (FCAC, CMHC, B.C. property transfer tax)
+- Budgeting and emergency funds: a simple Canadian plan (FCAC budget planner), with any rule of thumb labelled as one
+- Paying down debt: credit cards, lines of credit and consumer proposals explained (FCAC, Office of the Superintendent of Bankruptcy)
+- Secondary suites and rental units in B.C.: income tax, GST and available incentives
+- Buying or leasing a vehicle for your business: CCA limits, interest and lease limits, logbooks (CRA)
+
+## Courses (the "Courses" tab)
+
+The owners want a Courses tab for practical, step-by-step knowledge. A course is a numbered series of guides. Each
+course has a lesson plan in `content/courses/<course-slug>.json` (format in the docstring of `tools/build_courses.py`):
+numbers, fixed slugs, titles and levels. `build_guides.py` generates `/courses/` (all courses) and
+`/courses/<course-slug>.html` (published lessons linked, the rest "Coming soon"). Each lesson is a normal guide JSON in
+`content/guides/` with `"series": "<course-slug>"`, `"lesson": <n>`, the slug from the lesson plan and `topic`
+"<Course name> · Lesson <n>". Lessons are published at `/guides/<slug>.html`, get previous/next navigation, and are
+listed on their course page instead of the Guides list. Links to planned lessons that aren't published yet are shown as
+plain text until they are, so drafts can link every lesson by its fixed slug. To add a future course, add a lesson plan
+file (only when the owners ask for one) and a line about its rules and schedule below.
+
 **Learn to invest course (owners' request, November 2026).** A numbered series of guides on the stock market and
-investing in Canada, from beginner to advanced, including tax, benefits of each account and reporting. The lesson
-plan (numbers, titles, levels) is `content/learn-to-invest.json`; the course page `/guides/learn-to-invest.html` is
-generated from it and shows unpublished lessons as "Coming soon". Each lesson is a normal guide JSON with
-`"series": "learn-to-invest"`, `"lesson": <n>` and `topic` "Learn to invest · Lesson <n>"; the build adds previous/next
-links. Publish lessons in order (the lowest unpublished number), and only edit the lesson plan to fix or add a topic.
+investing in Canada, from beginner to advanced, including tax, benefits of each account and reporting. Lesson plan:
+`content/courses/learn-to-invest.json`; course page `/courses/learn-to-invest.html`. Publish lessons in order (the
+lowest unpublished number), and only edit the lesson plan to fix or add a topic.
+- **Drafts.** Drafts of Lessons 2-19, written and source-checked on November 29, 2026 (the owners have read them as a
+  Word file), are in `content/course-drafts/learn-to-invest/lesson-NN.json`. When a lesson is due, start from its draft:
+  re-check every figure, date, limit and rule against sources read that day, update or remove anything that changed
+  (for example a new year's limits, a proposal that became law), set `updated` and `published` to that day, save it as
+  `content/guides/<slug>.json` and delete the draft in the same commit. Drafts are never built or published as they are.
 - **Alternate days.** If the most recently published guide (by `published` date) is a lesson, the next daily guide comes
-  from the guide backlog below; otherwise it is the next lesson. When either list is empty, use the other.
+  from the guide backlog (in the Guides section); otherwise it is the next lesson. When either list is empty, use the other.
 - **Content rules.** General education only: never recommend specific stocks, funds, ETFs, brokers or products, never
   predict markets, and never present past returns as future returns. Use made-up companies ("Maple Bakery Inc.") and
   round numbers, clearly labelled as illustrations, computed with code. Explain the risks of every product or strategy.
@@ -166,14 +189,6 @@ links. Publish lessons in order (the lowest unpublished number), and only edit t
   holdings, frequent trading, corporate investing), say so honestly in the body and mention that this is where personal
   help is worth it. Teach the topic fully: never hold back the key information to force a call. Calcitax is not a
   registered investment adviser or dealer, so offer tax, accounting and reporting help, never investment picks.
-
-**Guide backlog** (ordered by estimated search demand, highest first):
-- Credit scores and credit reports in Canada: how to check yours for free and improve it (FCAC)
-- Renting vs buying a home in Metro Vancouver: the full costs to compare (FCAC, CMHC, B.C. property transfer tax)
-- Budgeting and emergency funds: a simple Canadian plan (FCAC budget planner), with any rule of thumb labelled as one
-- Paying down debt: credit cards, lines of credit and consumer proposals explained (FCAC, Office of the Superintendent of Bankruptcy)
-- Secondary suites and rental units in B.C.: income tax, GST and available incentives
-- Buying or leasing a vehicle for your business: CCA limits, interest and lease limits, logbooks (CRA)
 
 ## Weekly infographic (Sundays)
 

@@ -1,0 +1,113 @@
+{
+  "slug": "risk-return-diversification-investing-basics",
+  "title": "Risk, return and diversification: why higher returns come with higher risk",
+  "seo_title": "Investment Risk, Return and Diversification Explained (Canada)",
+  "description": "Lesson 3 of Learn to invest: the risk-return trade-off, inflation, time horizon, risk tolerance, diversification and what advisers must ask you (KYC).",
+  "topic": "Learn to invest · Lesson 3",
+  "audience": "individuals",
+  "series": "learn-to-invest",
+  "lesson": 3,
+  "updated": "2026-11-29",
+  "published": "2026-11-29",
+  "lead": "Every investment involves a trade-off: the chance of a higher return comes with a bigger chance of losing money along the way. This lesson explains what risk and return really mean, the main kinds of risk (including the quiet one, inflation), how your time horizon and comfort with losses shape your choices, how spreading your money out helps, and what a registered adviser must ask you before recommending anything. It is general education, not advice on what to buy.",
+  "figures_for": "",
+  "key_points": [
+    "Higher potential returns come with higher risk. No investment is completely risk-free.",
+    "Inflation is a risk too: money that earns less than inflation buys less over time.",
+    "Your time horizon matters. Money needed within a few years usually belongs in lower-risk, easy-to-cash investments.",
+    "Risk tolerance is how much loss you can stomach; risk capacity is how much you can afford. Your risk profile combines both.",
+    "Diversification spreads money across many investments so one failure can't sink you, but it can't stop the whole market falling.",
+    "Registered advisers must learn about you (know your client) and recommend only what is suitable for you."
+  ],
+  "sections": [
+    {
+      "id": "what-risk-and-return-mean",
+      "heading": "What risk and return mean",
+      "html": "<p><strong>Return</strong> is what an investment earns for you: interest, dividends, and any rise in price. It is usually shown as a percentage of what you put in. If you invest $1,000 and end up with $1,050 a year later, your return is 5%.</p>\n<p><strong>Risk</strong> is the chance that things turn out worse than you expected. That can mean losing some or all of your money, or simply not earning enough to reach your goal.</p>\n<p>A common way to measure risk is <strong>volatility</strong>: how much an investment's price or returns swing up and down. The more it swings, the more likely it is to lose money in any given year. The Fund Facts and ETF Facts documents described in <a href=\"/guides/investment-types-stocks-bonds-gics-mutual-funds-etfs.html\">Lesson 2</a> give each fund a risk rating from low to high, based on how much its returns have varied in the past. That rating is useful, but it looks backward. Past swings don't tell you what will happen next.</p>"
+    },
+    {
+      "id": "risk-return-trade-off",
+      "heading": "The risk-return trade-off",
+      "html": "<p>In general, the higher an investment's possible return, the higher its risk. Investors expect to be paid more for taking a bigger chance. That is why:</p>\n<ul>\n<li>cash, savings accounts, GICs and treasury bills (short-term government loans) are low risk but usually pay the least,</li>\n<li>bonds usually sit in the middle, and</li>\n<li>stocks and stock funds have the highest growth potential but can fall sharply.</li>\n</ul>\n<p>Two things follow from this. First, no investment is truly risk-free. Even very safe ones carry some risk, such as inflation. Second, taking too <em>little</em> risk is also a problem. If you need your savings to grow by about 6% a year to meet a goal but hold only investments paying about 3%, you will likely fall short.</p>\n<div class=\"callout\"><p><strong>Warning sign:</strong> anyone who promises high returns with little or no risk is either mistaken or trying to mislead you. That combination doesn't exist. Lesson 17 explains how to spot investment fraud.</p></div>"
+    },
+    {
+      "id": "types-of-risk",
+      "heading": "The main kinds of investment risk",
+      "html": "<ul>\n<li><strong>Market risk:</strong> events that push down a whole market, not just one company. This includes falling share prices, rising interest rates (which usually push bond prices down), and currency changes.</li>\n<li><strong>Concentration risk:</strong> losing a lot because too much of your money is in one investment, one industry or one region.</li>\n<li><strong>Credit risk:</strong> a bond issuer can't pay the interest or repay the loan.</li>\n<li><strong>Currency risk:</strong> if you own foreign investments and the foreign currency weakens against the Canadian dollar, your holdings are worth less in Canadian dollars.</li>\n<li><strong>Liquidity risk:</strong> you can't sell when you want, or you have to accept a lower price. Some private investments can't be sold at all.</li>\n<li><strong>Inflation risk:</strong> rising prices eat away at what your money can buy (see the next section).</li>\n<li><strong>Horizon risk:</strong> something unexpected, such as losing your job, forces you to sell long-term investments early, possibly when prices are down.</li>\n<li><strong>Longevity risk:</strong> outliving your savings in retirement.</li>\n</ul>"
+    },
+    {
+      "id": "inflation",
+      "heading": "Inflation: the quiet risk",
+      "html": "<p><strong>Inflation</strong> is the rate at which prices rise over time. In Canada it is measured by the <strong>consumer price index (CPI)</strong>, which tracks the cost of a basket of everyday goods and services. The Bank of Canada aims to keep inflation at 2%, the middle of a 1% to 3% target range.</p>\n<p>Inflation matters most for cash and interest-paying investments, because their dollar amounts don't grow on their own. What counts is your <strong>real return</strong>: your return after inflation, and after tax if the money is in a regular account.</p>\n<h3>A worked example (an illustration with made-up numbers)</h3>\n<ul>\n<li><strong>Cash in a drawer:</strong> if prices rise by 2% a year, $10,000 kept as cash for 20 years would buy only about what $6,730 buys today.</li>\n<li><strong>A GIC in a regular account:</strong> say a GIC pays 3% a year, inflation is 2%, and, as an assumption for this example, 30% of the interest goes to income tax. After tax you keep about 2.1%. After inflation, your real return is roughly 0.1% a year: your money barely keeps up.</li>\n<li><strong>The same GIC in a TFSA:</strong> there is no tax on the interest, so your real return is about 1% a year.</li>\n</ul>\n<p>Your actual tax rate depends on your income. Lesson 8 explains how interest, dividends and capital gains are taxed, and our guide to <a href=\"/guides/rrsp-tfsa-fhsa.html\">RRSPs, TFSAs and FHSAs</a> explains how those accounts shelter investment income.</p>"
+    },
+    {
+      "id": "time-horizon",
+      "heading": "Your time horizon",
+      "html": "<p>Your <strong>time horizon</strong> is how long you plan to keep your money invested before you need it. It is one of the biggest factors in how much risk makes sense. Investor-education sites commonly group goals like this:</p>\n<table>\n<thead><tr><th>Time horizon</th><th>Example goals</th><th>Investments often suggested</th></tr></thead>\n<tbody>\n<tr><td><strong>Short:</strong> less than 5 years</td><td>A car, a trip, a renovation</td><td>Lower-risk and easy to cash: high-interest savings, GICs, money market funds</td></tr>\n<tr><td><strong>Medium:</strong> 5 to 10 years</td><td>A child's education, a home down payment</td><td>A mix with more growth potential and moderate risk: bonds, some stocks or stock funds</td></tr>\n<tr><td><strong>Long:</strong> more than 10 years</td><td>Retirement</td><td>Room for a larger share of higher-risk investments such as stocks and stock funds</td></tr>\n</tbody>\n</table>\n<p>Why does time help? Over a longer period you have more chance to wait out a fall in prices instead of being forced to sell at a low point. But a long horizon does not make a risky investment safe, and nobody can promise that prices will recover within your timeline. If you will need the money on a fixed date, such as a home purchase, it makes sense to move toward lower-risk investments as that date gets closer.</p>\n<p>Some accounts are built around a horizon. For example, a first home savings account is for a home purchase and an RESP is for a child's education; see our <a href=\"/guides/resp-education-savings-grants-guide.html\">guide to RESPs and education grants</a>.</p>"
+    },
+    {
+      "id": "risk-tolerance-capacity",
+      "heading": "Risk tolerance and risk capacity",
+      "html": "<p>Two different questions decide how much risk is right for you:</p>\n<ul>\n<li><strong>Risk tolerance</strong> is the emotional side: how much loss you can live with without panicking or losing sleep. If your investments keep you up at night, they may be too risky for you.</li>\n<li><strong>Risk capacity</strong> is the financial side: whether you would still be okay if you lost more than expected. It depends on your savings and on your <strong>human capital</strong>, meaning your ability to earn income from work in future.</li>\n</ul>\n<p>Together these make up your <strong>risk profile</strong>. A person with a high capacity but a low tolerance still has a low overall profile, because the investment has to be one they can stick with.</p>\n<p>A useful question advisers ask: <em>if your investments dropped 20%, what would you do?</em></p>\n<h3>A worked example (an illustration with made-up numbers)</h3>\n<p>Say $10,000 falls 20% to $8,000. To get back to $10,000, it now needs to gain $2,000, which is a 25% rise from $8,000. A 50% fall needs a 100% rise just to break even. This is why selling in a panic after a fall can lock in a loss, and why money you can't afford to see drop belongs in lower-risk investments.</p>\n<p>In a regular (taxable) account, selling at a loss creates a <strong>capital loss</strong>, which can reduce tax on capital gains. The rules have traps; our article on <a href=\"/news/tax-loss-selling-december-30-2026-deadline-november-2026.html\">tax-loss selling before December 30, 2026</a> explains them.</p>"
+    },
+    {
+      "id": "diversification",
+      "heading": "Diversification: don't put all your eggs in one basket",
+      "html": "<p><strong>Diversification</strong> means spreading your money across many investments so that one bad result can't sink you. Different investments tend to behave differently when conditions change, so their ups and downs partly cancel out. You can diversify:</p>\n<ul>\n<li><strong>across asset classes:</strong> cash, bonds (fixed income) and stocks (equities),</li>\n<li><strong>within an asset class:</strong> many companies instead of one or two,</li>\n<li><strong>across industries:</strong> for example, not only banks or only energy companies, and</li>\n<li><strong>across countries:</strong> Canada and other markets (which brings currency risk and extra tax reporting).</li>\n</ul>\n<p>Deciding how much to put in each asset class is called <strong>asset allocation</strong>. Your mix largely decides your portfolio's risk and expected return. Lesson 19 explains how to build and rebalance a long-term mix.</p>\n<h3>A worked example (an illustration with made-up companies)</h3>\n<p>Raj has $10,000. If he puts it all into the made-up \"Maple Bakery Inc.\" and the company fails, he loses all $10,000. If instead he puts $1,000 into each of 10 different companies and one fails while the others stay flat, he still has $9,000.</p>\n<p>Diversification has limits. It protects you from one company or industry doing badly, but it can't protect you when the whole market falls. Funds and ETFs (see <a href=\"/guides/investment-types-stocks-bonds-gics-mutual-funds-etfs.html\">Lesson 2</a>) are a common way to diversify with a small amount, but owning several funds that hold the same companies is not real diversification. Check what is inside.</p>"
+    },
+    {
+      "id": "kyc-suitability",
+      "heading": "Know your client and suitability: what an adviser must do",
+      "html": "<p>If you invest through a registered adviser, securities rules set out what they must do before recommending anything:</p>\n<ul>\n<li><strong>Know your client (KYC):</strong> the adviser must gather information about you, including your goals, income and net worth, investment experience, time horizon and willingness to accept risk. They must explain why they need it and how it will be used.</li>\n<li><strong>Know your product:</strong> the adviser must understand the investments their firm offers before recommending them.</li>\n<li><strong>Suitability:</strong> any recommendation must suit your needs and situation, and be explained fairly, including its benefits, risks, key features, costs and fees.</li>\n<li><strong>Your interests first:</strong> registered advisers must put your interests first and tell you about conflicts of interest, for example if they earn more on one product than another.</li>\n</ul>\n<p>Answer the KYC questions honestly, keep a copy, and tell your adviser when your life changes (a new job, a baby, retirement). An out-of-date profile can lead to unsuitable advice.</p>\n<div class=\"callout\"><p><strong>Investing on your own?</strong> Some online trading platforms don't make a suitability assessment for you at all. They carry out your orders, and choosing what is suitable is up to you. Review your own risk profile at least once a year and after big life changes.</p></div>"
+    },
+    {
+      "id": "common-mistakes-checklist",
+      "heading": "Common mistakes and a checklist",
+      "html": "<p>Common mistakes:</p>\n<ul>\n<li>Chasing the investment that went up most last year without asking how much it could fall.</li>\n<li>Keeping long-term savings in cash for years and losing ground to inflation.</li>\n<li>Investing money needed in the next year or two in stocks.</li>\n<li>Owning lots of investments that all hold the same few companies or one industry.</li>\n<li>Overstating your risk tolerance on a KYC form, then selling in a panic after a fall.</li>\n<li>Forgetting that tax reduces your real return in a regular account.</li>\n</ul>\n<p>Checklist:</p>\n<ul>\n<li>Write down each goal, how much you need and when.</li>\n<li>Match each goal to a time horizon: short, medium or long.</li>\n<li>Ask yourself honestly how you would react to a 20% drop.</li>\n<li>Keep an emergency fund in safe, easy-to-reach savings before taking market risk.</li>\n<li>Spread money across asset classes, companies, industries and countries.</li>\n<li>Look at returns after inflation, fees and tax, not just the headline number.</li>\n<li>Keep your KYC information up to date with your adviser.</li>\n</ul>\n<p>Fees reduce your real return too. <a href=\"/guides/investment-fees-mer-commissions-cost-over-time.html\">Lesson 4: investment fees</a> shows how much. See every lesson on the <a href=\"/courses/learn-to-invest.html\">Learn to invest course page</a>.</p>"
+    }
+  ],
+  "cta_heading": "Want your real, after-tax return to be as high as it can be?",
+  "cta_text": "Risk and return are only half the picture: tax decides how much you keep. In a free consultation we can help you work out which accounts to use for short- and long-term goals, how interest, dividends and capital gains are taxed in your situation, and how to use capital losses correctly. We offer tax and accounting help, not investment picks.",
+  "sources": [
+    {
+      "title": "Why does risk matter in investing? (Ontario Securities Commission, GetSmarterAboutMoney.ca)",
+      "url": "https://www.getsmarteraboutmoney.ca/learning-path/understanding-risk/why-does-risk-matter-in-investing/"
+    },
+    {
+      "title": "What is an investment time horizon? (Ontario Securities Commission, GetSmarterAboutMoney.ca)",
+      "url": "https://www.getsmarteraboutmoney.ca/learning-path/understanding-risk/what-is-an-investment-time-horizon/"
+    },
+    {
+      "title": "How does the risk-return relationship affect investing? (Ontario Securities Commission, GetSmarterAboutMoney.ca)",
+      "url": "https://www.getsmarteraboutmoney.ca/learning-path/understanding-risk/what-is-risk-tolerance-in-investing/"
+    },
+    {
+      "title": "Choosing your asset mix as an investor (Ontario Securities Commission, GetSmarterAboutMoney.ca)",
+      "url": "https://www.getsmarteraboutmoney.ca/learning-path/building-your-investing-strategy/choosing-your-asset-mix-as-an-investor/"
+    },
+    {
+      "title": "Understanding Fund Facts (Ontario Securities Commission, GetSmarterAboutMoney.ca)",
+      "url": "https://www.getsmarteraboutmoney.ca/learning-path/mutual-funds-segregated-funds/understanding-fund-facts/"
+    },
+    {
+      "title": "Service expectations of financial advisors (Ontario Securities Commission, GetSmarterAboutMoney.ca)",
+      "url": "https://www.getsmarteraboutmoney.ca/learning-path/working-with-an-advisor/service-expectations-of-financial-advisors/"
+    },
+    {
+      "title": "Investor guide: managing your investments (BCSC InvestRight, May 2025)",
+      "url": "https://www.investright.org/wp-content/uploads/2025/05/Investor-Guide-updated-May-2025-FINAL.pdf"
+    },
+    {
+      "title": "Types of fees (Canadian Securities Administrators)",
+      "url": "https://www.securities-administrators.ca/investor-tools/understanding-your-investments/types-of-fees/"
+    },
+    {
+      "title": "Inflation (Bank of Canada)",
+      "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/inflation/"
+    },
+    {
+      "title": "Line 12100: Interest and other investment income (Canada Revenue Agency)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html"
+    }
+  ]
+}

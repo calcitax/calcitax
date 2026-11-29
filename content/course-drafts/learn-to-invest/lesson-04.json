@@ -1,0 +1,108 @@
+{
+  "slug": "investment-fees-mer-commissions-cost-over-time",
+  "title": "Investment fees: what MERs, commissions and advice fees cost you over time",
+  "seo_title": "Investment Fees in Canada: MER, Commissions and Trailer Fees",
+  "description": "Lesson 4 of Learn to invest: MERs, trading commissions, advice fees and trailing commissions, with a 25-year example of how fees add up.",
+  "topic": "Learn to invest · Lesson 4",
+  "audience": "individuals",
+  "series": "learn-to-invest",
+  "lesson": 4,
+  "updated": "2026-11-29",
+  "published": "2026-11-29",
+  "lead": "Fees are one of the few parts of investing you can control. A difference of one or two percentage points a year sounds small, but over decades it can add up to tens of thousands of dollars. This lesson explains the main fees Canadian investors pay (fund fees, trading costs and advice fees), shows with a worked example how a fee difference grows over 25 years, explains where to find what you are paying, and covers which fees can be deducted at tax time. It is general education, not advice on what to buy.",
+  "figures_for": "2026",
+  "key_points": [
+    "A fund's management expense ratio (MER) is taken out every year, whether the fund does well or badly.",
+    "Trading costs include commissions, the bid-ask spread and currency conversion fees.",
+    "Advice is paid for through trailing commissions inside a fund's MER, a separate account fee, or a fee for service.",
+    "Deferred sales charges and trailing commissions at order-execution-only (do-it-yourself) dealers have been banned since June 1, 2022.",
+    "In our made-up example, $25,000 grows to about $101,000 with 0.25% in yearly fees but about $67,000 with 2%, over 25 years.",
+    "From the 2026 year, annual cost reports must also show fund expenses in dollars, so you can see your total cost."
+  ],
+  "sections": [
+    {
+      "id": "why-fees-matter",
+      "heading": "Why fees matter so much",
+      "html": "<p>When an investment earns money, fees come off the top. When it loses money, the fees are still charged. That is why fees matter more than they first appear: they are almost certain, while returns are not.</p>\n<p>Fees also <strong>compound</strong>. Compounding means you earn returns on your past returns, so your money grows faster over time. Every dollar paid in fees is a dollar that no longer grows for you, along with everything it would have earned in later years.</p>\n<p>Fees are not bad in themselves. Good advice, a well-run fund or a convenient service can be worth paying for. The goal is to know what you pay, what you get for it, and whether it is worth it to you.</p>"
+    },
+    {
+      "id": "fund-fees",
+      "heading": "Fund fees: MER, TER and sales charges",
+      "html": "<p>Mutual funds and ETFs (explained in <a href=\"/guides/investment-types-stocks-bonds-gics-mutual-funds-etfs.html\">Lesson 2</a>) charge fees inside the fund. You don't get a bill: the fees are taken from the fund's assets, so the return you see is already after them.</p>\n<ul>\n<li><strong>Management expense ratio (MER):</strong> the fund's yearly costs, shown as a percentage of the fund's value. It includes the <strong>management fee</strong> (paid to the company that runs the fund), operating costs such as legal and accounting fees, and any trailing commission (see below). For example, a fund with $100 million in assets and $1.5 million in yearly costs has an MER of 1.5%. Mutual fund MERs range from under 1% to more than 3%. ETF MERs are usually lower than those of mutual funds of the same kind, and index ETFs usually cost less than actively managed ones.</li>\n<li><strong>Trading expense ratio (TER):</strong> the cost of the fund's own buying and selling, which is not included in the MER. The MER plus the TER is called the <strong>fund expense ratio (FER)</strong>.</li>\n<li><strong>Sales charges:</strong> some mutual funds charge a <strong>front-end load</strong> when you buy, of up to 5% of what you invest, and it can be negotiated. <strong>No-load</strong> funds have no charge to buy or sell, but still have an MER.</li>\n<li><strong>Short-term trading fees:</strong> some funds charge you if you sell within a set period, such as 30 or 90 days.</li>\n</ul>\n<div class=\"callout\"><p><strong>Older deferred sales charge funds.</strong> <strong>Deferred sales charge (DSC)</strong> funds charged you a fee when you sold, which shrank the longer you held them. New DSC sales have been banned since June 1, 2022. If you bought DSC units before then, the old fee schedule still applies, which can last up to seven years, so check before you sell.</p></div>"
+    },
+    {
+      "id": "trading-costs",
+      "heading": "Trading costs: commissions, spreads and currency",
+      "html": "<p>When you buy or sell stocks, bonds or ETFs through a dealer, you may pay:</p>\n<ul>\n<li><strong>Commissions:</strong> a charge for each trade. It varies by firm and account type. Discount brokers usually charge a basic amount per trade, sometimes with extra charges based on how much you trade or the size of your account. Commissions matter most if you trade often or invest small amounts at a time.</li>\n<li><strong>The bid-ask spread:</strong> the gap between the price buyers will pay and sellers will accept (see Lesson 1). It isn't a fee on your statement, but you lose it every time you buy at the higher price and later sell at the lower one.</li>\n<li><strong>Currency conversion:</strong> buying U.S. shares with Canadian dollars usually means converting money, and the firm may charge a currency conversion fee.</li>\n<li><strong>Account fees:</strong> some firms charge maintenance, trustee (for registered plans), inactivity or paper-statement fees.</li>\n</ul>\n<p>Lesson 5 explains how to compare brokerage accounts and robo-advisors. Lesson 11 covers U.S. shares, currency and withholding tax.</p>"
+    },
+    {
+      "id": "advice-fees",
+      "heading": "Paying for advice: trailers, account fees and fee-for-service",
+      "html": "<p>If you work with an adviser, you pay for their advice in one of three main ways. Ask which one applies to you.</p>\n<ul>\n<li><strong>Trailing commissions (trailer fees):</strong> the fund company pays your adviser's firm a yearly fee for as long as you hold the fund. It typically ranges from 0.25% to 1.5% of your investment's value each year. You don't see it as a separate charge because it comes out of the management fee, which is part of the MER. Regulators warn that higher trailers can tempt advisers to recommend one fund over another.</li>\n<li><strong>Fee-based accounts:</strong> instead of commissions, you pay the firm a single advisory fee, typically negotiated at between 1% and 2% of your account value per year. You still pay the MERs of any funds you hold in the account.</li>\n<li><strong>Fee-for-service:</strong> a fee-only adviser charges a set rate, such as an hourly fee or a flat fee, and collects no commissions.</li>\n</ul>\n<h3>A worked example (an illustration with made-up numbers)</h3>\n<p>Say you hold $25,000 in a mutual fund with an MER of 2%, and the trailing commission built into it is 1%. About $500 a year comes out of the fund for costs, and about $250 of that goes to your adviser's firm. You don't write a cheque, but you pay it all the same.</p>\n<div class=\"callout\"><p><strong>Do-it-yourself accounts shouldn't pay trailers.</strong> Since June 1, 2022, <strong>order-execution-only</strong> dealers (discount brokers that only carry out your trades and give no advice) can no longer accept trailing commissions. If you hold a mutual fund in a DIY account and think you are still paying a trailer, contact your discount broker or the fund company.</p></div>\n<p>Never pay an adviser directly. Payments should always go to the firm.</p>"
+    },
+    {
+      "id": "fees-over-25-years",
+      "heading": "Worked example: how a fee difference grows over 25 years",
+      "html": "<p>This example is an <strong>illustration only</strong>. It uses a made-up return and fee levels to show how fees compound. It is not a forecast, and real returns go up and down from year to year.</p>\n<p><strong>Assumptions:</strong></p>\n<ul>\n<li>You invest $25,000 once and add nothing more.</li>\n<li>Before fees, the investment earns a steady, made-up 6% a year. Real returns are never steady and can be negative.</li>\n<li>Total yearly fees of 0.25%, 1% or 2% are taken off that return (so 2% in fees leaves 4%).</li>\n<li>No tax, as if the money were in a TFSA. Figures are rounded to the nearest dollar.</li>\n</ul>\n<table>\n<thead><tr><th>After</th><th>No fees (for comparison)</th><th>0.25% fees</th><th>1% fees</th><th>2% fees</th></tr></thead>\n<tbody>\n<tr><td>5 years</td><td>$33,456</td><td>$33,063</td><td>$31,907</td><td>$30,416</td></tr>\n<tr><td>10 years</td><td>$44,771</td><td>$43,726</td><td>$40,722</td><td>$37,006</td></tr>\n<tr><td>15 years</td><td>$59,914</td><td>$57,829</td><td>$51,973</td><td>$45,024</td></tr>\n<tr><td>20 years</td><td>$80,178</td><td>$76,480</td><td>$66,332</td><td>$54,778</td></tr>\n<tr><td>25 years</td><td>$107,297</td><td>$101,146</td><td>$84,659</td><td>$66,646</td></tr>\n</tbody>\n</table>\n<p>What the table shows:</p>\n<ul>\n<li>In year one, the gap is small: 2% of $25,000 is $500, compared with $62.50 at 0.25%.</li>\n<li>After 25 years, the 0.25% investment is worth about $34,500 more than the 2% one. That is about 34% less money at the higher fee, from the same $25,000 and the same made-up return.</li>\n<li>Compared with no fees at all, 2% a year costs about $40,651 over 25 years in this example, and 1% costs about $22,638.</li>\n</ul>\n<p>A higher fee is only worth it if what you get for it (advice, planning, discipline in bad markets, or better results after fees) is worth more to you than the difference. No one can promise that a higher-fee fund will earn more to make up for it.</p>"
+    },
+    {
+      "id": "where-to-find-fees",
+      "heading": "Where to find what you are paying",
+      "html": "<ul>\n<li><strong>Before you buy a fund:</strong> the Fund Facts or ETF Facts document lists the MER (which includes any trailing commission), the TER and any sales charges.</li>\n<li><strong>Before each trade:</strong> an adviser must tell you the charges for any purchase or sale.</li>\n<li><strong>Every year:</strong> your firm must send an annual <strong>report on charges and compensation</strong>, showing in dollars what you paid the firm and what third parties (such as fund companies) paid it. You also get an annual <strong>investment performance report</strong> showing your returns.</li>\n</ul>\n<p><strong>New for 2026: total cost reporting.</strong> Rule changes that took effect on January 1, 2026 add fund costs to the annual report. For the year ending December 31, 2026, the report must show each fund's expense ratio (MER plus TER) as a percentage and the total fund expenses you paid in dollars, plus any direct fund charges such as redemption fees. The first of these reports should arrive in early 2027. When yours comes, compare the dollar total with what you thought you were paying.</p>"
+    },
+    {
+      "id": "fees-and-tax",
+      "heading": "Fees and tax: what you can and can't deduct",
+      "html": "<p>Some investment costs can lower your tax bill, but only in a regular (non-registered) account, and only some kinds:</p>\n<ul>\n<li><strong>Can generally be deducted</strong> as carrying charges on line 22100 of your return: fees to manage or look after your investments, and fees for certain investment advice. Fees for services to an RRSP, RRIF, TFSA or FHSA can't be deducted.</li>\n<li><strong>Can't be deducted, but still count:</strong> commissions you pay to buy or sell shares. Instead, they are used when you work out your capital gain or loss. Lesson 9 explains how, using your \"adjusted cost base\".</li>\n<li><strong>Not a separate item:</strong> a fund's MER is taken inside the fund, so it is already reflected in your returns and slips.</li>\n</ul>\n<p>For example (made-up numbers): if you pay a fee-based account fee of $1,500 a year on a non-registered account, you may be able to deduct it. If the same fee is charged on your RRSP or TFSA, you can't. When one fee covers both kinds of accounts, splitting it correctly takes care, and this is where personal help is often worth it. Our guide to <a href=\"/guides/often-missed-tax-credits.html\">often-missed tax credits and deductions</a> covers other claims people miss, and if you have retired, our guide to <a href=\"/guides/retirement-income-oas-cpp-rrif-pension-splitting.html\">retirement income and RRIFs</a> explains how withdrawals are taxed.</p>"
+    },
+    {
+      "id": "common-mistakes-checklist",
+      "heading": "Common mistakes and a checklist",
+      "html": "<p>Common mistakes:</p>\n<ul>\n<li>Thinking a fund is \"free\" because no fee shows on the statement. The MER is always there.</li>\n<li>Comparing funds by past returns alone, without checking the MER and TER.</li>\n<li>Selling older DSC fund units without checking whether a redemption fee still applies.</li>\n<li>Trading often in small amounts, so commissions and spreads eat a large share of any gain.</li>\n<li>Forgetting to deduct eligible account fees on a non-registered account, or wrongly deducting fees on a TFSA or RRSP.</li>\n<li>Not keeping trade confirmations, so commissions are missing from your cost records.</li>\n</ul>\n<p>Checklist:</p>\n<ul>\n<li>List every fund you hold and its MER and TER, from the Fund Facts or ETF Facts.</li>\n<li>Ask your adviser how they are paid: trailers, an account fee or fee-for-service.</li>\n<li>Ask about commissions, account fees, transfer fees and currency conversion costs.</li>\n<li>Read your annual charges and compensation report, including the new total cost figures for 2026.</li>\n<li>Keep records of every fee and commission for tax time.</li>\n</ul>\n<p>Previous: <a href=\"/guides/risk-return-diversification-investing-basics.html\">Lesson 3: risk, return and diversification</a>. Next up is Lesson 5: how to start investing in Canada. See every lesson on the <a href=\"/courses/learn-to-invest.html\">Learn to invest course page</a>.</p>"
+    }
+  ],
+  "cta_heading": "Paying investment fees? Make sure the tax side is right",
+  "cta_text": "Fees affect your tax as well as your returns. In a free consultation we can check which of your account and advice fees are deductible as carrying charges, make sure commissions are in your adjusted cost base, and help you read your 2026 cost reports. We don't sell investments or recommend specific funds or products.",
+  "sources": [
+    {
+      "title": "Mutual fund fees (Ontario Securities Commission, GetSmarterAboutMoney.ca)",
+      "url": "https://www.getsmarteraboutmoney.ca/learning-path/mutual-funds-segregated-funds/mutual-fund-fees/"
+    },
+    {
+      "title": "Deferred sales charges (DSC) and order-execution-only (OEO) trailer bans explained (Ontario Securities Commission, GetSmarterAboutMoney.ca)",
+      "url": "https://www.getsmarteraboutmoney.ca/learning-path/mutual-funds-segregated-funds/deferred-sales-charges-dsc-and-order-execution-only-oeo-trailer-bans-explained/"
+    },
+    {
+      "title": "What is total cost reporting and how will it work? (Ontario Securities Commission, GetSmarterAboutMoney.ca)",
+      "url": "https://www.getsmarteraboutmoney.ca/learning-path/rules-and-regulations/what-is-total-cost-reporting-and-how-it-will-work/"
+    },
+    {
+      "title": "How exchange-traded funds (ETFs) work (Ontario Securities Commission, GetSmarterAboutMoney.ca)",
+      "url": "https://www.getsmarteraboutmoney.ca/learning-path/etfs/how-exchange-traded-funds-etfs-work/"
+    },
+    {
+      "title": "Understanding Fund Facts (Ontario Securities Commission, GetSmarterAboutMoney.ca)",
+      "url": "https://www.getsmarteraboutmoney.ca/learning-path/mutual-funds-segregated-funds/understanding-fund-facts/"
+    },
+    {
+      "title": "Mutual fund fees explained (BCSC InvestRight)",
+      "url": "https://www.investright.org/news-and-insights/investing-articles/mutual-fund-fees-explained-2/"
+    },
+    {
+      "title": "Investor guide: managing your investments (BCSC InvestRight, May 2025)",
+      "url": "https://www.investright.org/wp-content/uploads/2025/05/Investor-Guide-updated-May-2025-FINAL.pdf"
+    },
+    {
+      "title": "Types of fees (Canadian Securities Administrators)",
+      "url": "https://www.securities-administrators.ca/investor-tools/understanding-your-investments/types-of-fees/"
+    },
+    {
+      "title": "Fees and costs (Canadian Investment Regulatory Organization)",
+      "url": "https://www.ciro.ca/office-investor/investing-basics/fees-and-costs"
+    },
+    {
+      "title": "Line 22100: Carrying charges, interest expenses and other expenses (Canada Revenue Agency)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22100-carrying-charges-interest-expenses.html"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "slug": "investment-tax-slips-t5-t3-t5008-schedule-3",
+  "title": "Investment tax slips and reporting: T5, T3, T5008 and Schedule 3",
+  "seo_title": "T5, T3 and T5008 Slips and Schedule 3 Explained: Reporting Investment Income in Canada",
+  "description": "Lesson 10 of Learn to invest: what T5, T3, T5008 and T5013 slips show, where each amount goes on your return and Schedule 3, deadlines and records.",
+  "topic": "Learn to invest · Lesson 10",
+  "audience": "individuals",
+  "series": "learn-to-invest",
+  "lesson": 10,
+  "updated": "2026-11-29",
+  "published": "2026-11-29",
+  "lead": "Each spring, investors with regular (non-registered) accounts get a pile of slips with box numbers that can be hard to follow. This lesson explains what the main investment slips show, where each amount goes on your tax return, when the slips should arrive, and why the CRA notices when something is missing. It builds on Lesson 8 (how investment income is taxed) and Lesson 9 (cost base and losses).",
+  "figures_for": "2026",
+  "key_points": [
+    "A T5 reports interest and dividends, a T3 reports income from a trust such as a mutual fund or ETF, and a T5008 reports sales of securities. Partnerships use the T5013.",
+    "Interest goes on line 12100, the taxable amount of Canadian dividends on line 12000, and capital gains on Schedule 3, with the taxable part on line 12700.",
+    "The T5008 shows what you sold for, but the cost it shows may not be your adjusted cost base. Working that out is your job.",
+    "T5 and T5008 slips are due by the last day of February. T3 slips are due within 90 days of the trust's year-end, so they usually come by the end of March. Wait for all your slips before filing.",
+    "The CRA compares slips from banks and brokers with your return. You must report income even if no slip arrives, and keep records for at least six years."
+  ],
+  "sections": [
+    {
+      "id": "why-slips",
+      "heading": "Why you get investment slips",
+      "html": "<p>Banks, brokers, fund companies and other payers must report certain investment income to the CRA each year. They send one copy of each <strong>information slip</strong> to the CRA and one to you. You use your copy to fill in your return. The CRA uses its copy to check your return.</p>\n<p>You normally get slips only for <strong>regular, taxable accounts</strong>. Income earned inside a TFSA, RRSP, FHSA or RESP isn't reported on these slips while it stays in the plan. Withdrawals from some plans, such as an RRSP, come on different slips, which this lesson doesn't cover.</p>\n<p>The line numbers below are those on the 2025 return, the latest one the CRA has published. The CRA rarely renumbers lines, but check the 2026 form when it comes out.</p>"
+    },
+    {
+      "id": "t5",
+      "heading": "The T5: interest and dividends",
+      "html": "<p>The <strong>T5 Statement of Investment Income</strong> comes from banks, companies and brokers. A payer doesn't have to issue one if the total paid to you for the year is under $50, but you must still report that income. The boxes you are most likely to see:</p>\n<ul>\n<li><strong>Box 13, interest from Canadian sources:</strong> goes on line 12100.</li>\n<li><strong>Box 24, actual amount of eligible dividends:</strong> what you actually received. Not entered on your return.</li>\n<li><strong>Box 25, taxable amount of eligible dividends:</strong> box 24 grossed up by 38%. Goes on line 12000.</li>\n<li><strong>Box 26, dividend tax credit for eligible dividends:</strong> 15.0198% of box 25. Goes toward line 40425.</li>\n<li><strong>Boxes 10, 11 and 12:</strong> the same three amounts for non-eligible dividends (a 15% gross-up and a 9.0301% credit). Box 11 goes on lines 12000 and 12010.</li>\n<li><strong>Box 15, foreign income, and box 16, foreign tax paid:</strong> see the section on foreign income below.</li>\n<li><strong>Box 18, capital gains dividends:</strong> from mutual fund corporations and some other investment corporations. Goes on line 17400 of Schedule 3.</li>\n</ul>\n<p>For GICs and similar investments, the T5 shows interest that built up during the year, even if it wasn't paid to you. <a href=\"/guides/how-investment-income-is-taxed-canada-interest-dividends-capital-gains.html\">Lesson 8</a> explains why.</p>"
+    },
+    {
+      "id": "t3",
+      "heading": "The T3: mutual funds, ETFs and other trusts",
+      "html": "<p>Many mutual funds and ETFs are set up as <strong>trusts</strong>. They pass their income to unitholders and report it on a <strong>T3 Statement of Trust Income Allocations and Designations</strong>. You report these amounts even if the distribution was reinvested in more units.</p>\n<ul>\n<li><strong>Box 21, capital gains:</strong> goes on line 17600 of Schedule 3. If there is an amount in box 30, subtract it from box 21 first.</li>\n<li><strong>Boxes 49, 50 and 51:</strong> eligible dividends (actual, taxable and dividend tax credit). Box 50 goes on line 12000.</li>\n<li><strong>Boxes 23, 32 and 39:</strong> non-eligible dividends. Box 32 goes on lines 12000 and 12010.</li>\n<li><strong>Box 26, other income:</strong> can include interest income. Box 25 and box 34 are foreign non-business income and the foreign tax paid on it.</li>\n<li><strong>Box 42, amount resulting in cost base adjustment:</strong> often a return of capital. It isn't income. A positive amount lowers your adjusted cost base (ACB), and a negative amount raises it. Record it now, or your gain will be wrong when you sell.</li>\n</ul>"
+    },
+    {
+      "id": "t5008-t5013",
+      "heading": "The T5008 and the T5013",
+      "html": "<p>The <strong>T5008 Statement of Securities Transactions</strong> reports sales and redemptions of securities, such as shares, bonds and fund units, through a dealer. It shows the type of security, the quantity, the <strong>proceeds</strong> (box 21) and often a <strong>cost or book value</strong> (box 20). Some brokers give an account statement with the same details instead of a slip.</p>\n<div class=\"callout\"><p><strong>The cost on a T5008 is not always your ACB.</strong> The CRA warns that box 20 may not match your adjusted cost base. It can miss shares held at another firm, shares transferred in, reinvested distributions, return of capital or a denied superficial loss. Use your own ACB record. <a href=\"/guides/adjusted-cost-base-capital-losses-superficial-loss-rule.html\">Lesson 9</a> shows how to build one.</p></div>\n<p>A T5008 can also show a <strong>treasury bill</strong> that matured. The difference between what you paid and what you got back is reported as interest on line 12100, not as a capital gain.</p>\n<p>The <strong>T5013 Statement of Partnership Income</strong> goes to investors in a partnership, such as some limited partnerships and tax shelters. It reports your share of the partnership's income, including interest (box 128), dividends (boxes 129 to 134) and capital gains or losses (box 151, which goes on line 17400 of Schedule 3). Partnership losses have extra limits, so these slips are worth having reviewed.</p>"
+    },
+    {
+      "id": "where-it-goes",
+      "heading": "Where everything goes on your return",
+      "html": "<p><strong>Schedule 3</strong> is the form for capital gains and losses. In its Part 3, sales of publicly traded shares, mutual fund units and other shares go on line 13199 (proceeds) and line 13200 (gain or loss). Bonds and similar debts have their own line, as do crypto-assets. Capital gains from slips go in Part 4, and Part 5 works out your <strong>taxable capital gain</strong> (one-half of your net gain), which goes on line 12700 of your return.</p>\n<h3>Worked example (an illustration)</h3>\n<p>Mei, a made-up B.C. investor, gets these slips for 2026:</p>\n<ul>\n<li>a T5 from her bank: box 13 interest of $400,</li>\n<li>a T5 from her broker: box 24 eligible dividends of $500, box 25 of $690, box 26 of $103.64,</li>\n<li>a T3 from an ETF: box 21 capital gains of $300 and box 42 of $50, and</li>\n<li>a T5008: she sold units for $6,000. Her own ACB record shows they cost $5,000, including commissions.</li>\n</ul>\n<table>\n<thead><tr><th>Amount</th><th>Where it goes</th></tr></thead>\n<tbody>\n<tr><td>$400 interest</td><td>Line 12100</td></tr>\n<tr><td>$690 taxable eligible dividends</td><td>Line 12000</td></tr>\n<tr><td>$103.64 federal dividend tax credit</td><td>Line 40425 (the B.C. credit is worked out on form BC428)</td></tr>\n<tr><td>$6,000 proceeds and $1,000 gain</td><td>Schedule 3, lines 13199 and 13200</td></tr>\n<tr><td>$300 capital gain from the T3</td><td>Schedule 3, line 17600</td></tr>\n<tr><td>$650 taxable capital gain (half of $1,300)</td><td>Line 12700</td></tr>\n<tr><td>$50 box 42</td><td>Not on the return: lower the ETF's ACB by $50 in her records</td></tr>\n</tbody>\n</table>\n<p>Other lines investors may use: line 22100 for carrying charges and interest expenses (such as interest on money borrowed to invest), line 25300 for net capital losses from other years, and line 40500 for the federal foreign tax credit.</p>"
+    },
+    {
+      "id": "deadlines",
+      "heading": "When slips arrive, and missing slips",
+      "html": "<ul>\n<li><strong>T5 and T5008:</strong> payers must file them and send your copy by the last day of February after the tax year. For 2026 slips, February 28, 2027 is a Sunday. When a due date falls on a weekend, the CRA treats a return filed on the next business day as on time.</li>\n<li><strong>T3:</strong> due no later than 90 days after the trust's year-end. For funds with a December 31 year-end, the CRA says T3 slips usually arrive by the end of March.</li>\n<li><strong>T5013:</strong> partnerships have their own due dates.</li>\n</ul>\n<p>The CRA's advice is to wait until you have all your slips before filing. If a slip is missing, contact the issuer, not the CRA. You can also check your CRA account, and <strong>Auto-fill my return</strong> can bring slips the CRA has on file into certified tax software. Check that every slip you expect is there: Auto-fill only has what payers have sent.</p>\n<p>If you file and then find a slip you missed, don't file a second return. Ask for a change to your return, online through your CRA account or your software, after you get your notice of assessment.</p>"
+    },
+    {
+      "id": "matching-records",
+      "heading": "CRA matching and keeping records",
+      "html": "<p>After your notice of assessment, the CRA's <strong>matching program</strong> compares your return with information from third parties such as financial institutions. If income on a slip is missing from your return, the CRA can reassess you to add it, and you will owe the extra tax.</p>\n<p>Leaving out income more than once can also cost a penalty. If you fail to report $500 or more of income on a return, and you also did so on a return for one of the three years before, the CRA can charge a <strong>repeated failure to report income penalty</strong>. It is the lesser of 10% of the unreported amount (federal and provincial combined) and 50% of the difference between the tax you understated on it and any tax already withheld on it. If you find an error before the CRA contacts you, its Voluntary Disclosures Program may give penalty relief. Our guide to <a href=\"/guides/cra-letters-reviews-audits-guide.html\">CRA letters, reviews and audits</a> explains what to do if you get a letter.</p>\n<p>Keep your tax records and supporting documents for <strong>at least six years</strong>, even if you file online. For investments, our advice is to keep your ACB records for as long as you own the investment and then for at least six years after the year you report the sale, because they are the proof of your gain or loss.</p>"
+    },
+    {
+      "id": "foreign",
+      "heading": "Foreign investments, briefly",
+      "html": "<p>Foreign income is reported in Canadian dollars on your return. Foreign interest and dividends go on line 12100, and foreign dividends don't get the dividend tax credit. Foreign tax taken off is not subtracted from your income; you may be able to claim a foreign tax credit instead. Foreign income and foreign tax paid can appear on a T5 (boxes 15 and 16) or a T3 (boxes 25 and 34).</p>\n<p>If you have an account with a firm outside Canada, you may not get Canadian slips, so you work out the amounts from its statements. You may also need to file <strong>Form T1135</strong> to report foreign property. Budget 2026 proposes raising the T1135 threshold from $100,000 to $200,000 for tax years ending after 2026. It is a proposal, not law yet. Lesson 11 covers foreign investing in detail, and our guide to <a href=\"/guides/foreign-income-india-foreign-tax-credit-t1135.html\">foreign income, the foreign tax credit and the T1135</a> has more.</p>"
+    },
+    {
+      "id": "checklist",
+      "heading": "Checklist",
+      "html": "<ul>\n<li>List every non-registered account you had during the year, including closed ones, and the slips you expect from each.</li>\n<li>Wait until your T3 slips arrive (usually by the end of March) before filing.</li>\n<li>Compare Auto-fill against your own list of slips.</li>\n<li>Report the taxable (grossed-up) amount of dividends, not the actual amount.</li>\n<li>Report interest under $50 and other income that came without a slip.</li>\n<li>Use your own ACB for each sale on Schedule 3, not just box 20 of the T5008.</li>\n<li>Record box 42 amounts and reinvested distributions in your ACB records.</li>\n<li>Check for foreign income, foreign tax paid and whether you need a T1135.</li>\n<li>Keep slips and statements for at least six years, and ACB records for as long as you own the investment and six years after.</li>\n</ul>"
+    }
+  ],
+  "cta_heading": "Investment slips piling up? We can sort them out",
+  "cta_text": "We can match your T5, T3, T5008 and T5013 slips to the right lines and to Schedule 3, rebuild your adjusted cost base where the broker's figure is wrong, report foreign income and the T1135, and fix a missed slip before the CRA's matching program finds it. Book a free consultation or write to us. We provide tax and reporting help, not investment advice.",
+  "sources": [
+    {
+      "title": "T5 Guide: Return of Investment Income 2026 (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4015/t5-guide-return-investment-income.html"
+    },
+    {
+      "title": "How to fill out the T3 slip (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/trust-administrators/t3-slip/complete-t3-slip.html"
+    },
+    {
+      "title": "Distributing and filing T3 slips (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/trust-administrators/t3-slip/distributing-filing-t3-slips.html"
+    },
+    {
+      "title": "T5008 Guide: Return of Securities Transactions 2026 (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4091/t5008-guide-return-securities-transactions.html"
+    },
+    {
+      "title": "Statement of Partnership Income: instructions for recipient (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t5013-inst/statement-partnership-income-instructions-recipient.html"
+    },
+    {
+      "title": "Completing Schedule 3 (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/completing-schedule-3.html"
+    },
+    {
+      "title": "Tax treatment of mutual funds (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/completing-schedule-3/tax-treatment-mutual-funds.html"
+    },
+    {
+      "title": "Lines 12000 and 12010: Taxable amount of dividends (CRA)",
+      "url": "https://www.canada.ca/line-12000"
+    },
+    {
+      "title": "Line 12100: Interest and other investment income (CRA)",
+      "url": "https://www.canada.ca/line-12100"
+    },
+    {
+      "title": "Line 40425: Federal dividend tax credit (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-40425-federal-dividend-tax-credit.html"
+    },
+    {
+      "title": "Federal income tax and benefit information for 2025, Guide 5000-G (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/5000-g.html"
+    },
+    {
+      "title": "Capital Gains 2025, Guide T4037 (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html"
+    },
+    {
+      "title": "When to file information returns (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/file-information-returns-slip-summaries/when-to-file.html"
+    },
+    {
+      "title": "Tax slips at tax time: what they are, where to find them and why waiting can help (CRA, 2026)",
+      "url": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2026/tax-slips-what-they-are-where-find-why-waiting-can-help-avoid-mistakes.html"
+    },
+    {
+      "title": "Types of review (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/review-your-tax-return-cra/types-reviews.html"
+    },
+    {
+      "title": "False reporting or repeated failure to report income (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/interest-penalties/false-reporting.html"
+    },
+    {
+      "title": "How long should you keep your income tax records? (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/long-should-you-keep-your-income-tax-records.html"
+    },
+    {
+      "title": "Budget 2026: Tax measures, supplementary information (Department of Finance Canada)",
+      "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html"
+    },
+    {
+      "title": "Invest smart: Taxes and investing (CIRO)",
+      "url": "https://www.ciro.ca/node/27846"
+    }
+  ]
+}

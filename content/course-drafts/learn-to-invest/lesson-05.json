@@ -1,0 +1,106 @@
+{
+  "slug": "how-to-start-investing-canada-brokerage-robo-advisor",
+  "title": "How to start investing in Canada: online brokerages, robo-advisors and advisers",
+  "seo_title": "How to Start Investing in Canada: Brokerage, Robo-Advisor or Adviser?",
+  "description": "Lesson 5 of Learn to invest: the three ways to start investing, how to open an account, know-your-client rules, checking registration, CIPF and your SIN.",
+  "topic": "Learn to invest · Lesson 5",
+  "audience": "individuals",
+  "series": "learn-to-invest",
+  "lesson": 5,
+  "updated": "2026-11-29",
+  "published": "2026-11-29",
+  "lead": "You know what shares and funds are, how risk works and what fees cost. The next question is practical: where do you actually go to buy an investment? This lesson explains the three main ways to invest in Canada, what happens when you open an account, how to check that a firm and a person are allowed to deal with you, and the tax paperwork that starts on day one. It is general education, not a recommendation of any firm or product.",
+  "figures_for": "",
+  "key_points": [
+    "There are three main ways to invest: do it yourself through an online brokerage, use a robo-advisor, or work with a human adviser.",
+    "Opening an account means giving your ID, your SIN and information about your finances, goals and comfort with risk. This is called know-your-client.",
+    "Before you hand over money, check the firm and the person on the National Registration Search, and check that the firm is a CIPF member.",
+    "You must give your SIN to the firm when asked. The penalty for not doing so is $100 for each failure.",
+    "Interest, dividends and gains in a regular (non-registered) account are reported on your tax return, even if you don't get a slip."
+  ],
+  "sections": [
+    {
+      "id": "three-ways-to-invest",
+      "heading": "Three ways to start investing",
+      "html": "<p>Most Canadians invest in one of three ways. Many people use more than one.</p>\n<ul>\n<li><strong>Do it yourself (DIY):</strong> you open a self-directed account with an online brokerage (also called a discount brokerage) and choose and place every trade yourself. The firm's official name for this is an <strong>order-execution-only</strong> account: it carries out your orders but does not give recommendations.</li>\n<li><strong>Robo-advisor:</strong> an online firm, also called an online adviser or digital wealth platform, that asks you questions online and then puts your money into one of its ready-made mixes of investments, called <strong>model portfolios</strong>. It makes the trades for you, without asking you to approve each one.</li>\n<li><strong>Human adviser:</strong> a registered person at a bank, credit union, investment firm or independent firm who learns about your situation and recommends investments, or manages them for you.</li>\n</ul>\n<table>\n<thead><tr><th></th><th>DIY (online brokerage)</th><th>Robo-advisor</th><th>Human adviser</th></tr></thead>\n<tbody>\n<tr><td><strong>Who picks the investments</strong></td><td>You</td><td>The firm, from its model portfolios</td><td>The adviser recommends, or decides for you if you give them that authority</td></tr>\n<tr><td><strong>Advice</strong></td><td>None</td><td>Limited, mostly online</td><td>Personal, often in person</td></tr>\n<tr><td><strong>Costs</strong></td><td>Usually the lowest. Some trades are free; watch for currency and fund fees</td><td>A fee that is usually lower than a human adviser's</td><td>Usually the highest. Advice is built into fees or commissions</td></tr>\n<tr><td><strong>May suit people who</strong></td><td>Enjoy research and are confident making their own decisions</td><td>Are comfortable online but don't want to do it all alone</td><td>Have little time, more complex needs, or want a full plan</td></tr>\n</tbody>\n</table>\n<p>The Canadian Investment Regulatory Organization (CIRO) points out a trade-off: DIY is often cheaper and gives you more freedom, but there is no experienced second opinion. With an adviser you save time, but in CIRO's words, \"investment advice is never free.\" Lesson 4, <a href=\"/guides/investment-fees-mer-commissions-cost-over-time.html\">investment fees and what they cost you over time</a>, shows how much the difference can add up to.</p>"
+    },
+    {
+      "id": "who-you-are-dealing-with",
+      "heading": "Who you are dealing with: titles and registration",
+      "html": "<p>\"Financial advisor\" and \"financial planner\" sound official, but the Financial Consumer Agency of Canada (FCAC) warns that these titles don't always mean the person has any particular training. In some provinces, anyone can call themselves a financial advisor. What matters is <strong>registration</strong>: by law, people who sell stocks, bonds and mutual funds must be trained and registered with a provincial or territorial securities regulator.</p>\n<p>The registration category tells you what a firm is allowed to do:</p>\n<ul>\n<li><strong>Mutual fund dealer:</strong> a firm that sells only mutual funds. Its salespeople can't sell you individual shares.</li>\n<li><strong>Investment dealer:</strong> sells a broad range of investments, such as shares, bonds and mutual funds. Some give advice; others, like online brokerages, only follow your instructions.</li>\n<li><strong>Portfolio manager:</strong> gives advice and can manage your portfolio. An <strong>advising representative</strong> at such a firm can be given <strong>discretionary authority</strong>, which means they can make decisions and trade for you without asking first.</li>\n<li><strong>Exempt market dealer:</strong> sells investments in private companies that don't have to publish a full prospectus (the detailed legal document most public offerings need). These are usually riskier and harder to sell.</li>\n</ul>\n<div class=\"callout\"><p><strong>Check before you invest.</strong> Look up both the firm and the person on the Canadian Securities Administrators' free National Registration Search, or CIRO's AdvisorReport. Also check the CSA Disciplined List and, in B.C., the BCSC's Disciplined List. Registration isn't a stamp of approval for any investment, but an unregistered seller, or someone offering something outside their category, is a serious warning sign. If anything looks off, contact the BC Securities Commission.</p></div>\n<p>Robo-advisors and online brokerages must be registered too. The same search works for them.</p>"
+    },
+    {
+      "id": "opening-an-account",
+      "heading": "Opening an account: what you'll be asked and why",
+      "html": "<p>Whichever route you choose, opening an account follows similar steps. Most can be done online.</p>\n<ol>\n<li><strong>Choose the type of account.</strong> The firm will ask whether you want a TFSA, RRSP, FHSA, RESP or a regular taxable account (often called a cash or non-registered account). This choice changes how your investment income is taxed. Lesson 7, <a href=\"/guides/where-to-hold-investments-tfsa-rrsp-fhsa-resp-non-registered.html\">where to hold your investments</a>, explains how to decide, and our <a href=\"/guides/rrsp-tfsa-fhsa.html\">guide to RRSPs, TFSAs and FHSAs</a> compares the three main accounts.</li>\n<li><strong>Prove who you are.</strong> Expect to give your full legal name, address, date of birth, citizenship and Social Insurance Number (SIN), and to show ID such as a passport or driver's licence. Firms need this for tax reporting and to guard against money laundering and fraud.</li>\n<li><strong>Answer the know-your-client (KYC) questions.</strong> These cover your investing experience, income and savings, debts, goals, <strong>time horizon</strong> (how long until you need the money) and <strong>risk tolerance</strong> (how much of a drop you could live with). Lesson 3, <a href=\"/guides/risk-return-diversification-investing-basics.html\">risk, return and diversification</a>, helps you think this through.</li>\n<li><strong>Name a trusted contact person.</strong> The firm will ask for someone it can contact in an emergency or if it sees possibly suspicious activity on your account. This person is like an emergency contact. They can't make decisions or change your account.</li>\n<li><strong>Read the paperwork.</strong> You should get a relationship disclosure document describing the services, fees and how the firm is paid, plus a privacy statement and, if relevant, a warning about the risks of borrowing to invest.</li>\n<li><strong>Fund the account.</strong> Link a bank account and transfer money in. Bank transfers can take several business days to arrive.</li>\n</ol>\n<p><strong>Why the KYC questions matter.</strong> An adviser, or a robo-advisor, must recommend only investments that are <strong>suitable</strong> for you, and your answers are how they decide. Answer honestly, not with what you think sounds good. A DIY brokerage doesn't have to check suitability and can't give recommendations, but it still collects some financial information and checks that the account is appropriate for you.</p>\n<p>Keep your details up to date. CIRO says an adviser must review your information at least once every 3 years, but you should tell them sooner if your job, income, family or goals change. Documents you sign can be relied on later if there is a dispute, so check every answer before you sign.</p>"
+    },
+    {
+      "id": "cipf-check",
+      "heading": "Is your account protected? A quick CIPF check",
+      "html": "<p>Lesson 1, <a href=\"/guides/stock-market-basics-how-it-works-canada.html\">what is the stock market and how does it work</a>, explains the Canadian Investor Protection Fund (CIPF) in detail. In short, CIPF protects your cash and investments, up to set limits, if your investment firm goes broke and your property is missing. For individuals, the limit is generally $1 million each for three groups of accounts: general accounts (including cash, margin, TFSA and FHSA accounts), registered retirement accounts (such as RRSPs and RRIFs) and RESPs.</p>\n<p>When you are choosing a firm, three things are worth knowing:</p>\n<ul>\n<li><strong>Check membership.</strong> CIPF members are CIRO-regulated investment dealers and mutual fund dealers. You can confirm a firm on CIPF's online member lists.</li>\n<li><strong>It isn't protection against losses.</strong> CIPF does not cover a drop in value, bad or unsuitable advice, fraud, or missing crypto assets.</li>\n<li><strong>Claims have a deadline.</strong> A claim must be made within 180 days of the firm's insolvency.</li>\n</ul>"
+    },
+    {
+      "id": "sin-and-tax-reporting",
+      "heading": "Your SIN and the tax paperwork that starts on day one",
+      "html": "<p>The firm asks for your SIN because it has to report some of your investment income to the Canada Revenue Agency (CRA) on information slips. If you live or work in Canada, you must give your SIN when a firm asks for it to prepare a slip. The penalty for not doing so is $100 for each failure. If you don't have a SIN yet, you have 15 days from the request to apply for one, and 15 days after you receive it to pass it on.</p>\n<p>What gets reported depends on the account:</p>\n<ul>\n<li><strong>Regular (non-registered) account:</strong> interest and dividends are usually reported on a <strong>T5 slip</strong>, and fund income on a T3 slip. Firms must send T5 slips by the last day of February after the year ends. For 2026 income, that is February 28, 2027. When you sell, you report any capital gain or loss yourself on your return.</li>\n<li><strong>Registered accounts (TFSA, RRSP, FHSA, RESP):</strong> income earned inside is generally sheltered from tax while it stays in the account. Tax, if any, depends on each account's rules when money comes out, which Lesson 7 explains.</li>\n</ul>\n<p>A firm doesn't have to issue a T5 slip when the total paid to you for the year is less than $50. That doesn't make the income tax-free. The CRA says to report interest paid or credited to you even if you did not receive a slip.</p>\n<h3>Two situations that catch people out</h3>\n<ul>\n<li><strong>Joint accounts:</strong> for a joint investment, you generally report your share of the income based on how much of the money you put in, not simply half each.</li>\n<li><strong>Investing in a child's name:</strong> if you put your own money into an account in your child's name, you generally have to report the income yourself. Special rules apply to money lent or given to family members, and they can get complicated. This is one area where personal tax help is worth it.</li>\n</ul>\n<p>Lesson 10, investment tax slips and reporting, goes through each slip and where it goes on your return.</p>"
+    },
+    {
+      "id": "worked-example",
+      "heading": "A worked example: opening a first account",
+      "html": "<p><em>This is an illustration with a made-up person and round numbers, not a recommendation.</em></p>\n<p>Amrit, 30, lives in Surrey. She has already used her TFSA room for an emergency fund held at her bank, and wants to start investing $5,000 she inherited. She decides to try a DIY online brokerage and opens a regular (non-registered) account in December 2026.</p>\n<ul>\n<li><strong>Before signing up:</strong> she looks up the firm on the National Registration Search and confirms it is a CIRO member listed on CIPF's member list.</li>\n<li><strong>Opening the account:</strong> she uploads her driver's licence, enters her SIN, answers the KYC questions honestly (saying she could live with a 20% drop for a goal 10 years away), and names her brother as her trusted contact person.</li>\n<li><strong>Funding:</strong> she transfers the $5,000 from her bank. It shows up three business days later.</li>\n<li><strong>The cash sits for a few weeks</strong> while she decides what to buy, and earns $40 of interest in 2026.</li>\n</ul>\n<p>Because the $40 is under the $50 threshold, the firm may not send her a T5 slip for 2026. She still reports the $40 on her 2026 tax return. When she later buys investments, she saves every trade confirmation, because in a regular account she will need the purchase prices to work out her gain or loss when she sells.</p>"
+    },
+    {
+      "id": "common-mistakes-checklist",
+      "heading": "Common mistakes and a checklist",
+      "html": "<p>Common mistakes when starting out:</p>\n<ul>\n<li>Trusting a title such as \"wealth advisor\" without checking registration.</li>\n<li>Choosing a firm because a friend or an online post said so, without comparing fees and services.</li>\n<li>Rushing the KYC questions, or overstating your experience or comfort with risk.</li>\n<li>Opening a regular taxable account when a TFSA, RRSP or FHSA with unused room might have suited the goal better.</li>\n<li>Thinking CIPF protects you from market losses.</li>\n<li>Ignoring small amounts of interest because no slip arrived.</li>\n<li>Throwing away trade confirmations and statements.</li>\n</ul>\n<p>Before you open your first account:</p>\n<ul>\n<li>Decide whether you want to do it yourself, use a robo-advisor or work with an adviser.</li>\n<li>Check the firm and the person on the National Registration Search, and the firm on CIPF's member list.</li>\n<li>Ask how the firm and the person are paid, and what every fee is.</li>\n<li>Pick the account type with your goal and contribution room in mind.</li>\n<li>Have your ID and SIN ready, and answer the KYC questions honestly.</li>\n<li>Name a trusted contact person.</li>\n<li>If you hold or plan to hold investments outside Canada, read our guide to <a href=\"/guides/foreign-income-india-foreign-tax-credit-t1135.html\">foreign income and the T1135 form</a>.</li>\n<li>Set up a folder for confirmations, statements and slips from the start.</li>\n</ul>\n<p>Next, Lesson 6 explains <a href=\"/guides/index-investing-dollar-cost-averaging-canada.html\">investing regularly with index funds and dollar-cost averaging</a>. You can see every lesson on our <a href=\"/courses/learn-to-invest.html\">Learn to invest course page</a>.</p>"
+    }
+  ],
+  "cta_heading": "Opening your first account? Set up the tax side properly",
+  "cta_text": "We can't pick investments or firms for you, but we can help with the tax and reporting questions that come with a new account: which type of account to open first, how to report joint accounts or money invested for children, how to keep cost records you'll need when you sell, and what to report when no slip arrives. Book a free consultation or write to us with your question.",
+  "sources": [
+    {
+      "title": "Choosing a financial advisor (Financial Consumer Agency of Canada)",
+      "url": "https://www.canada.ca/en/financial-consumer-agency/services/savings-investments/choose-financial-advisor.html"
+    },
+    {
+      "title": "DIY vs. advised investing: which is right for you? (CIRO)",
+      "url": "https://ciro.ca/node/26146"
+    },
+    {
+      "title": "Opening an investment account: a guide for investors (CIRO)",
+      "url": "https://ciro.ca/media/7481/download"
+    },
+    {
+      "title": "Choosing a robo-advisor (Ontario Securities Commission, GetSmarterAboutMoney.ca)",
+      "url": "https://www.getsmarteraboutmoney.ca/learning-path/working-with-an-advisor/choosing-a-robo-advisor/"
+    },
+    {
+      "title": "Registered investment advisor (BCSC InvestRight)",
+      "url": "https://www.investright.org/manage-investments/ways-to-manage-your-money/registered-investment-advisor/"
+    },
+    {
+      "title": "Are they registered? (Canadian Securities Administrators)",
+      "url": "https://www.securities-administrators.ca/?p=83"
+    },
+    {
+      "title": "Understanding registration (Financial and Consumer Services Commission, New Brunswick)",
+      "url": "https://fcnb.ca/en/investing/protecting-your-investments/understanding-registration"
+    },
+    {
+      "title": "About CIPF coverage (Canadian Investor Protection Fund)",
+      "url": "https://cipf.ca/cipf-coverage/about-cipf-coverage"
+    },
+    {
+      "title": "Social Insurance Number legislation that relates to the preparation of information slips (CRA, IC82-2)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic82-2/social-insurance-number-legislation-that-relates-preparation-information-slips.html"
+    },
+    {
+      "title": "T5 Guide: Return of investment income (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4015/t5-guide-return-investment-income.html"
+    },
+    {
+      "title": "Line 12100: Interest and other investment income (CRA)",
+      "url": "https://www.canada.ca/line-12100"
+    }
+  ]
+}

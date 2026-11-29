@@ -1,0 +1,99 @@
+{
+  "slug": "index-investing-dollar-cost-averaging-canada",
+  "title": "Investing regularly: index investing and dollar-cost averaging explained",
+  "seo_title": "Index Investing and Dollar-Cost Averaging in Canada: A Beginner's Guide",
+  "description": "Lesson 6 of Learn to invest: how index funds work, dollar-cost averaging with a worked example, automatic contributions, rebalancing, risks and tax records.",
+  "topic": "Learn to invest · Lesson 6",
+  "audience": "individuals",
+  "series": "learn-to-invest",
+  "lesson": 6,
+  "updated": "2026-11-29",
+  "published": "2026-11-29",
+  "lead": "Many people never invest because they are waiting for the \"right moment\" or a big lump of money. A common alternative is to invest a set amount on a regular schedule, often into funds that follow a whole market index. This lesson explains how index investing and dollar-cost averaging work, shows a worked example with made-up prices, introduces rebalancing, and covers the risks and the tax records you need. It is general education, not a recommendation of any fund or product.",
+  "figures_for": "",
+  "key_points": [
+    "An index fund (a mutual fund or ETF) tries to follow a market index instead of beating it, so its costs are usually lower than an actively managed fund's.",
+    "Dollar-cost averaging means investing a fixed amount at regular times, such as $500 a month, whatever the price.",
+    "It removes the need to guess the best day to invest, but it does not prevent losses and can do worse than investing a lump sum all at once.",
+    "Rebalancing brings your mix back to your plan. For many investors, once or twice a year is enough.",
+    "In a regular taxable account, every purchase changes your average cost, so keep records. Selling to rebalance can create taxable gains."
+  ],
+  "sections": [
+    {
+      "id": "what-is-index-investing",
+      "heading": "What index investing is",
+      "html": "<p>An <strong>index</strong> is a list of investments chosen to represent a market or part of one. Lesson 1 introduced the S&amp;P/TSX Composite Index, which tracks the largest companies on the Toronto Stock Exchange. Other examples are the S&amp;P 500 for about 500 large U.S. companies and the FTSE TMX Canada Universe Bond Index for Canadian investment-grade bonds (bonds from issuers considered more likely to pay back).</p>\n<p>An <strong>index fund</strong> is a fund that tries to follow an index, so its value rises and falls with it. It can be a mutual fund or an exchange-traded fund (ETF), both explained in Lesson 2, <a href=\"/guides/investment-types-stocks-bonds-gics-mutual-funds-etfs.html\">stocks, bonds, GICs, mutual funds and ETFs</a>. Some index funds hold every investment in the index; others hold a representative sample.</p>\n<p>This is called <strong>passive investing</strong>: the aim is to match the market's average return, not to beat it. <strong>Active investing</strong> means a manager, or you, picks investments and times trades to try to do better than the market. Because a passive fund needs less research and trading, its fees tend to be lower. Lesson 4, <a href=\"/guides/investment-fees-mer-commissions-cost-over-time.html\">investment fees and what they cost you over time</a>, shows why that matters over many years.</p>\n<p>One purchase of a broad index fund can spread your money over hundreds of companies, which is the diversification idea from Lesson 3. But a fund that follows the market also falls with the market. It can't step aside in a downturn.</p>"
+    },
+    {
+      "id": "what-is-dollar-cost-averaging",
+      "heading": "What dollar-cost averaging is",
+      "html": "<p><strong>Dollar-cost averaging</strong> means investing a fixed dollar amount at regular times, such as every payday or every month, no matter what the price is that day. Instead of putting in $6,000 at once, for example, you might invest $500 a month for a year.</p>\n<p>Because the amount stays the same, you automatically buy more units when the price is low and fewer when it is high. Over time, this evens out the price you pay.</p>\n<p>Why people use it:</p>\n<ul>\n<li><strong>It fits a budget.</strong> You invest what you can afford from each paycheque instead of waiting to build up a large amount.</li>\n<li><strong>No guessing.</strong> You don't have to try to time the market, which regulators warn often leads to selling after prices drop and missing the rises.</li>\n<li><strong>It avoids a badly timed lump sum.</strong> You don't put everything in just before a big fall.</li>\n</ul>\n<p>What it can't do:</p>\n<ul>\n<li>It does not stop you losing money if prices fall and stay down.</li>\n<li>If prices mostly rise, money waiting to be invested misses out, so investing a lump sum right away can end up ahead.</li>\n<li>Buying often can mean paying more in trading costs, if your firm charges per trade.</li>\n</ul>"
+    },
+    {
+      "id": "worked-example",
+      "heading": "A worked example with made-up prices",
+      "html": "<p><em>This is an illustration only. \"Maple Index Fund\" is made up, and its prices were chosen to show how the maths works, not to suggest what any real fund will do.</em></p>\n<p>Ravi invests $500 on the first of each month for six months, $3,000 in total. Fractions of a unit are shown to make the maths clear.</p>\n<table>\n<thead><tr><th>Month</th><th>Price per unit</th><th>Amount invested</th><th>Units bought</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>$20</td><td>$500</td><td>25.00</td></tr>\n<tr><td>2</td><td>$25</td><td>$500</td><td>20.00</td></tr>\n<tr><td>3</td><td>$20</td><td>$500</td><td>25.00</td></tr>\n<tr><td>4</td><td>$16</td><td>$500</td><td>31.25</td></tr>\n<tr><td>5</td><td>$20</td><td>$500</td><td>25.00</td></tr>\n<tr><td>6</td><td>$25</td><td>$500</td><td>20.00</td></tr>\n<tr><td><strong>Total</strong></td><td></td><td><strong>$3,000</strong></td><td><strong>146.25</strong></td></tr>\n</tbody>\n</table>\n<ul>\n<li><strong>Average price over the six months:</strong> $21.00.</li>\n<li><strong>Ravi's average cost per unit:</strong> $3,000 ÷ 146.25 = about $20.51. It is lower than the average price because his fixed $500 bought extra units in month 4, when the price dipped to $16.</li>\n<li><strong>Value at $25 at the end:</strong> 146.25 × $25 = about $3,656.</li>\n</ul>\n<p>Now the honest comparison. If Ravi had put the whole $3,000 in during month 1 at $20, he would have 150 units, worth $3,750 at $25. In this example the lump sum did better, because the price ended higher than where it started. And if the price had fallen to $16 at the end, his 146.25 units would be worth $2,340, a loss of $660. Dollar-cost averaging changes the price you pay; it does not guarantee a profit.</p>"
+    },
+    {
+      "id": "automatic-contributions",
+      "heading": "Making it automatic: pre-authorized contributions",
+      "html": "<p>The easiest way to invest regularly is to set up a <strong>pre-authorized contribution</strong> (often called a PAC): an instruction that moves a set amount from your bank account into your investment account on a schedule, for example the day after each payday. Many firms can also invest the money automatically into the funds you choose. Robo-advisors usually do this as part of their service.</p>\n<p>Before you set one up:</p>\n<ul>\n<li><strong>Pick an amount you can keep up</strong>, even in a tight month. Keep an emergency fund in safer savings so you aren't forced to sell investments after a fall.</li>\n<li><strong>Check your contribution room.</strong> Automatic deposits into a TFSA, RRSP or FHSA keep going even after you hit your limit, and going over the limit can mean a tax of 1% a month on the excess. Lesson 7, <a href=\"/guides/where-to-hold-investments-tfsa-rrsp-fhsa-resp-non-registered.html\">where to hold your investments</a>, covers the limits and penalties.</li>\n<li><strong>Ask about costs.</strong> Find out whether each automatic purchase has a trading fee or a currency conversion fee.</li>\n<li><strong>Review it once a year.</strong> If your income rises, you might increase the amount. If your goal changes, the plan might need to change too.</li>\n</ul>\n<div class=\"callout\"><p><strong>Don't switch it off in a panic.</strong> Stopping your contributions or selling during a market drop is when many people lock in losses. Dollar-cost averaging only works as intended if you keep buying when prices are lower. That said, never keep investing money you will need for rent or bills.</p></div>"
+    },
+    {
+      "id": "rebalancing",
+      "heading": "An introduction to rebalancing",
+      "html": "<p>Your <strong>asset mix</strong> (or asset allocation) is how your money is split between types of investments, such as 60% in stock funds and 40% in bond funds. As prices change, the mix drifts. If stocks rise, they become a bigger share of your portfolio, and your risk goes up without you choosing it. <strong>Rebalancing</strong> means bringing the mix back to your plan.</p>\n<p><em>An illustration with round numbers:</em> Nadia starts with $10,000: $6,000 in a stock index fund and $4,000 in a bond index fund (60/40). Over a year the stock fund rises 25% and the bond fund stays flat.</p>\n<ul>\n<li>Stocks: $7,500. Bonds: $4,000. Total: $11,500.</li>\n<li>Her mix is now about 65% stocks and 35% bonds.</li>\n<li>To get back to 60/40, she needs $6,900 in stocks and $4,600 in bonds. She could sell $600 of the stock fund and buy $600 of the bond fund, or simply direct her next $600 or so of new contributions to the bond fund.</li>\n</ul>\n<p>Investor-education sites suggest two simple approaches: rebalance on a fixed date once or twice a year (a birthday is easy to remember), or only when a part of your mix moves more than a set amount away from your target. Rebalancing too often adds trading costs. Lesson 19, building a long-term plan, goes into asset allocation in more depth.</p>\n<p><strong>Tax tip:</strong> inside a TFSA, RRSP or FHSA, selling to rebalance has no immediate tax effect. In a regular taxable account, selling a fund that has gone up creates a capital gain you have to report. Using new money to rebalance, or rebalancing inside registered accounts, can avoid that.</p>"
+    },
+    {
+      "id": "risks",
+      "heading": "The risks to understand",
+      "html": "<ul>\n<li><strong>Market risk:</strong> an index fund falls when its market falls, sometimes by a lot and for years. Past results don't tell you what the future will bring.</li>\n<li><strong>Not all index funds are plain.</strong> Some \"index\" products aim for two times the daily move of an index (<strong>leveraged</strong> funds) or the opposite of it (<strong>inverse</strong> funds). They use derivatives, can swing wildly and are often described in their own documents as unsuitable for long-term holding. Read what a fund does before you buy.</li>\n<li><strong>It won't match the index exactly.</strong> A fund's fees come out of its return, and funds differ in how closely they follow their index. Check which index a fund tracks and how it does it.</li>\n<li><strong>Narrow indexes:</strong> an index that covers only one country, industry or theme is much less diversified than a broad one.</li>\n<li><strong>Currency risk:</strong> funds holding foreign shares rise and fall with exchange rates as well as share prices. Lesson 11 covers U.S. and foreign investing.</li>\n<li><strong>Behaviour risk:</strong> the biggest risk is often stopping, or selling, after a fall.</li>\n</ul>"
+    },
+    {
+      "id": "tax-and-records",
+      "heading": "Tax and the records to keep",
+      "html": "<p>Regular investing creates a lot of small purchases. Inside a TFSA, RRSP, FHSA or RESP, you don't need to track the cost of each one for tax. In a regular taxable account, you do.</p>\n<ul>\n<li><strong>Average cost:</strong> when you own identical investments, such as units of the same fund, the tax rules use the average cost of all of them. Each new purchase changes the average. In Ravi's example, his <strong>adjusted cost base</strong> (ACB, the tax cost of an investment) works out to about $20.51 a unit after six purchases.</li>\n<li><strong>Reinvested distributions:</strong> if a fund pays out income and you reinvest it in more units, those amounts are added to your total cost. Forgetting them makes your gain look bigger than it is, so you could pay more tax than you owe.</li>\n<li><strong>Slips:</strong> funds held in a taxable account can produce tax slips for the year even if you reinvested everything. Lesson 10, investment tax slips and reporting, explains them.</li>\n</ul>\n<p>Lesson 9, adjusted cost base, capital losses and the superficial loss rule, works through ACB step by step. If you buy every month in a taxable account, the records pile up fast, and this is where having a tax professional check your figures can save money. Our recent article on <a href=\"/news/tax-loss-selling-december-30-2026-deadline-november-2026.html\">tax-loss selling before December 30, 2026</a> shows one way those records are used.</p>"
+    },
+    {
+      "id": "common-mistakes-checklist",
+      "heading": "Common mistakes and a checklist",
+      "html": "<p>Common mistakes:</p>\n<ul>\n<li>Believing dollar-cost averaging guarantees a profit or protects against a falling market.</li>\n<li>Buying a leveraged or inverse fund thinking it is an ordinary index fund.</li>\n<li>Letting automatic contributions push a TFSA, RRSP or FHSA over its limit.</li>\n<li>Stopping contributions or selling everything after a drop.</li>\n<li>Never rebalancing, or rebalancing so often that fees pile up.</li>\n<li>Losing track of purchases and reinvested distributions in a taxable account.</li>\n</ul>\n<p>Before you start investing regularly:</p>\n<ul>\n<li>Choose an amount and schedule you can stick to, after your emergency fund.</li>\n<li>Choose the account first, and check your room.</li>\n<li>Know exactly which index each fund follows, what it costs and whether it uses leverage.</li>\n<li>Ask whether automatic purchases have trading or currency fees.</li>\n<li>Write down your target mix and pick a yearly rebalancing date.</li>\n<li>Keep every confirmation and statement for a taxable account.</li>\n</ul>\n<p>Previous lesson: <a href=\"/guides/how-to-start-investing-canada-brokerage-robo-advisor.html\">how to start investing in Canada</a>. See every lesson on our <a href=\"/courses/learn-to-invest.html\">Learn to invest course page</a>.</p>"
+    }
+  ],
+  "cta_heading": "Investing every month? Keep the tax records simple",
+  "cta_text": "Regular investing in a taxable account means dozens of purchases and reinvested distributions a year, and each one changes your adjusted cost base. We can help you set up a simple way to track ACB, check that your gains and losses are reported correctly, avoid over-contributing through automatic deposits, and decide whether new money should go into a TFSA, RRSP or FHSA first. Book a free consultation or send us your question. We don't recommend specific funds.",
+  "sources": [
+    {
+      "title": "How market indexes can help you build your strategy (Ontario Securities Commission, GetSmarterAboutMoney.ca)",
+      "url": "https://www.getsmarteraboutmoney.ca/learning-path/building-your-investing-strategy/how-market-indexes-can-help-you-build-your-strategy/"
+    },
+    {
+      "title": "How can you make money from investing? Dollar-cost averaging (GetSmarterAboutMoney.ca)",
+      "url": "https://www.getsmarteraboutmoney.ca/learning-path/getting-started/how-can-you-make-money-from-investing/"
+    },
+    {
+      "title": "How does market volatility affect your investments? (GetSmarterAboutMoney.ca)",
+      "url": "https://getsmarteraboutmoney.ca/invest/investing-basics/understanding-risk/how-volatility-affects-your-investments"
+    },
+    {
+      "title": "The benefits of re-balancing (GetSmarterAboutMoney.ca)",
+      "url": "https://www.getsmarteraboutmoney.ca/learning-path/building-your-investing-strategy/the-benefits-of-re-balancing/"
+    },
+    {
+      "title": "DIY vs. advised investing (CIRO)",
+      "url": "https://ciro.ca/node/26146"
+    },
+    {
+      "title": "T4037 Capital Gains 2025: identical properties and reinvested distributions (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html"
+    },
+    {
+      "title": "Income Tax Act, section 47: identical properties",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-47.html"
+    },
+    {
+      "title": "If you over-contribute to a TFSA (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/overcontribute.html"
+    }
+  ]
+}

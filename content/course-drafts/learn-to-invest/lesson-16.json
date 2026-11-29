@@ -1,0 +1,127 @@
+{
+  "slug": "crypto-assets-canada-regulation-tax",
+  "title": "Crypto assets in Canada: how they are regulated and taxed, and the records to keep",
+  "seo_title": "Crypto in Canada: Regulation, CRA Tax Rules and Records",
+  "description": "Lesson 16: how Canadian regulators treat crypto trading platforms, what CIPF and CDIC don't cover, how the CRA taxes crypto, staking and mining, and scams.",
+  "topic": "Learn to invest · Lesson 16",
+  "audience": "individuals",
+  "series": "learn-to-invest",
+  "lesson": 16,
+  "updated": "2026-11-29",
+  "published": "2026-11-29",
+  "lead": "Crypto assets such as bitcoin are bought and sold by many Canadians, but they work very differently from shares, bonds or GICs, and the protections you may expect often don't apply. This lesson explains what crypto assets are, how Canadian securities regulators treat crypto trading platforms, what investor protection does and doesn't cover, how the CRA taxes crypto, and how to spot common crypto scams. It is general education: we don't recommend any crypto asset, platform or product.",
+  "figures_for": "",
+  "key_points": [
+    "Crypto assets are digital records of value secured by cryptography on a shared ledger such as a blockchain. Regulators call them high-risk and speculative.",
+    "Crypto trading platforms serving Canadians generally need to be authorized by securities regulators. Check the CSA's lists of authorized and banned platforms before you sign up.",
+    "CIPF does not cover crypto assets held for you, and CDIC does not cover crypto, including stablecoins.",
+    "Selling crypto, trading one crypto for another, or paying for things with crypto are all dispositions for tax. Gains are capital gains or business income depending on the facts.",
+    "Staking rewards on an exchange are generally income when credited, and mining is usually a business. Keep detailed records for at least six years."
+  ],
+  "sections": [
+    {
+      "id": "what-are-crypto-assets",
+      "heading": "What crypto assets are",
+      "html": "<p>The CRA describes <strong>crypto assets</strong> as digital representations of value that rely on a secured, shared record (a <strong>distributed ledger</strong>, usually a <strong>blockchain</strong>). Transactions are checked by a network of computers rather than a bank in the middle. The term covers several things:</p><ul><li><strong>Cryptocurrencies</strong> or tokens, such as bitcoin.</li><li><strong>Stablecoins</strong>, which aim to hold a steady value tied to a currency such as the U.S. dollar.</li><li><strong>NFTs</strong> (non-fungible tokens): unique digital items, often linked to digital art or game items.</li></ul><p>Owning crypto really means controlling a <strong>private key</strong>, a secret code linked to an address on the blockchain. A <strong>wallet</strong> is the tool that stores your keys. \"Hot\" wallets are online and generally less secure than \"cold\" wallets kept offline. Anyone who gets your private key can take your crypto, so never share it.</p><p>Unlike a share (see <a href=\"/guides/stock-market-basics-how-it-works-canada.html\">Lesson 1</a>), a crypto asset has no clear real-world value. Prices can swing sharply and unpredictably, some assets are hard to sell, and platforms can be hacked. The BCSC's InvestRight site puts it plainly: \"No crypto investment is guaranteed. You could lose all your money.\"</p>"
+    },
+    {
+      "id": "regulation",
+      "heading": "How regulators treat crypto trading platforms",
+      "html": "<p>Like the advanced tools in <a href=\"/guides/options-margin-short-selling-risks-tax-canada.html\">Lesson 15</a>, crypto can lose value fast. Most people buy crypto through a <strong>crypto asset trading platform</strong>, an online service that matches buyers and sellers. Some deliver the crypto to your own wallet; many keep it in storage they control and simply owe you its value.</p><p>According to the BC Securities Commission, those customer agreements are treated as securities or derivatives across Canada. That means platforms facilitating such trades must be <strong>authorized by a provincial or territorial securities regulator</strong>, for example by registering as a dealer or marketplace. B.C. securities law applies if the platform does business from B.C. or has B.C. customers.</p><p>Other points to know:</p><ul><li><strong>Stablecoins:</strong> in February 2023 the Canadian Securities Administrators (CSA) said certain fiat-backed stablecoins could keep trading on platforms if conditions were met, such as reserves held with a qualified custodian and public reporting on those reserves. Stablecoins can still lose their peg, and algorithmic ones can fail.</li><li><strong>Crypto funds and ETFs</strong> are securities, so securities law applies to them even where the crypto they hold is not a security.</li><li><strong>Crypto ATMs (kiosks)</strong> are not regulated by securities regulators. Understand the fees before you use one.</li></ul><div class=\"callout\"><p><strong>Check before you sign up.</strong> Many crypto exchanges are based outside Canada and aren't registered here. The CSA publishes a list of crypto platforms authorized to do business with Canadians, a list of banned platforms, and its National Registration Search. Check the platform's exact name and whether its authorization covers B.C. Registration adds protection but doesn't remove the risk of losses.</p></div>"
+    },
+    {
+      "id": "protection",
+      "heading": "What CIPF and CDIC don't cover",
+      "html": "<p>Earlier lessons explained two safety nets. Neither one protects your crypto:</p><ul><li><strong>CIPF</strong> (the Canadian Investor Protection Fund) does <strong>not</strong> cover crypto assets held for you by a member firm, even if the firm goes broke. It can cover <em>cash</em> held in a crypto trading account at a CIPF member, and units of ETFs or mutual funds that invest in crypto held at a CIPF member, within its usual limits.</li><li><strong>CDIC</strong> (deposit insurance) does not cover cryptocurrencies, including stablecoins. <a href=\"/guides/bonds-interest-rates-yields-gic-ladders.html\">Lesson 14</a> explains what CDIC does cover.</li></ul><p>If a platform fails, is hacked or freezes withdrawals, getting your crypto back can be slow or impossible. Regulators also note that crypto funds may not use a qualified custodian (the firm that holds the assets).</p>"
+    },
+    {
+      "id": "tax-basics",
+      "heading": "How the CRA taxes crypto",
+      "html": "<p>Just buying and holding crypto is generally not a taxable event. Tax comes up when you <strong>dispose</strong> of it. The CRA lists these as dispositions:</p><ul><li>selling crypto for Canadian dollars or another government currency,</li><li>trading or exchanging one crypto asset for another,</li><li>using crypto to pay for goods or services (a <strong>barter transaction</strong>), and</li><li>giving crypto away as a gift or donation.</li></ul><p>Moving crypto between wallets you own is not a disposition. Every disposition must be worked out in Canadian dollars at the value on that date.</p><p>If you sell goods or services and accept crypto as payment, you must include in your income the value of the goods or services, or of the crypto, whichever is easier to value.</p><h3>Capital gain or business income?</h3><p>Your gains are either <strong>capital gains</strong> or <strong>business income</strong>. The CRA lists signs that you may be running a business: frequent transactions, short holding periods, knowledge of crypto markets, time spent studying them, buying with borrowed money, and advertising that you buy crypto. Even a single deal can be business income if it was an adventure or concern in the nature of trade (a legal term for a one-off, business-like deal). The difference matters: the CRA says half of a capital gain is included in income, but the full amount of business profits is taxed. <a href=\"/guides/day-trading-business-income-vs-capital-gains-canada.html\">Lesson 12</a> explains the tests in more depth.</p><h3>Adjusted cost base</h3><p>Your <strong>adjusted cost base</strong> (ACB) is usually the weighted average cost of your units, plus fees to buy them. <a href=\"/guides/adjusted-cost-base-capital-losses-superficial-loss-rule.html\">Lesson 9</a> covers ACB and capital losses in detail. Capital gains and losses on crypto go on Schedule 3, in the section for bonds, debentures, promissory notes, crypto assets and similar properties. Capital losses can only reduce capital gains; unused losses can be carried back three years or forward with no time limit. Our article on <a href=\"/news/tax-loss-selling-december-30-2026-deadline-november-2026.html\">tax-loss selling before December 30, 2026</a> explains how timing affects which year a loss counts in.</p>"
+    },
+    {
+      "id": "worked-example",
+      "heading": "A worked example (made-up coin, round numbers)",
+      "html": "<p>This is an illustration only, using an invented crypto asset called \"MapleCoin\" and ignoring fees. Assume Eli holds it in a regular way (on capital account), not as a business.</p><ul><li>Eli buys 2 MapleCoins at $1,000 each, then 2 more at $1,500 each. He has paid $5,000 for 4 coins, so his ACB is <strong>$1,250 per coin</strong>.</li><li>He sells 1 coin for $2,000. His capital gain is $750 ($2,000 minus $1,250). Half, $375, is his taxable capital gain.</li><li>He then trades 1 MapleCoin for a different token worth $1,800 on that day. That is also a disposition: a $550 capital gain, of which $275 is taxable. The new token's cost to him is $1,800.</li><li>He still owns 2 MapleCoins with a total ACB of $2,500.</li></ul><p>Eli received no cash from the trade, but it still created tax. This is a common surprise for people who swap between coins often. If his trading were frequent enough to be a business, the full profit would be taxed as business income instead.</p>"
+    },
+    {
+      "id": "staking-mining",
+      "heading": "Staking, mining and other income",
+      "html": "<ul><li><strong>Staking</strong> means locking up crypto to help run some blockchains in return for rewards. The CRA says rewards from staking on a centralized exchange are generally income at the time they are credited to you, valued in Canadian dollars then. For example, if 0.1 of a coin worth $150 at that moment is credited to your account, you have $150 of income, and $150 becomes the cost of that 0.1 coin.</li><li><strong>Mining</strong> means using computers to verify transactions in return for new crypto. The CRA says mining is in most cases carrying on a business because of the scale and equipment involved, and the value of crypto received is business income when earned. Mining hardware may qualify for capital cost allowance (a yearly tax write-off for equipment).</li></ul><p>The CRA also notes that some crypto transactions can have GST/HST effects, mainly for businesses. If you stake through other methods, mine, accept crypto in a business, or hold crypto on foreign platforms, the rules can get complicated and this is where personal tax advice is worth it.</p>"
+    },
+    {
+      "id": "records",
+      "heading": "Records the CRA expects you to keep",
+      "html": "<p>Platforms can shut down, stop serving Canadians or lock you out, and their record-keeping policies differ. Don't rely on them. The CRA says to keep, for every transaction:</p><ul><li>the number and type of units,</li><li>the date and time,</li><li>the value in Canadian dollars at that time,</li><li>what the transaction was and who the other party was (even just their address), and</li><li>the addresses of each wallet you used.</li></ul><p>Also keep the opening and closing balance of each crypto asset for each year, with the cost of the opening balance; your platforms' trade and transfer histories; receipts for accounting, legal or tax software costs; and, for mining, hardware receipts and power and pool records. Export your history regularly. Keep records for at least six years from the end of the last tax year they relate to.</p>"
+    },
+    {
+      "id": "scams",
+      "heading": "Crypto scams and common mistakes",
+      "html": "<p>Fraudsters often ask for crypto because once it is sent, it is usually gone for good. Common schemes include fake trading platforms that show big \"profits\" you can never withdraw, demands for extra \"taxes\" or \"fees\" before you can take money out, romance scams, and fake websites that copy registered platforms. Red flags:</p><ul><li>guaranteed high returns with little or no risk,</li><li>unsolicited contact by social media, email, text or pop-up ads,</li><li>pressure to act now, or confusing talk of blockchain or AI,</li><li>requests to pay in crypto, or for more money before you can withdraw, and</li><li>claims that the platform doesn't need to follow Canadian rules.</li></ul><p>If you think you've been scammed, report it to the BCSC right away. Crypto losses are rarely recovered, and be wary of anyone who then offers to get your money back for a fee. Lesson 17 covers fraud in more depth.</p><p>Common tax mistakes:</p><ul><li>Not reporting crypto-to-crypto trades or purchases paid in crypto.</li><li>Using the price of the latest purchase instead of the average cost.</li><li>Not reporting staking rewards as income when credited.</li><li>Losing records when a platform closes.</li><li>Leaving past mistakes unfixed. If the CRA writes to you about crypto, our <a href=\"/guides/cra-letters-reviews-audits-guide.html\">guide to CRA letters and reviews</a> explains what to do.</li></ul>"
+    }
+  ],
+  "cta_heading": "Crypto on your tax return? We can sort out the numbers",
+  "cta_text": "Crypto tax is mostly record-keeping and maths, and both get messy fast across several platforms and wallets. In a free consultation we can rebuild your adjusted cost base from platform histories, report trades, swaps and staking rewards correctly, help you work out whether your activity is capital or business, and respond to CRA letters about crypto. We don't recommend any crypto asset or platform.",
+  "sources": [
+    {
+      "title": "Crypto assets (BCSC InvestRight)",
+      "url": "https://www.investright.org/understand-investing/types-of-investments/alternative-investments/crypto-assets/"
+    },
+    {
+      "title": "Crypto asset-related scam (BCSC InvestRight)",
+      "url": "https://www.investright.org/avoid-fraud/types-of-investment-scams/crypto-asset-related-scam/"
+    },
+    {
+      "title": "Crypto assets (BC Securities Commission)",
+      "url": "https://www.bcsc.bc.ca/industry/financial-technology-innovation/crypto-assets"
+    },
+    {
+      "title": "Crypto platforms authorized to do business with Canadians (Canadian Securities Administrators)",
+      "url": "https://www.securities-administrators.ca/crypto-platforms-regulation-and-enforcement-actions/crypto-platforms-authorized-to-do-business-with-canadians/"
+    },
+    {
+      "title": "Buying and selling crypto assets (Canadian Securities Administrators)",
+      "url": "https://www.securities-administrators.ca/investor-tools/crypto-assets/buying-and-selling-crypto-assets/"
+    },
+    {
+      "title": "FAQs (Canadian Investor Protection Fund)",
+      "url": "https://www.cipf.ca/faq"
+    },
+    {
+      "title": "Your coverage (Canada Deposit Insurance Corporation)",
+      "url": "https://www.cdic.ca/your-coverage/"
+    },
+    {
+      "title": "Deposit insurance (Financial Consumer Agency of Canada)",
+      "url": "https://www.canada.ca/en/financial-consumer-agency/services/banking/deposit-insurance.html"
+    },
+    {
+      "title": "Information for crypto-asset users and tax professionals (Canada Revenue Agency)",
+      "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/cryptocurrency-guide.html"
+    },
+    {
+      "title": "Understanding crypto-assets and your tax obligations (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/cryptocurrency-guide/crypto-assets-tax-obligations.html"
+    },
+    {
+      "title": "Reporting income from crypto-asset transactions (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/cryptocurrency-guide/income-crypto-transactions.html"
+    },
+    {
+      "title": "Reporting income from crypto-asset mining and staking activities (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/cryptocurrency-guide/income-crypto-mining-staking-activities.html"
+    },
+    {
+      "title": "Keeping books and records of crypto-assets for tax filing (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/cryptocurrency-guide/books-records-crypto.html"
+    },
+    {
+      "title": "Reporting your capital gains as a crypto-asset user (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2024/reporting-your-capital-gains-as-crypto-asset-user.html"
+    },
+    {
+      "title": "Completing Schedule 3 (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/completing-schedule-3.html"
+    }
+  ]
+}

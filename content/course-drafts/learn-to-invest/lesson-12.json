@@ -1,0 +1,107 @@
+{
+ "slug": "day-trading-business-income-vs-capital-gains-canada",
+ "title": "Trading often: when the CRA treats your gains as business income",
+ "seo_title": "Day Trading Tax in Canada: Business Income vs Capital Gains, and TFSAs",
+ "description": "Lesson 12: how the CRA decides if trading is a business, why it matters for tax, day trading in a TFSA, the T123 election and the records to keep.",
+ "topic": "Learn to invest · Lesson 12",
+ "audience": "individuals",
+ "series": "learn-to-invest",
+ "lesson": 12,
+ "updated": "2026-11-29",
+ "published": "2026-11-29",
+ "lead": "Most people who buy shares and sell them later report a capital gain or loss, and only half of a capital gain is taxed. But if you trade often, the CRA may say you are running a trading business. Then your profits are fully taxable, and even a TFSA can owe tax. This lesson explains how the CRA decides, what changes if it does, and how to keep your records straight. It is general education, not advice on how to trade.",
+ "figures_for": "",
+ "key_points": [
+  "There is no fixed number of trades that makes you a trader. The CRA looks at the facts: how often you trade, how long you hold, what you know, how much time you spend and whether you borrow to trade.",
+  "Business income is fully taxable. Only half of a capital gain is included in income.",
+  "Business losses can reduce your other income, such as wages. Capital losses can only be used against capital gains.",
+  "If a TFSA is found to be carrying on a business, its trading income is taxable, and the account holder is jointly liable for that tax.",
+  "Form T123 lets you treat Canadian securities as capital property for good, but it is permanent and traders and dealers can't use it."
+ ],
+ "sections": [
+  {
+   "id": "two-ways-to-tax",
+   "heading": "Two ways the same profit can be taxed",
+   "html": "<p>When you sell an investment for more than you paid, the profit is taxed in one of two ways:</p>\n<ul>\n<li><strong>As a capital gain:</strong> the usual result for an investor who buys and holds. Only <strong>half</strong> of the gain, called the <strong>taxable capital gain</strong>, is added to your income. A proposed increase to this inclusion rate was cancelled in March 2025, so it is still one-half.</li>\n<li><strong>As business income:</strong> if your buying and selling is a business. The <strong>full</strong> profit is added to your income.</li>\n</ul>\n<p>The CRA's guide to capital gains says that when you sell property, you must decide whether it was a capital transaction or an income transaction, and that the facts of the transaction decide which. Shares you trade as a business are more like a shop's stock (inventory) than an investment.</p>\n<p>Lesson 8, <a href=\"/guides/how-investment-income-is-taxed-canada-interest-dividends-capital-gains.html\">how investment income is taxed</a>, explains capital gains in more detail, and Lesson 9 covers <a href=\"/guides/adjusted-cost-base-capital-losses-superficial-loss-rule.html\">adjusted cost base and capital losses</a>.</p>"
+  },
+  {
+   "id": "how-cra-decides",
+   "heading": "How the CRA decides if you are trading as a business",
+   "html": "<p>No single test and no magic number of trades decides it. The CRA looks at your whole pattern of activity, case by case. The factors it has long used for securities, and now also lists for crypto assets, are:</p>\n<ul>\n<li><strong>Frequency:</strong> a history of a lot of buying and selling, or quick turnover.</li>\n<li><strong>Holding period:</strong> you usually own shares only for a short time, such as hours or days.</li>\n<li><strong>Knowledge:</strong> you have knowledge of, or experience in, the markets. Working in the industry counts.</li>\n<li><strong>Time spent:</strong> a large part of your time goes into studying the markets and looking for trades.</li>\n<li><strong>Financing:</strong> you buy mainly with borrowed money, such as a margin account (a loan from your dealer) or a line of credit.</li>\n<li><strong>Advertising:</strong> you have let it be known that you are willing to buy shares.</li>\n<li><strong>Type of shares:</strong> mostly speculative shares, or shares that don't pay dividends, bought for a quick price move.</li>\n</ul>\n<p>One factor alone may not be enough, but several together can be. Your <strong>intention</strong> when you buy also matters: buying to hold for growth and dividends points to capital; buying to flip quickly points to business. Even a single deal can be business income if it was a one-off scheme to make a quick profit, which the law calls an \"adventure or concern in the nature of trade\".</p>\n<div class=\"callout\"><p><strong>Be honest about the pattern, not the label.</strong> Calling yourself a \"long-term investor\" doesn't help if your statements show hundreds of trades held for a few days, paid for with margin. The CRA looks at what you actually did. If you are close to the line, this is a good time to get personal advice before you file.</p></div>"
+  },
+  {
+   "id": "worked-example",
+   "heading": "Worked example: the same $20,000, two results",
+   "html": "<p><strong>An illustration with made-up people and round numbers.</strong> Sam and Ava each made a net profit of $20,000 from selling shares in a regular (taxable) account in 2026.</p>\n<ul>\n<li><strong>Ava</strong> bought shares of a few large companies years ago and sold some to help with a home down payment. Her $20,000 is a capital gain. She adds <strong>$10,000</strong> (half) to her income.</li>\n<li><strong>Sam</strong> made several hundred trades, usually holding for a day or two, spent most mornings watching the market, and traded on margin. If the CRA treats this as a business, he adds the full <strong>$20,000</strong> to his income.</li>\n</ul>\n<table>\n<thead><tr><th></th><th>Ava (capital gain)</th><th>Sam (business income)</th></tr></thead>\n<tbody>\n<tr><td>Net profit</td><td>$20,000</td><td>$20,000</td></tr>\n<tr><td>Amount added to income</td><td>$10,000</td><td>$20,000</td></tr>\n<tr><td>If it were a $20,000 loss instead</td><td>$10,000 allowable capital loss, usable only against taxable capital gains</td><td>$20,000 business loss, which can reduce other income such as wages</td></tr>\n</tbody>\n</table>\n<p>The tax on each amount depends on the person's other income and tax bracket, so we haven't shown a tax figure. The point is that the amount taxed doubles when a gain is business income.</p>"
+  },
+  {
+   "id": "losses-and-consequences",
+   "heading": "What else changes if you are trading as a business",
+   "html": "<p>Being treated as a trader is not all bad news, but it changes several things:</p>\n<ul>\n<li><strong>Losses:</strong> a business loss can reduce your other income in the same year. If it is more than your other income, the unused part (a <strong>non-capital loss</strong>) can be carried back up to 3 years or forward up to 20 years. A capital loss, by contrast, can only be used against taxable capital gains. Unused net capital losses can be carried back 3 years or forward with no time limit.</li>\n<li><strong>The superficial loss rule and capital-loss timing</strong> are capital-gains rules (Lesson 9). Year-end strategies built on them, like those in our article on <a href=\"/news/tax-loss-selling-december-30-2026-deadline-november-2026.html\">tax-loss selling before December 30, 2026</a>, assume your shares are capital property.</li>\n<li><strong>Tax payments:</strong> trading profits have no tax taken off at source. If you owe a lot at filing time, the CRA may ask you to pay by instalments during the year. See our guide to <a href=\"/guides/tax-instalments-individuals-guide.html\">tax instalments for individuals</a>.</li>\n</ul>\n<p>If the CRA reviews past years and decides your gains were business income, it can reassess those returns, adding tax and interest. Our guide to <a href=\"/guides/cra-letters-reviews-audits-guide.html\">CRA letters, reviews and audits</a> explains how to respond.</p>"
+  },
+  {
+   "id": "tfsa-trading",
+   "heading": "Day trading in a TFSA",
+   "html": "<p>A TFSA is usually tax-free. But the <em>Income Tax Act</em> makes an exception: if a TFSA <strong>carries on a business</strong>, the trust that holds your TFSA must pay tax on the business income. The CRA can treat frequent trading inside a TFSA as carrying on a business, using the same factors listed above.</p>\n<ul>\n<li>The tax is reported on a trust return (T3) for the TFSA.</li>\n<li>Since 2019, the law makes the <strong>account holder jointly and severally liable</strong> with the TFSA for that tax. That means the CRA can collect from you personally, not just from the money in the account.</li>\n<li>The financial institution's share of the liability is limited mainly to the property it holds in the TFSA.</li>\n</ul>\n<p><strong>Illustration:</strong> Lee puts $40,000 into a TFSA and day trades it up to $100,000. If the CRA decides the TFSA was carrying on a trading business, the $60,000 profit becomes taxable income of the TFSA instead of a tax-free gain, and Lee can be made to pay that tax even after taking the money out.</p>\n<div class=\"callout\"><p><strong>The TFSA is not built for day trading.</strong> It was designed for saving and investing. Using it for very frequent trading can turn a tax-free account into a taxable one. Our guide to <a href=\"/guides/rrsp-tfsa-fhsa.html\">RRSPs, TFSAs and FHSAs</a> explains how the account is meant to work.</p></div>"
+  },
+  {
+   "id": "t123-election",
+   "heading": "The Form T123 election for Canadian securities",
+   "html": "<p>Section 39(4) of the <em>Income Tax Act</em> lets you choose to have all your <strong>Canadian securities</strong> treated as capital property. You make this choice on <strong>Form T123</strong>, attached to your return for a year in which you sold Canadian securities.</p>\n<ul>\n<li><strong>What it covers:</strong> Canadian securities, which include shares of Canadian-resident corporations, units of mutual fund trusts, and debts issued by Canadian residents. It does not cover foreign shares.</li>\n<li><strong>It is permanent:</strong> it applies to every Canadian security you own in that year and all later years, and you cannot undo it. That includes future losses, which will then always be capital losses.</li>\n<li><strong>Who can't use it:</strong> a trader or dealer in securities, and anyone who was a non-resident when the security was sold.</li>\n</ul>\n<p>So the election helps a long-term investor who has a few unusual trades and wants certainty. It does <strong>not</strong> help someone whose activity already makes them a trader in the CRA's eyes. Because it can't be reversed, get advice before you file it.</p>"
+  },
+  {
+   "id": "records",
+   "heading": "Records to keep",
+   "html": "<p>Whichever way your gains are taxed, good records protect you:</p>\n<ul>\n<li>every trade confirmation and monthly statement, including date, price, number of shares and fees,</li>\n<li>a running record of your adjusted cost base for each holding (Lesson 9),</li>\n<li>notes on why you bought: for example, a long-term plan or written investment goals,</li>\n<li>records of any money borrowed to invest and the interest paid, and</li>\n<li>your dealer's tax slips, including the T5008 (Lesson 10, <a href=\"/guides/investment-tax-slips-t5-t3-t5008-schedule-3.html\">investment tax slips</a>).</li>\n</ul>\n<p>Keeping long-term investing and short-term trading in separate accounts can make your pattern clearer, though it does not decide the question by itself.</p>"
+  },
+  {
+   "id": "common-mistakes",
+   "heading": "Common mistakes",
+   "html": "<ul>\n<li>Thinking there is a safe number of trades a year. There isn't; the CRA looks at all the facts.</li>\n<li>Reporting trading profits as capital gains while claiming business losses in bad years. You can't pick the treatment that suits you each year.</li>\n<li>Day trading in a TFSA and assuming the profits stay tax-free.</li>\n<li>Filing Form T123 without understanding that it is permanent and doesn't cover foreign shares.</li>\n<li>Not setting money aside for tax on trading profits, then facing a large bill and instalment requests.</li>\n<li>Throwing away trade records once the slip arrives.</li>\n</ul>\n<p>Previous lesson: <a href=\"/guides/investing-us-foreign-stocks-canada-withholding-tax-t1135.html\">investing in U.S. and foreign stocks</a>. Next, Lesson 13 explains <a href=\"/guides/reading-financial-statements-pe-ratio-dividend-yield.html\">how to read a company's financial statements</a>. Back to the <a href=\"/courses/learn-to-invest.html\">course page</a>.</p>"
+  }
+ ],
+ "cta_heading": "Trade often? Get the tax treatment right before the CRA asks",
+ "cta_text": "Whether your gains are capital or business income can double the amount taxed, change how your losses work and make a TFSA taxable. In a free consultation we can review your trading pattern against the CRA's factors, report gains or business income correctly, track your adjusted cost base, set up instalments, weigh whether a T123 election makes sense, and help if the CRA questions past years. We give tax and accounting help, not trading advice.",
+ "sources": [
+  {
+   "title": "Capital gains guide T4037 (Canada Revenue Agency)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html"
+  },
+  {
+   "title": "Archived Interpretation Bulletin IT-479R, Transactions in securities (Canada Revenue Agency)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/it479r/archived-transactions-securities.html"
+  },
+  {
+   "title": "Reporting income from crypto-asset transactions (Canada Revenue Agency)",
+   "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/cryptocurrency-guide/income-crypto-transactions.html"
+  },
+  {
+   "title": "Definitions for capital gains (Canada Revenue Agency)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/definitions-capital-gains.html"
+  },
+  {
+   "title": "Capital losses and deductions (Canada Revenue Agency)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html"
+  },
+  {
+   "title": "Guide T4002, Chapter 5: non-capital losses (Canada Revenue Agency)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002/t4002-8.html"
+  },
+  {
+   "title": "Tax implications for TFSA issuers: business income and non-qualified investments (Canada Revenue Agency)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/tax-free-savings-account-tfsa-issuers/taxes.html"
+  },
+  {
+   "title": "Income Tax Act, section 146.2 (Justice Laws Website)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/i-3.3/section-146.2.html"
+  },
+  {
+   "title": "TFSA holders ultimately liable for any tax on day trading in an account (Investment Executive, March 2019)",
+   "url": "https://www.investmentexecutive.com/news/industry/tfsa-holders-ultimately-liable-for-any-tax-on-day-trading-in-an-account/"
+  },
+  {
+   "title": "Changes to capital gains inclusion rate (Wolters Kluwer, updated May 28, 2026)",
+   "url": "https://www.wolterskluwer.com/en-ca/expert-insights/changes-to-capital-gains-inclusion-rate-deferred-to-2026"
+  }
+ ]
+}
