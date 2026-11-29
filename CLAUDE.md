@@ -144,6 +144,29 @@ starting point, but always give the Canadian rules from official sources (FCAC, 
 instead. Label any shorthand as our own (not an official name), and make any table of figures a clearly
 labelled illustration with its assumptions listed. Never give personalised investment advice.
 
+**Learn to invest course (owners' request, November 2026).** A numbered series of guides on the stock market and
+investing in Canada, from beginner to advanced, including tax, benefits of each account and reporting. The lesson
+plan (numbers, titles, levels) is `content/learn-to-invest.json`; the course page `/guides/learn-to-invest.html` is
+generated from it and shows unpublished lessons as "Coming soon". Each lesson is a normal guide JSON with
+`"series": "learn-to-invest"`, `"lesson": <n>` and `topic` "Learn to invest · Lesson <n>"; the build adds previous/next
+links. Publish lessons in order (the lowest unpublished number), and only edit the lesson plan to fix or add a topic.
+- **Alternate days.** If the most recently published guide (by `published` date) is a lesson, the next daily guide comes
+  from the guide backlog below; otherwise it is the next lesson. When either list is empty, use the other.
+- **Content rules.** General education only: never recommend specific stocks, funds, ETFs, brokers or products, never
+  predict markets, and never present past returns as future returns. Use made-up companies ("Maple Bakery Inc.") and
+  round numbers, clearly labelled as illustrations, computed with code. Explain the risks of every product or strategy.
+  Cover the Canadian tax treatment, account choice and reporting wherever relevant, as that is the firm's expertise.
+  Sources: securities regulators and investor-education sites first (bcsc.bc.ca, investright.org,
+  securities-administrators.ca, ciro.ca, getsmarteraboutmoney.ca, cipf.ca), plus canada.ca (CRA, FCAC) for tax and
+  accounts; at least one official source as for every guide. Link the previous lesson and 2-4 related guides or news.
+- **Call to action ("Where we can help").** Each lesson's `cta_heading` and `cta_text` must be written for that lesson's
+  topic and name the specific tax or reporting problems Calcitax can help with (for example tracking adjusted cost base,
+  U.S. withholding tax and the T1135, choosing between TFSA and RRSP, investing through a corporation), inviting readers
+  to book a free consultation or write in. Where a rule gets complicated for some readers (several accounts, foreign
+  holdings, frequent trading, corporate investing), say so honestly in the body and mention that this is where personal
+  help is worth it. Teach the topic fully: never hold back the key information to force a call. Calcitax is not a
+  registered investment adviser or dealer, so offer tax, accounting and reporting help, never investment picks.
+
 **Guide backlog** (ordered by estimated search demand, highest first):
 - Credit scores and credit reports in Canada: how to check yours for free and improve it (FCAC)
 - Renting vs buying a home in Metro Vancouver: the full costs to compare (FCAC, CMHC, B.C. property transfer tax)

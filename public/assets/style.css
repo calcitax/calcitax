@@ -465,3 +465,22 @@ td:first-child { font-weight: 600; white-space: nowrap; }
 .review-box { margin-top: 24px; background: #FFF8E8; border: 1px solid #F1DFB5; border-left: 4px solid var(--gold-bright); border-radius: 10px; padding: 16px 18px; }
 .review-box p { margin: 0 0 12px; font-size: 15px; color: var(--ink-2); }
 .nav a.btn[aria-current="page"] { color: #FFFFFF; box-shadow: none; }
+
+/* Learn to invest course */
+.series-nav { border: 1px solid var(--accent); border-radius: var(--radius); padding: 12px 18px; margin-bottom: 20px; font-size: 16px; }
+.series-nav-end { margin: 32px 0 0; }
+.series-title { font-weight: 700; margin: 0; }
+.series-links { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; margin-top: 8px; }
+.series-next { margin-left: auto; text-align: right; }
+.lesson-list { padding-left: 0; list-style: none; }
+.lesson-item { padding: 12px 0; border-bottom: 1px solid var(--bg-tint); }
+.lesson-item .muted { display: block; font-size: 15px; }
+.lesson-n { display: inline-block; font-size: 14px; font-weight: 700; color: var(--accent); margin-right: 6px; }
+.lesson-soon b { color: var(--ink-2); }
+.soon { font-size: 13px; background: var(--bg-tint); border-radius: 8px; padding: 2px 8px; margin-left: 6px; }
+.course-banner { display: block; border: 2px solid var(--accent); background: var(--accent-soft); border-radius: var(--radius); padding: 20px 24px; text-decoration: none; color: var(--ink); }
+.course-banner b { display: block; font-size: 24px; font-family: var(--display); margin: 4px 0; }
+.course-banner span { display: block; }
+.course-banner .more { margin-top: 8px; font-weight: 700; color: var(--accent); }
+.course-banner-wrap { padding: 24px 0 0; }
+.course-banner-wrap + .guide-group { padding-top: 24px; }

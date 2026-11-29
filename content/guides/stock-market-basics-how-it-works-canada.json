@@ -1,0 +1,156 @@
+{
+  "slug": "stock-market-basics-how-it-works-canada",
+  "title": "What is the stock market and how does it work? A plain-language start for Canadians",
+  "seo_title": "How Does the Stock Market Work in Canada? A Beginner's Guide",
+  "description": "Lesson 1 of our Learn to invest series: what shares are, how the TSX works, bid and ask, market vs limit orders, dividends, risk and who protects investors.",
+  "topic": "Learn to invest · Lesson 1",
+  "audience": "individuals",
+  "series": "learn-to-invest",
+  "updated": "2026-11-29",
+  "published": "2026-11-29",
+  "lead": "The stock market can sound like something only experts understand, but the basic idea is simple: people buy and sell small pieces of companies. This first lesson in our Learn to invest series explains what a share is, where shares trade in Canada, how prices are set, how you can make or lose money, and who keeps an eye on the people selling investments. It is general education, not advice on what to buy.",
+  "figures_for": "",
+  "key_points": [
+    "A share (stock) is a small piece of ownership in a company. Companies sell shares to raise money.",
+    "Shares trade on exchanges such as the Toronto Stock Exchange, TSX Venture Exchange and Canadian Securities Exchange, through a registered dealer.",
+    "Prices move with supply and demand: company results, news, interest rates and investor mood all play a part.",
+    "Shares can pay dividends or rise in value, but prices can fall and a company can fail. Nothing is guaranteed.",
+    "CIPF protects up to set limits if a member firm goes broke. It does not cover market losses, bad advice or fraud."
+  ],
+  "sections": [
+    {
+      "id": "what-is-a-share",
+      "heading": "What is a share?",
+      "html": "<p>A <strong>share</strong> (also called a <strong>stock</strong>) is a small piece of ownership in a company. If a company were split into one million equal pieces and you bought 100 of them, you would own a tiny slice of that business. People who own shares are called <strong>shareholders</strong>.</p>\n<p>Owning shares does not mean you help run the company day to day. But most ordinary shares, called <strong>common shares</strong>, give you one vote per share. Shareholders use these votes to elect the company's board of directors and decide some big questions.</p>\n<p>Some companies also sell <strong>preferred shares</strong>. These usually pay a fixed dividend (a cash payment, explained below) and tend to move less in price, but they normally don't come with a vote. If a company shuts down and sells what it owns, preferred shareholders get paid before common shareholders.</p>\n<p>When people talk about \"the stock market\", they mean all the places and systems where shares are bought and sold.</p>"
+    },
+    {
+      "id": "why-companies-sell-shares",
+      "heading": "Why companies sell shares",
+      "html": "<p>Companies sell shares to <strong>raise money</strong> to grow: to build a factory, open new stores or pay for research. In return, the people who buy the shares become part-owners.</p>\n<p>The first time a private company sells shares to the public is called an <strong>initial public offering</strong>, or <strong>IPO</strong>. People often call this \"going public\". Money from an IPO goes to the company. This first sale is known as the <strong>primary market</strong>.</p>\n<p>After the IPO, investors buy and sell those shares among themselves. This is the <strong>secondary market</strong>, and it is what most people mean by the stock market. When you buy a share on a stock exchange, you are usually buying it from another investor, not from the company.</p>"
+    },
+    {
+      "id": "stock-exchanges",
+      "heading": "Where shares trade: Canada's stock exchanges",
+      "html": "<p>A <strong>stock exchange</strong> is an organized market where shares and some other investments are bought and sold under one set of rules. Today, trading is done almost entirely by computer, not by people shouting on a trading floor.</p>\n<p>Canada's main stock exchanges are:</p>\n<ul>\n<li><strong>Toronto Stock Exchange (TSX):</strong> the main exchange for larger, more established Canadian companies.</li>\n<li><strong>TSX Venture Exchange (TSXV):</strong> for smaller and emerging companies that are not yet large enough for the TSX. It was formed in 1999 when the Vancouver and Alberta stock exchanges merged.</li>\n<li><strong>Canadian Securities Exchange (CSE):</strong> another exchange that lists many smaller companies. It has offices in Toronto and Vancouver.</li>\n</ul>\n<p>Canadians can also buy shares listed in other countries. The best known U.S. exchanges are the New York Stock Exchange (NYSE) and Nasdaq. U.S. shares bring extra questions, such as currency exchange and U.S. tax, which a later lesson in our <a href=\"/guides/learn-to-invest.html\">Learn to invest series</a> will cover.</p>"
+    },
+    {
+      "id": "how-you-buy-and-sell",
+      "heading": "How you buy and sell: dealers, bid, ask and orders",
+      "html": "<p>You can't walk into the Toronto Stock Exchange and buy a share yourself. You need a go-between: a registered <strong>investment dealer</strong> (often called a <strong>broker</strong>). The dealer takes your instructions, sends your order to the market and holds the shares in your account. This could be a full-service firm with an advisor, or an online platform where you place trades yourself. Some firms charge a fee for each trade.</p>\n<p>Every share has two prices at any moment:</p>\n<ul>\n<li><strong>Bid:</strong> the highest price a buyer is willing to pay right now.</li>\n<li><strong>Ask:</strong> the lowest price a seller is willing to accept right now.</li>\n</ul>\n<p>The gap between them is called the <strong>spread</strong>. A wide spread means trading costs you more, because you buy near the higher ask and sell near the lower bid.</p>\n<p>When you place an order, you choose how you want it filled. The two basic choices are:</p>\n<table>\n<thead><tr><th></th><th>Market order</th><th>Limit order</th></tr></thead>\n<tbody>\n<tr><td><strong>What it says</strong></td><td>Buy or sell right away at the best price available.</td><td>Buy or sell only at a price I choose, or better.</td></tr>\n<tr><td><strong>Speed</strong></td><td>Usually fills right away.</td><td>May fill later, or never, if the price doesn't reach your limit.</td></tr>\n<tr><td><strong>Price</strong></td><td>Not known in advance. It can differ from the last price you saw.</td><td>You set the highest price you'll pay or the lowest price you'll accept.</td></tr>\n</tbody>\n</table>\n<p>For example (made-up numbers): the shares of \"Maple Bakery Inc.\" show a bid of $19.90 and an ask of $20.00. A market order to buy would likely fill at about $20.00. A limit order to buy at $19.90 would wait until a seller agrees to that price. A limit order means you won't be surprised by the price you pay, but your order might not go through.</p>"
+    },
+    {
+      "id": "why-prices-move",
+      "heading": "Why share prices go up and down",
+      "html": "<p>Share prices are set by <strong>supply and demand</strong>. The exchange works like a huge, non-stop auction: buyers try to pay as little as possible and sellers try to get as much as possible. When more people want to buy a share than sell it, the price tends to rise. When more want to sell, it tends to fall.</p>\n<p>Things that change how much people want a share include:</p>\n<ul>\n<li><strong>Company results:</strong> profits, sales and what the company expects to earn in future.</li>\n<li><strong>Company news:</strong> a new product, a recall, layoffs or a merger with another company.</li>\n<li><strong>Interest rates:</strong> higher rates make borrowing cost more for companies, which can cut profits. They can also make safer, interest-paying investments look more attractive than shares.</li>\n<li><strong>The economy:</strong> expectations of growth or a slowdown.</li>\n<li><strong>Investor mood:</strong> confidence or fear. A long period of rising prices and optimism is called a <strong>bull market</strong>. A period when investors turn gloomy and prices generally fall is a <strong>bear market</strong>.</li>\n</ul>\n<p>To see how the market as a whole is doing, people look at an <strong>index</strong>. An index tracks a group of shares and shows how their prices change together. The <strong>S&amp;P/TSX Composite Index</strong> follows large companies on the Toronto Stock Exchange and is the usual measure of the Canadian market. The S&amp;P 500 does the same for 500 large U.S. companies. When the news says \"the TSX was up today\", it usually means this index rose.</p>\n<p>No one can reliably predict where prices will go next. Past results, whether for one share or a whole index, do not tell you what will happen in future.</p>"
+    },
+    {
+      "id": "making-and-losing-money",
+      "heading": "How shares can make money, and how you can lose it",
+      "html": "<p>Shares can make money in two ways:</p>\n<ul>\n<li><strong>Dividends:</strong> a part of the company's profit that it chooses to pay out to shareholders. Dividends are not guaranteed. A company can reduce, delay or stop them at any time, and many companies never pay them.</li>\n<li><strong>Capital gains:</strong> the profit when you sell a share for more than you paid. If you sell for less than you paid, you have a <strong>capital loss</strong>.</li>\n</ul>\n<p>You can lose money if the share price falls and you sell, or need to sell, at the lower price. If a company fails, its common shares can become worthless. In a shutdown, common shareholders are paid last, after tax authorities, employees, lenders and preferred shareholders, so there is often nothing left for them.</p>\n<h3>A worked example (an illustration, not a real company)</h3>\n<p>Say you buy 100 shares of the made-up \"Maple Bakery Inc.\" at $20 each. You pay $2,000. While you own them, the company pays a dividend of $0.50 a share, so you receive $50.</p>\n<ul>\n<li><strong>If you later sell at $25 a share:</strong> you get $2,500. Your capital gain is $500. With the $50 dividend, you are $550 ahead.</li>\n<li><strong>If you later sell at $15 a share:</strong> you get $1,500. Your capital loss is $500. The $50 dividend softens it, but you are still $450 behind.</li>\n<li><strong>If the company fails and the shares become worthless:</strong> you lose the $2,000 you put in. After the $50 dividend, you are $1,950 behind.</li>\n</ul>\n<p>Any trading fees your dealer charges would lower the gains and add to the losses in these examples.</p>\n<h3>A quick word on tax</h3>\n<p>Dividends and capital gains are taxed differently from each other and from your wages, and capital losses have their own rules. A later lesson explains how investment income is taxed. For now, two things are worth knowing:</p>\n<ul>\n<li>Inside a TFSA or RRSP, gains and dividends are sheltered from tax while they stay in the account. See <a href=\"/guides/rrsp-tfsa-fhsa.html\">our guide to RRSPs, TFSAs and FHSAs</a>.</li>\n<li>In a regular (taxable) account, you report gains and losses when you sell. Our guide to <a href=\"/guides/capital-gains-selling-home-property-investments.html\">capital gains on property and investments</a> explains the basics, and our recent article on <a href=\"/news/tax-loss-selling-december-30-2026-deadline-november-2026.html\">tax-loss selling before December 30, 2026</a> shows how losses can be used.</li>\n</ul>"
+    },
+    {
+      "id": "who-protects-investors",
+      "heading": "Who regulates investing in Canada",
+      "html": "<p>Canada does not have one national securities regulator. Each of the 10 provinces and 3 territories has its own. They work together through the <strong>Canadian Securities Administrators (CSA)</strong>, the umbrella group that tries to keep rules similar across the country.</p>\n<ul>\n<li><strong>BC Securities Commission (BCSC):</strong> the regulator in British Columbia. It is an independent provincial government agency that enforces B.C.'s <em>Securities Act</em>. It registers people and firms that sell investments, requires listed companies to share accurate information, and can fine or ban people who break the rules. Its InvestRight.org website offers free, unbiased investor education.</li>\n<li><strong>Canadian Investment Regulatory Organization (CIRO):</strong> a national self-regulatory body that oversees all investment dealers and mutual fund dealers, and watches trading on Canada's stock and bond markets. It works under approval from the provincial and territorial regulators.</li>\n<li><strong>Canadian Investor Protection Fund (CIPF):</strong> protects clients of CIRO member firms if the firm itself becomes <strong>insolvent</strong> (goes broke) and your cash or investments held there are missing. For individuals, the limit is $1 million for all general accounts combined (such as cash, margin, TFSA and FHSA accounts), a separate $1 million for all registered retirement accounts combined (such as RRSPs and RRIFs), and a separate $1 million for RESPs.</li>\n</ul>\n<p>It is important to know what CIPF does <strong>not</strong> cover:</p>\n<ul>\n<li>a drop in the value of your investments, for any reason,</li>\n<li>a company you invested in going broke,</li>\n<li>bad advice, or investments that were unsuitable for you,</li>\n<li>being misled or defrauded,</li>\n<li>shares you hold directly in your own name rather than through the firm, and</li>\n<li>missing crypto assets.</li>\n</ul>\n<div class=\"callout\"><p><strong>Check registration first.</strong> Anyone who sells investments or gives investment advice in B.C. generally has to be registered. Before you hand over money, look up the person and the firm on the CSA's free National Registration Search (on securities-administrators.ca) and check the BCSC's Disciplined List. Registration doesn't mean an investment is right for you, but an unregistered seller is a major warning sign.</p></div>"
+    },
+    {
+      "id": "investing-vs-speculating",
+      "heading": "Investing vs speculating",
+      "html": "<p><strong>Investing</strong> usually means putting money into something you understand, for a goal that is years away, and accepting that its value will go up and down along the way. Canada's securities regulators put it plainly: investing is \"not a get-rich-quick scheme and it is not gambling.\"</p>\n<p><strong>Speculating</strong> means taking a high risk in the hope of profiting from a quick change in price, such as buying a little-known share because you expect it to jump next week. Speculators can win, but they can also lose much or all of their money quickly.</p>\n<p>A basic rule from the regulators: the higher the possible return, the higher the risk. There is no such thing as an investment that offers high returns with no risk. Anyone who promises that is either mistaken or trying to mislead you.</p>\n<div class=\"callout\"><p><strong>Be careful with \"get rich quick\" tips on social media.</strong> Fraudsters can easily set up fake accounts and posts that make a share or scheme look popular. Some online influencers are paid to promote companies, and in B.C. that kind of paid promotion must be clearly disclosed. In a <strong>pump and dump</strong>, scammers hype a cheap share to push its price up, sell their own shares, and leave everyone else with losses. Be wary of unsolicited offers, tips that friends and family are passing around online, and anything that sounds too good to be true.</p></div>"
+    },
+    {
+      "id": "common-mistakes-checklist",
+      "heading": "Common mistakes and a checklist",
+      "html": "<p>Common mistakes new investors make:</p>\n<ul>\n<li>Buying shares in a company they don't understand because a friend or a video said it would \"go up\".</li>\n<li>Putting money they will need soon, such as rent or an emergency fund, into shares that could fall in value.</li>\n<li>Thinking CIPF protects them from market losses. It doesn't.</li>\n<li>Placing a market order without first checking the bid, the ask and the spread.</li>\n<li>Assuming dividends are guaranteed, or that a share that rose last year will rise again.</li>\n<li>Forgetting about tax: selling in a taxable account without keeping records of what they paid.</li>\n</ul>\n<p>Before you buy your first share:</p>\n<ul>\n<li>Know your goal and when you will need the money.</li>\n<li>Make sure the dealer is a CIRO member and the person you deal with is registered.</li>\n<li>Understand the bid, the ask and the order type you are using.</li>\n<li>Ask about every fee, including trading fees and account fees.</li>\n<li>Decide whether to invest inside a TFSA, RRSP or FHSA first.</li>\n<li>If you have income or investments outside Canada, read our guide to <a href=\"/guides/foreign-income-india-foreign-tax-credit-t1135.html\">foreign income and the T1135 form</a>.</li>\n<li>Keep every trade confirmation and year-end statement for your tax records.</li>\n</ul>"
+    }
+  ],
+  "cta_heading": "Starting to invest? Get the tax side right from day one",
+  "cta_text": "Most investing mistakes we see at tax time are avoidable: missing cost records, the wrong account, or U.S. shares that weren't reported properly. In a free consultation we can help you decide which accounts to use first, set up the records you'll need, and report dividends, gains and losses correctly. We don't sell investments or recommend specific products.",
+  "sources": [
+    {
+      "title": "How the stock market works (Ontario Securities Commission, GetSmarterAboutMoney.ca)",
+      "url": "https://www.getsmarteraboutmoney.ca/learning-path/getting-started/how-the-stock-market-works/"
+    },
+    {
+      "title": "How stocks and dividends work (Ontario Securities Commission, GetSmarterAboutMoney.ca)",
+      "url": "https://www.getsmarteraboutmoney.ca/learning-path/stocks/how-stocks-and-dividends-work/"
+    },
+    {
+      "title": "Factors that can affect stock prices (Ontario Securities Commission, GetSmarterAboutMoney.ca)",
+      "url": "https://www.getsmarteraboutmoney.ca/learning-path/stocks/factors-that-can-affect-stock-prices/"
+    },
+    {
+      "title": "Ways you can make money on investments (Ontario Securities Commission, GetSmarterAboutMoney.ca)",
+      "url": "https://getsmarteraboutmoney.ca/?p=2927"
+    },
+    {
+      "title": "Glossary (BCSC InvestRight)",
+      "url": "https://www.investright.org/resources/glossary/"
+    },
+    {
+      "title": "Social media and investing (BCSC InvestRight)",
+      "url": "https://www.investright.org/news-and-insights/investing-articles/social-media-and-investing/"
+    },
+    {
+      "title": "Who we are (BC Securities Commission)",
+      "url": "https://www.bcsc.bc.ca/about/who-we-are"
+    },
+    {
+      "title": "What we do (BC Securities Commission)",
+      "url": "https://www.bcsc.bc.ca/about/what-we-do"
+    },
+    {
+      "title": "Checking registration (BC Securities Commission)",
+      "url": "https://www.bcsc.bc.ca/industry/registrant-regulation/registration-basics/checking-registration"
+    },
+    {
+      "title": "BCSC joins second international crackdown on unlawful finfluencers (BC Securities Commission, April 2026)",
+      "url": "https://www.bcsc.bc.ca/about/media-room/news-releases/2026/27-bcsc-joins-second-international-crackdown-on-unlawful-finfluencers"
+    },
+    {
+      "title": "Who we are (Canadian Securities Administrators)",
+      "url": "https://www.securities-administrators.ca/?p=129"
+    },
+    {
+      "title": "Investing basics (Canadian Securities Administrators)",
+      "url": "https://www.securities-administrators.ca/?p=85"
+    },
+    {
+      "title": "Are they registered? (Canadian Securities Administrators)",
+      "url": "https://www.securities-administrators.ca/?p=83"
+    },
+    {
+      "title": "About CIRO (Canadian Investment Regulatory Organization)",
+      "url": "https://ciro.ca/node/181"
+    },
+    {
+      "title": "Where we fit in the Canadian securities regulatory framework (CIRO)",
+      "url": "https://www.ciro.ca/node/3046"
+    },
+    {
+      "title": "Trading after the market closes: what investors need to know (CIRO)",
+      "url": "https://www.ciro.ca/trading-after-market-closes-what-investors-need-know"
+    },
+    {
+      "title": "About CIPF coverage (Canadian Investor Protection Fund)",
+      "url": "https://cipf.ca/cipf-coverage/about-cipf-coverage"
+    },
+    {
+      "title": "Order types (Toronto Stock Exchange)",
+      "url": "https://tsx.com/en/trading/toronto-stock-exchange/order-types-and-features/order-types"
+    },
+    {
+      "title": "Understanding the stock market and its purpose: TSX Venture Exchange (Nova Scotia Securities Commission)",
+      "url": "https://nssc.novascotia.ca/node/1147536"
+    },
+    {
+      "title": "About us (Canadian Securities Exchange)",
+      "url": "https://thecse.com/about/"
+    },
+    {
+      "title": "Basics of investing (Financial Consumer Agency of Canada)",
+      "url": "https://www.canada.ca/en/financial-consumer-agency/services/savings-investments/investing-basics.html"
+    }
+  ],
+  "lesson": 1
+}
