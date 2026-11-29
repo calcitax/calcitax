@@ -38,6 +38,36 @@
     ]
   },
   {
+    "slug": "bc-pst-accounting-services-paused-not-charged-november-2026",
+    "title": "No PST on accounting and bookkeeping in B.C.: the October 1 expansion is on hold",
+    "description": "B.C. planned 7% PST on accounting, bookkeeping and other professional services from October 1, 2026, but paused it. Here is where things stand.",
+    "date": "2026-11-28",
+    "category": "GST/HST",
+    "body_html": "<p>You may have read that B.C. started charging 7% PST on accounting and bookkeeping services on October 1, 2026. That change was planned, but the province paused it before it began, so <strong>PST does not currently apply to accounting, bookkeeping and the other professional services on the list</strong>. No new start date has been set.</p>\n<h2>What happened</h2>\n<ul>\n<li><strong>February 2026:</strong> B.C.'s Budget 2026 announced that PST would apply to certain professional services from October 1, 2026. The law was passed in April.</li>\n<li><strong>July 2026:</strong> the province finished the detailed rules, and accounting firms and other providers started getting ready to register and charge PST.</li>\n<li><strong>September 18, 2026:</strong> the B.C. government announced it was pausing the expansion because of international trade disruptions and economic uncertainty. It estimated the pause would save people, local governments and businesses about $260 million in 2026-27.</li>\n<li><strong>September 21, 2026:</strong> a regulation (B.C. Reg. 116/2026, made by Order in Council 408/2026) exempted these services from PST, effective October 1, 2026, the day the tax was due to start.</li>\n</ul>\n<p>Some government pages still describe the October 1 rules in detail. Those pages also carry a notice that the expansion is paused, and the paused status is what counts.</p>\n<h2>Which services are covered by the pause</h2>\n<p>The services that stay free of PST for now are:</p>\n<ul>\n<li>accounting and bookkeeping services, including tax return preparation, payroll, assurance (audits and reviews) and tax advice</li>\n<li>architectural, engineering and geoscience services</li>\n<li>security and private investigation services</li>\n<li>non-residential real estate services, including commissions, rental property management and strata management</li>\n</ul>\n<p>The pause covers only these professional services. Other PST changes from Budget 2026 did take effect on October 1, 2026. For example, PST now applies to basic cable TV, residential landlines and toll-free phone services. Our <a href=\"/guides/gst-hst-pst-small-business-bc.html\">guide to GST/HST and PST for B.C. small businesses</a> lists them.</p>\n<h2>What it means for you</h2>\n<p>If you pay an accountant or bookkeeper in B.C., your bill should not include PST for those services.</p>\n<p><strong>Example:</strong> a small business paying $6,000 a year for bookkeeping and year-end accounts would have paid $420 a year in PST at the planned 7% rate. With the pause, it pays no PST on those fees.</p>\n<p>The same applies to individuals. Under the paused rules, preparing personal tax returns would have been taxable too. For now, your tax-filing fee has no PST.</p>\n<h2>What it means for businesses that provide these services</h2>\n<ul>\n<li><strong>Don't charge PST</strong> on accounting, bookkeeping or the other paused services.</li>\n<li><strong>If you registered for a PST account</strong> only for these services, the province says to cancel it through eTaxBC or by calling 1-877-388-4440.</li>\n<li><strong>If you already charged PST by mistake,</strong> contact the B.C. Ministry of Finance about correcting it. The pause notices don't explain how refunds work, so get advice before you issue credits.</li>\n<li><strong>Update your invoice templates and accounting software</strong> if you set up a 7% PST code ahead of October 1.</li>\n</ul>\n<h2>Could PST still come back?</h2>\n<p>Yes. The tax firm EY notes that the law extending PST to these services is still on the books. Only the regulation is holding it back, so the province could restart it later with a new regulation. The government's announcement gave no new date. It said the delay would last \"until well after\" the current trade war ends.</p>\n<p>If PST does return, providers will need to register again before charging it, and clients will see 7% added to their fees. We will publish an update as soon as the province announces anything.</p>\n<h2>What to do now</h2>\n<ul>\n<li>Check recent invoices from your accountant, bookkeeper, property manager or engineer. There should be no PST on those services.</li>\n<li>If you provide these services, remove any PST setup and cancel a PST account you opened only for them.</li>\n<li>Keep good records of what you bill and how, which our <a href=\"/guides/bookkeeping-record-keeping-small-business-guide.html\">bookkeeping and record-keeping guide</a> explains.</li>\n<li>Planning your business year-end? Our <a href=\"/guides/year-end-tax-checklist-small-business-december-31.html\">December 31 checklist for small businesses</a> covers what to do before the year closes.</li>\n</ul>",
+    "sources": [
+      {
+        "title": "B.C. pauses PST expansion to professional services amid ongoing trade uncertainty (BC Gov News, September 18, 2026)",
+        "url": "https://news.gov.bc.ca/releases/2026PREM0034-001089"
+      },
+      {
+        "title": "PST on accounting services (Government of B.C.)",
+        "url": "https://www2.gov.bc.ca/gov/content/taxes/sales-taxes/pst/publications/accounting-services"
+      },
+      {
+        "title": "Notice 2026-001: Notice to providers of professional services (Government of B.C.)",
+        "url": "https://www2.gov.bc.ca/gov/content/taxes/sales-taxes/pst/publications/notice-professional-services"
+      },
+      {
+        "title": "Updates to sales taxes (Government of B.C.)",
+        "url": "https://www2.gov.bc.ca/gov/content/taxes/tax-changes/whats-new/sales-taxes"
+      },
+      {
+        "title": "British Columbia defers its recently expanded sales tax rules (EY Tax News, September 24, 2026)",
+        "url": "https://taxnews.ey.com/news/2026-2034-canada-british-columbia-defers-its-recently-expanded-sales-tax-rules"
+      }
+    ]
+  },
+  {
     "slug": "budget-2026-bill-c-43-introduced-november-2026",
     "title": "Budget 2026 bill introduced: what Bill C-43 would change, and what isn't law yet",
     "description": "Ottawa introduced Bill C-43 on November 26, 2026 to put parts of Budget 2026 into law, including fewer tax instalments and bigger write-offs.",
