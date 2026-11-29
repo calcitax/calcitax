@@ -71,6 +71,15 @@ rejects articles without one and labels official links on the page.
 - short paragraphs and bullet lists; dates written like "March 2, 2027".
 Do not add a disclaimer or contact box in the body: the template adds both.
 
+**Examples and further reading (owners' request, every article and guide).**
+- Include at least one simple worked example showing what the news or rule means in dollars or dates for
+  a typical reader (for example "a single person with no children could get up to $339"). Use round
+  numbers, figures from today's sources, and words such as "for example" so it reads as an illustration.
+- Link 2-4 related pages on our own site in the body where readers would want more detail: guides
+  (`/guides/<slug>.html`) and earlier news (`/news/<slug>.html`). Link only pages that exist in `public/`,
+  and use short descriptive link text, for example "our guide to the Home Buyers' Plan". Guides should do
+  the same with related guides and news.
+
 **Expiry date.** If an article is tied to a deadline, an offer window or a period that ends (for example
 "apply by November 30", "payment dates for November and December"), add `"expires": "YYYY-MM-DD"` with the
 last day it is useful.
@@ -144,3 +153,14 @@ labelled illustration with its assumptions listed. Never give personalised inves
 - Paying down debt: credit cards, lines of credit and consumer proposals explained (FCAC, Office of the Superintendent of Bankruptcy)
 - Secondary suites and rental units in B.C.: income tax, GST and available incentives
 - Buying or leasing a vehicle for your business: CCA limits, interest and lease limits, logbooks (CRA)
+
+## Weekly infographic (Sundays)
+
+On Sunday runs, also make one shareable image for Instagram, Facebook and WhatsApp from the most useful guide
+or article of the past 7 days (prefer one with clear rules and numbers). Copy the layout, colours and
+branding of `tools/infographic-example.html`: 1080x1350 px, "CALCITAX ADVISORS · SURREY, BC" at the top,
+4-6 key numbers, a small labelled illustration table if it helps, sources named at the bottom, a
+"Full guide" link and the line "General information, not personal advice." Use only figures that appear in
+the published page. Build the HTML in a scratch folder (not in `public/`) and render it to PNG with
+Playwright at deviceScaleFactor 2. Look at the PNG to check nothing overflows, then send it to the owner
+with a ready-to-paste caption (2-3 sentences, plus the page link and 3-5 hashtags).

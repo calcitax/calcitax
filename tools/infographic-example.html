@@ -1,0 +1,59 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1350px;font-family:"DejaVu Sans","Liberation Sans",Arial,sans-serif;background:#f3f7fb;color:#12304f}
+.wrap{padding:48px 56px}
+.brand{font-size:22px;font-weight:700;letter-spacing:2px;color:#1d5c96}
+h1{font-size:56px;line-height:1.05;margin-top:10px;color:#0e2a47}
+h1 span{color:#c8102e}
+.sub{font-size:22px;margin-top:12px;color:#33506e}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.tile{background:#fff;border:2px solid #cfe0f0;border-radius:18px;padding:18px 14px;text-align:center}
+.num{display:inline-block;background:#0e2a47;color:#fff;font-size:40px;font-weight:800;border-radius:12px;padding:4px 18px}
+.tile p{font-size:19px;line-height:1.3;margin-top:12px}
+.stress{margin-top:16px;background:#0e2a47;color:#fff;border-radius:16px;padding:16px 22px;font-size:21px;display:flex;align-items:center;gap:18px}
+.stress b.big{font-size:38px;color:#ffd166}
+h2{font-size:30px;margin-top:28px;color:#0e2a47}
+.note{font-size:16px;color:#4a6683;margin-top:6px}
+table{width:100%;border-collapse:collapse;margin-top:12px;background:#fff;border-radius:14px;overflow:hidden;font-size:21px}
+th{background:#1d5c96;color:#fff;padding:11px 10px;text-align:left;font-size:18px}
+td{padding:11px 10px;border-bottom:1px solid #e3edf6}
+tr:nth-child(even) td{background:#f6f9fc}
+td.inc{font-weight:700;color:#0e2a47}
+.foot{margin-top:18px;display:flex;justify-content:space-between;align-items:flex-end}
+.help{font-size:17px;line-height:1.4;max-width:640px;color:#33506e}
+.url{background:#c8102e;color:#fff;font-weight:700;font-size:19px;border-radius:12px;padding:12px 16px;text-align:center}
+.url small{display:block;font-weight:400;font-size:14px}
+.disc{margin-top:16px;font-size:15px;color:#6a819a;text-align:center}
+</style></head>
+<body><div class="wrap">
+<div class="brand">CALCITAX ADVISORS · SURREY, BC</div>
+<h1>How much home can you afford <span>in Canada?</span></h1>
+<div class="sub">Forget "3 times your income". These are the numbers Canadian lenders actually use.</div>
+<div class="tiles">
+ <div class="tile"><div class="num">5%</div><p>Minimum down payment on the first $500,000 (10% on the part from $500K to $1.5M)</p></div>
+ <div class="tile"><div class="num">20%</div><p>Down payment that avoids mortgage insurance (required at $1.5M+)</p></div>
+ <div class="tile"><div class="num">39%</div><p>Max share of gross income for housing: mortgage, tax, heat, ½ strata fees</p></div>
+ <div class="tile"><div class="num">44%</div><p>Max share of gross income for housing plus all other debts</p></div>
+</div>
+<div class="stress"><b class="big">+2%</b><div><b>The stress test:</b> you must qualify at your mortgage rate + 2%, or 5.25% if higher. At a 4.5% rate, lenders test you at 6.5%.</div></div>
+<h2>Roughly how much household income do you need?</h2>
+<div class="note">Illustration only: minimum down payment, CMHC premium added, 4.5% rate (tested at 6.5%), 25 years, property tax 0.3%/yr, $100/month heat, no other debts.</div>
+<table>
+<tr><th>Home price</th><th>Min. down</th><th>Payment at 4.5%</th><th>Income needed</th></tr>
+<tr><td>$500,000</td><td>$25,000</td><td>$2,730/mo</td><td class="inc">≈ $109,000</td></tr>
+<tr><td>$600,000</td><td>$35,000</td><td>$3,250/mo</td><td class="inc">≈ $129,000</td></tr>
+<tr><td>$700,000</td><td>$45,000</td><td>$3,770/mo</td><td class="inc">≈ $149,000</td></tr>
+<tr><td>$800,000</td><td>$55,000</td><td>$4,290/mo</td><td class="inc">≈ $169,000</td></tr>
+<tr><td>$900,000</td><td>$65,000</td><td>$4,810/mo</td><td class="inc">≈ $189,000</td></tr>
+<tr><td>$1,000,000</td><td>$75,000</td><td>$5,320/mo</td><td class="inc">≈ $209,000</td></tr>
+<tr><td>$1,200,000</td><td>$95,000</td><td>$6,360/mo</td><td class="inc">≈ $249,000</td></tr>
+<tr><td>$1,400,000</td><td>$115,000</td><td>$7,400/mo</td><td class="inc">≈ $289,000</td></tr>
+</table>
+<div class="foot">
+ <div class="help"><b>First-time buyer in B.C.?</b> Look at the FHSA, the $60,000 Home Buyers' Plan, the $1,500 home buyers' tax credit and B.C.'s property transfer tax exemptions. Sources: FCAC, CMHC, OSFI, CRA, gov.bc.ca (Nov 2026).</div>
+ <div class="url">Full guide<small>calcitax.com/guides</small></div>
+</div>
+<div class="disc">General information, not personal advice. Your lender's rate and rules decide what you can borrow.</div>
+</div></body></html>
