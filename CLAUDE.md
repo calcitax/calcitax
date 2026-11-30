@@ -117,9 +117,16 @@ After adding or editing one, run `python3 tools/build_guides.py` (it also refres
 `python3 tools/publish_article.py --rebuild` (so News search includes it). The same accuracy and
 originality rules as news apply; set `updated` to the date the content was re-checked.
 
-**Guide shape.** 1,300-2,200 words in 5-9 sections, written for a Grade 8 reading level, with every
-term explained the first time it appears. Include 4-6 `key_points`, 1-3 `<div class="callout">` tips or warnings, a table
-only where a comparison really helps, and a closing "Checklist" or "Common mistakes" section.
+**Guide shape (shorter pages, owners' request November 29, 2026).** Readers don't stay long, so every new guide and
+lesson is layered: a `quick_version` ("The 1-minute version": 3-4 plain sentences, at most 70 words, that answer the
+main question on their own), 3-4 `key_points`, a lead of at most 40 words, then 3-5 main sections of 650-950 words in
+total (one idea each, one worked example, a closing "Checklist" or "Common mistakes" of at most 6 bullets), plus 1-2
+`"deeper": true` sections (at most 500 words in total) for technical detail such as form and line numbers, rate
+tables, penalties and edge cases; these show folded as "Go deeper" and open on click. Grade 7-8 reading level, every
+term explained the first time it appears, at most one main-section callout, a table only where it replaces more
+words than it adds. `cta_heading` at most 10 words and `cta_text` at most 50, direct and tied to the reader's
+situation. Pages show an "n-minute read" automatically. Older long guides keep working; when one is refreshed
+(backlog empty), rewrite it into this shape at the same time.
 `audience` is `individuals` or `business`. Year-specific figures must name the year, and `figures_for`
 says which year. Simple made-up examples are fine if they use round numbers and are clearly illustrations.
 Link to related guides with relative links (`/guides/<slug>.html`) where helpful.
@@ -169,7 +176,10 @@ investing in Canada, from beginner to advanced, including tax, benefits of each 
 `content/courses/learn-to-invest.json`; course page `/courses/learn-to-invest.html`. Publish lessons in order (the
 lowest unpublished number), and only edit the lesson plan to fix or add a topic.
 - **Drafts.** Drafts of Lessons 2-19, written and source-checked on November 29, 2026 (the owners have read them as a
-  Word file), are in `content/course-drafts/learn-to-invest/lesson-NN.json`. When a lesson is due, start from its draft:
+  Word file), are in `content/course-drafts/learn-to-invest/lesson-NN.json`. They are being rewritten into the shorter
+  shape (instructions in `content/course-drafts/learn-to-invest/SHORTEN.md`); a draft without a `quick_version` must
+  be rewritten that way before it is published. `tools/course_docx/` builds a Word file of all lessons for the owners
+  (`python3 prep.py && node build.js <out.docx>`, run inside that folder). When a lesson is due, start from its draft:
   re-check every figure, date, limit and rule against sources read that day, update or remove anything that changed
   (for example a new year's limits, a proposal that became law), set `updated` and `published` to that day, save it as
   `content/guides/<slug>.json` and delete the draft in the same commit. Drafts are never built or published as they are.

@@ -485,3 +485,13 @@ td:first-child { font-weight: 600; white-space: nowrap; }
 .course-banner-wrap { padding: 24px 0 0; }
 .course-banner-wrap + .guide-group { padding-top: 24px; }
 @media (max-width: 1300px) and (min-width: 641px) { .nav { gap: 6px 16px; } }
+
+/* Shorter pages: 1-minute version and folded "Go deeper" sections */
+.key-box .quick { font-size: 17px; line-height: 1.55; margin: 0 0 12px; color: var(--ink); }
+details.deeper { border: 1px solid var(--accent); border-radius: var(--radius); padding: 0 20px; margin: 28px 0; background: #fff; }
+details.deeper > summary { cursor: pointer; list-style: none; padding: 16px 0; font-weight: 700; font-family: var(--display); font-size: 19px; }
+details.deeper > summary::-webkit-details-marker { display: none; }
+details.deeper > summary::after { content: "+"; float: right; font-size: 22px; line-height: 1; color: var(--accent); }
+details.deeper[open] > summary::after { content: "−"; }
+details.deeper[open] { padding-bottom: 12px; }
+.deeper-tag { display: inline-block; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; color: #fff; background: var(--accent); border-radius: 6px; padding: 2px 8px; margin-right: 8px; vertical-align: 2px; }

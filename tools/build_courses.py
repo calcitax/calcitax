@@ -90,7 +90,7 @@ def course_page(c):
             g = c["lessons"].get(l["n"])
             if g:
                 items.append(f'        <li class="lesson-item"><a href="/guides/{g["slug"]}.html"><span class="lesson-n">Lesson {l["n"]}</span>'
-                             f' <b>{esc(g["title"])}</b></a><span class="muted"> {esc(l["blurb"])}</span></li>')
+                             f' <b>{esc(g["title"])}</b></a><span class="muted"> {esc(l["blurb"])} · {g["minutes"]}-minute read</span></li>')
             else:
                 items.append(f'        <li class="lesson-item lesson-soon"><span class="lesson-n">Lesson {l["n"]}</span>'
                              f' <b>{esc(l["title"])}</b> <span class="soon">Coming soon</span><span class="muted"> {esc(l["blurb"])}</span></li>')

@@ -19,8 +19,11 @@ Each guide lives in content/guides/<slug>.json:
   "sections": [{"id": "kebab-id", "heading": "Heading", "html": "<p>...</p>"}],
   "cta_heading": "...", "cta_text": "...",
   "sources": [{"title": "...", "url": "https://..."}],
-  "series": "learn-to-invest", "lesson": 1              # optional: a lesson in a course (see build_courses.py)
+  "series": "learn-to-invest", "lesson": 1,             # optional: a lesson in a course (see build_courses.py)
+  "quick_version": "3-4 plain sentences"                 # optional: "The 1-minute version" box at the top
 }
+A section with "deeper": true is shown folded ("Go deeper: <heading>", opens on click) and left out of the
+reading time and the "On this page" list. Pages show a reading time ("5-minute read") for the unfolded text.
 Section html may use p, h3, ul, ol, li, strong, em, a, br, table parts and <div class="callout">.
 
 The script writes public/guides/<slug>.html for every JSON guide, regenerates public/guides/index.html
@@ -63,6 +66,8 @@ def validate(g, name):
             fail(f"{name}: missing '{key}'")
     if g["audience"] not in FORM_LINK:
         fail(f"{name}: audience must be 'individuals' or 'business'")
+    if g.get("quick_version") and len(g["quick_version"].split()) > 90:
+        fail(f"{name}: quick_version should be 3-4 short sentences (90 words at most)")
     for s in g["sections"]:
         tags = {t.lower() for t in re.findall(r"</?\s*([a-zA-Z0-9]+)", s["html"])}
         if tags - ALLOWED:
@@ -95,6 +100,27 @@ def section_html(html):
     return html
 
 
+WPM = 200  # reading speed used for "n-minute read"
+
+
+def words(html):
+    return len(plain_text(html).split())
+
+
+def reading_minutes(g):
+    n = words(g["lead"]) + words(g.get("quick_version", "")) + sum(words(k) for k in g["key_points"])
+    n += sum(words(s["html"]) for s in g["sections"] if not s.get("deeper"))
+    return max(1, round(n / WPM))
+
+
+def section_block(s):
+    html = section_html(build_courses.unlink_unpublished(s["html"], COURSES))
+    if s.get("deeper"):
+        return (f'      <details class="deeper" id="{esc(s["id"])}">\n        <summary><span class="deeper-tag">Go deeper</span> '
+                f'{esc(s["heading"])}</summary>\n{html}\n      </details>')
+    return f'      <h2 id="{esc(s["id"])}">{esc(s["heading"])}</h2>\n{html}'
+
+
 def guide_page(g):
     url = f"{SITE}/guides/{g['slug']}.html"
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": g["title"],
@@ -105,11 +131,15 @@ def guide_page(g):
           "mainEntityOfPage": url}
     extra = (f'<meta name="calcitax:audience" content="{g["audience"]}">\n'
              '<script type="application/ld+json">\n' + json.dumps(ld, indent=2).replace("</", "<\\/") + "\n</script>\n")
-    toc = "\n".join(f'        <li><a href="#{esc(s["id"])}">{esc(s["heading"])}</a></li>' for s in g["sections"])
+    toc = "\n".join(f'        <li><a href="#{esc(s["id"])}">{esc(s["heading"])}</a></li>'
+                    for s in g["sections"] if not s.get("deeper"))
     keys = "\n".join(f"          <li>{esc(k)}</li>" for k in g["key_points"])
-    body = "\n\n".join(f'      <h2 id="{esc(s["id"])}">{esc(s["heading"])}</h2>\n'
-                       f'{section_html(build_courses.unlink_unpublished(s["html"], COURSES))}'
-                       for s in g["sections"])
+    body = "\n\n".join(section_block(s) for s in g["sections"])
+    minutes = reading_minutes(g)
+    if g.get("quick_version"):
+        key_title, quick = "The 1-minute version", f'      <p class="quick">{esc(g["quick_version"])}</p>\n'
+    else:
+        key_title, quick = "In short", ""
     sources = "\n".join(
         f'        <li>{"<span class=\"src-badge\">Official</span> " if is_official(s["url"]) else ""}'
         f'<a href="{esc(s["url"])}" rel="noopener" target="_blank">{esc(s["title"])}</a></li>'
@@ -131,7 +161,7 @@ def guide_page(g):
     <p class="eyebrow"><a href="/guides/">Guides</a> · {esc(g['topic'])}</p>
     <h1>{esc(g['title'])}</h1>
     <p class="lead">{esc(g['lead'])}</p>
-    <p class="news-meta">By Calcitax Advisors · Updated <time datetime="{g['updated']}">{nice_date(g['updated'])}</time>{figures}</p>
+    <p class="news-meta">By Calcitax Advisors · Updated <time datetime="{g['updated']}">{nice_date(g['updated'])}</time>{figures} · {minutes}-minute read</p>
   </div>
 </header>
 
@@ -139,7 +169,8 @@ def guide_page(g):
   <div class="wrap narrow">
 
 {series_top}    <div class="key-box">
-      <p class="key-title">In short</p>
+      <p class="key-title">{key_title}</p>
+{quick}
       <ul>
 {keys}
       </ul>
@@ -281,6 +312,7 @@ def main():
             done[g["lesson"]] = g
         guides.append(g)
     for g in guides:
+        g["minutes"] = reading_minutes(g)
         (GUIDES / f"{g['slug']}.html").write_text(guide_page(g))
         built.append(g["slug"])
     course_entries = build_courses.build(COURSES)
