@@ -56,6 +56,16 @@ there is a genuinely new development (then say what changed and link the earlier
   ("proposed", "announced but not yet passed").
 - Never guess figures. If you can't confirm something, leave it out.
 - No personalised investment advice and no predictions presented as fact.
+- **Government source for every fact (owners' rule, December 1, 2026).** Everything published (news,
+  guides, course lessons, Instagram images and captions, infographics) must be backed by an official
+  government or government-agency page read that day: canada.ca/gc.ca (CRA, Finance Canada, FCAC, ESDC),
+  bankofcanada.ca, statcan.gc.ca, gov.bc.ca, laws-lois.justice.gc.ca, parl.ca, cmhc-schl.gc.ca,
+  osfi-bsif.gc.ca, worksafebc.com, and public regulators and Crown agencies (cdic.ca, bcfsa.ca, bcsc.bc.ca,
+  securities commissions, ciro.ca). News outlets, banks and blogs may be used only to find a story or add
+  context, never as the only support for a number, rate, limit, date or rule. If a fact can't be confirmed
+  on an official page that day, leave it out; if a whole piece can't be, don't publish it and say why.
+  Before publishing, check each fact in the piece against its official source and list those sources.
+  Instagram posts use only facts from the published page that have an official source.
 
 **Originality and copyright.** Write in your own words. No copying of sentences from sources;
 at most one short quotation (under 15 words) per article, in quotation marks with attribution.
