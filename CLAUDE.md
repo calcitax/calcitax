@@ -192,8 +192,12 @@ lowest unpublished number), and only edit the lesson plan to fix or add a topic.
   re-check every figure, date, limit and rule against sources read that day, update or remove anything that changed
   (for example a new year's limits, a proposal that became law), set `updated` and `published` to that day, save it as
   `content/guides/<slug>.json` and delete the draft in the same commit. Drafts are never built or published as they are.
-- **Alternate days.** If the most recently published guide (by `published` date) is a lesson, the next daily guide comes
-  from the guide backlog (in the Guides section); otherwise it is the next lesson. When either list is empty, use the other.
+- **One lesson every 3 days (owners' request, December 2, 2026: release lessons one by one with a gap of a few days, so
+  visitors' curiosity stays and they come back for the next one).** A lesson is due when the newest published lesson's
+  `published` date is 3 or more days before today (Vancouver date); then today's daily guide is the next lesson (only
+  one lesson per day, never two). On other days the daily guide comes from the guide backlog (in the Guides section),
+  or, if the backlog is empty, the usual guide refresh. The course page already lists unpublished lessons as "Coming
+  soon"; at the end of a lesson, one plain sentence may name the next lesson's topic ("Next: ...") without a date. At this pace Lessons 2-19 run until about late January 2027.
 - **Content rules.** General education only: never recommend specific stocks, funds, ETFs, brokers or products, never
   predict markets, and never present past returns as future returns. Use made-up companies ("Maple Bakery Inc.") and
   round numbers, clearly labelled as illustrations, computed with code. Explain the risks of every product or strategy.
