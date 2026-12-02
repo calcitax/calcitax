@@ -1,0 +1,16 @@
+[
+  {
+    "date": "2026-12-02",
+    "title": "6 money habits that build wealth over time",
+    "tips": ["pay yourself on payday (automatic transfer)", "emergency fund 3-6 months of expenses", "needs vs wants, track spending for a month", "pay credit card in full by due date", "diversify (eggs in one basket)", "start early, compound interest"],
+    "image": "public/social/tips-2026-12-02.png",
+    "official_sources": [
+      "https://www.canada.ca/en/financial-consumer-agency/services/savings-investments/setting-up-emergency-funds.html",
+      "https://www.canada.ca/en/financial-consumer-agency/services/make-budget.html",
+      "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
+      "https://www.canada.ca/en/financial-consumer-agency/services/financial-basics/financial-basics-videos/financial-basics-video-saving-investing.html"
+    ],
+    "buffer_post_id": "",
+    "posted": "no"
+  }
+]
