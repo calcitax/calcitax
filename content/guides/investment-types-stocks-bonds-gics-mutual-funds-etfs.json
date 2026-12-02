@@ -1,0 +1,120 @@
+{
+  "slug": "investment-types-stocks-bonds-gics-mutual-funds-etfs",
+  "title": "Stocks, bonds, GICs, mutual funds and ETFs explained: the main investment types in Canada",
+  "seo_title": "Stocks vs Bonds vs GICs vs Mutual Funds vs ETFs in Canada",
+  "description": "Lesson 2 of Learn to invest: how stocks, bonds, GICs, mutual funds and ETFs work, how they differ, what CDIC covers, and the tax basics.",
+  "topic": "Learn to invest · Lesson 2",
+  "audience": "individuals",
+  "series": "learn-to-invest",
+  "lesson": 2,
+  "updated": "2026-12-02",
+  "published": "2026-12-02",
+  "lead": "Most Canadians who invest use five building blocks: stocks, bonds, GICs, mutual funds and ETFs. This lesson explains how each one works, what can go wrong and how each is taxed.",
+  "figures_for": "",
+  "quick_version": "With a stock you own part of a company; with a bond or GIC you lend money and earn interest. Mutual funds and ETFs are baskets holding many investments, and what's inside decides the risk. GICs and other eligible deposits are insured up to limits, but stocks, bonds, funds and ETFs are not. Each type of income is taxed differently.",
+  "key_points": [
+    "Bond prices fall when interest rates rise, so selling early can cost you.",
+    "CDIC covers $100,000 per category at each member; B.C. credit union deposits are guaranteed in full by CUDIC.",
+    "Mutual funds are priced once a day; ETFs trade on an exchange all day.",
+    "Interest on a multi-year GIC is usually taxed every year, even before you receive it."
+  ],
+  "sections": [
+    {
+      "id": "stocks-and-bonds",
+      "heading": "Owning or lending: stocks and bonds",
+      "html": "<p>A <strong>stock</strong> (or share) makes you a part-owner of a company. You may earn <strong>dividends</strong> (a share of profits) and the price may rise, but neither is promised. If the company fails, common shareholders are paid last and can lose everything. <a href=\"/guides/stock-market-basics-how-it-works-canada.html\">Lesson 1</a> explains how shares trade.</p>\n<p>A <strong>bond</strong> is a loan you make to a government or a company. The borrower promises to pay you interest along the way and to repay the <strong>face value</strong> (the amount of the loan) on a set <strong>maturity date</strong>. For example, a made-up five-year, $5,000 bond paying 4% a year pays $200 of interest each year, and the $5,000 is supposed to come back at the end.</p>\n<p>Bonds still carry risk:</p>\n<ul>\n<li><strong>Interest rate risk:</strong> bond prices move the opposite way to interest rates. If rates rise and you sell before maturity, you get less.</li>\n<li><strong>Default risk:</strong> the borrower may not be able to pay you back.</li>\n</ul>"
+    },
+    {
+      "id": "gics-and-deposit-insurance",
+      "heading": "GICs: a safe deposit with a set term",
+      "html": "<p>A <strong>guaranteed investment certificate (GIC)</strong> is a deposit at a bank, credit union or trust company. You leave your money there for a set <strong>term</strong>, earn interest, and get your original amount back at the end. GICs are among the safest investments, but they usually earn less than investments whose value moves with the market. Some can't be cashed in early, and others pay less interest if you do, so check before you buy.</p>\n<p>The <strong>Canada Deposit Insurance Corporation (CDIC)</strong> protects eligible deposits, including GICs, if a member institution fails. The limit is <strong>$100,000 per category, per member institution</strong>, including interest. Coverage is automatic. See <a href=\"https://www.cdic.ca/depositors/whats-covered/\">CDIC's \"What's covered\" page</a> for the full rules.</p>\n<div class=\"callout\"><p><strong>Not everything sold at a bank is insured.</strong> CDIC does not cover stocks, bonds, mutual funds, ETFs or crypto assets, even if you buy them at your bank. At B.C. credit unions, the Credit Union Deposit Insurance Corporation of B.C. (CUDIC) currently guarantees 100% of eligible deposits with no dollar limit, but it doesn't cover funds, ETFs or shares either.</p></div>\n<p>Budget 2026 <strong>proposes</strong> raising the CDIC limit to $250,000 and removing it for eligible deposits in registered and tax-free accounts. This is not law yet, so today's $100,000 limit still applies. See <a href=\"/news/budget-2026-deposit-insurance-250000-proposed-december-2026.html\">our news article on the proposal</a>.</p>"
+    },
+    {
+      "id": "funds-and-etfs",
+      "heading": "Mutual funds and ETFs: baskets of investments",
+      "html": "<p>A <strong>mutual fund</strong> pools money from many investors, and a professional manager buys a mix of investments that fits the fund's goal. You buy <strong>units</strong> at the <strong>net asset value (NAV)</strong>, the fund's value per unit, which is usually worked out once a day after markets close. If the NAV is $20 and you invest $1,000, you get 50 units. Before you buy a regular mutual fund, you must be given a short <strong>Fund Facts</strong> document showing what the fund holds, its risk rating and its fees.</p>\n<p>An <strong>exchange-traded fund (ETF)</strong> is also a basket, but its units trade on a stock exchange all day, like shares. Most ETFs try to follow an <strong>index</strong>, which usually costs less than paying a manager to pick investments. Read the <strong>ETF Facts</strong> document first. ETFs that use borrowing to multiply gains and losses (<strong>leveraged ETFs</strong>) can lose money fast. Regulators call them highly speculative, short-term investments.</p>\n<p>Every fund charges a yearly fee called the <strong>management expense ratio (MER)</strong>. <a href=\"/guides/investment-fees-mer-commissions-cost-over-time.html\">Lesson 4</a> shows how fees add up. A fund that holds bonds behaves very differently from one holding small new companies, so always look inside.</p>"
+    },
+    {
+      "id": "tax-basics",
+      "heading": "How each type is taxed",
+      "html": "<p>In a regular (non-registered) account, <strong>interest</strong> from bonds, GICs and savings is fully taxed as income. <strong>Dividends</strong> and <strong>capital gains</strong> (profit when you sell for more than you paid) are each taxed differently. Mutual funds pay out what they earn as <strong>distributions</strong>, and they usually reinvest them for you unless you ask for cash. You may still owe tax on those earnings.</p>\n<p>Inside a <strong>TFSA</strong> (tax-free savings account), interest, dividends and capital gains are generally tax-free, says the <a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/what.html\">CRA's TFSA page</a>. RRSPs and FHSAs have their own rules; see <a href=\"/guides/rrsp-tfsa-fhsa.html\">our guide to RRSPs, TFSAs and FHSAs</a>.</p>\n<p>One rule surprises many people. For a multi-year GIC, you must usually report the interest each year as it is earned, even if it is only paid at the end, and even without a T5 slip. See the <a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html\">CRA's page on reporting interest</a>.</p>\n<h3>A worked example (an illustration with made-up numbers)</h3>\n<p>Jas buys a three-year, $10,000 GIC in a regular account at 3% a year, compounded yearly and paid at the end. She receives nothing until year three, but she reports interest each year:</p>\n<ul>\n<li>Year 1: about $300</li>\n<li>Year 2: about $309</li>\n<li>Year 3: about $318</li>\n</ul>\n<p>That totals about $927. If the same GIC were in her TFSA, there would be nothing to report.</p>"
+    },
+    {
+      "id": "common-mistakes",
+      "heading": "Common mistakes",
+      "html": "<ul>\n<li>Thinking anything bought at a bank is insured. A mutual fund or ETF bought there is not.</li>\n<li>Putting more than $100,000 in one CDIC category at one institution.</li>\n<li>Locking money you may need soon into a GIC that can't be cashed early.</li>\n<li>Buying a fund without reading the Fund Facts or ETF Facts.</li>\n<li>Forgetting to report GIC interest every year because no cash was received.</li>\n<li>Not keeping purchase records and statements for tax time.</li>\n</ul>\n<p><strong>Next:</strong> Lesson 3 explains risk, return and diversification.</p>\n<p>See every lesson on the <a href=\"/courses/learn-to-invest.html\">Learn to invest course page</a>.</p>"
+    },
+    {
+      "id": "cdic-categories",
+      "deeper": true,
+      "heading": "Deposit insurance details: CDIC categories and CUDIC",
+      "html": "<p>Each CDIC category has its own $100,000 limit at each member institution:</p>\n<ul>\n<li>deposits in one name,</li>\n<li>joint deposits (one limit shared by all joint owners),</li>\n<li>RRSPs, RRIFs, TFSAs and FHSAs (one limit for each type of plan),</li>\n<li>RESPs and RDSPs ($100,000 per beneficiary), and</li>\n<li>deposits held in trust ($100,000 per beneficiary, if certain disclosure rules are met).</li>\n</ul>\n<p><em>An illustration:</em> Amrit has an $80,000 GIC in his own name and a $60,000 GIC in his TFSA at the same CDIC member bank. They are in different categories, so both are fully covered. If he had $130,000 of GICs in his own name there, $30,000 would be over the limit.</p>\n<p>CDIC says proposed changes to its coverage rules have not yet taken effect. Check its website before relying on these details for large amounts. For GICs bought through a brokerage account, coverage depends on whose name the GIC is held in, so ask your dealer. CUDIC covers GICs and deposits in RRSPs, RRIFs and TFSAs at B.C. credit unions; for market-linked term deposits it covers only your principal and any guaranteed minimum return.</p>"
+    },
+    {
+      "id": "gic-and-fund-details",
+      "deeper": true,
+      "heading": "GIC types and fund tax slips",
+      "html": "<ul>\n<li><strong>Fixed-rate GICs</strong> pay a set annual rate. <strong>Variable-rate GICs</strong> follow a reference rate such as prime. <strong>Market-linked GICs</strong> pay a return tied to a stock index; your principal is protected but the extra return is not.</li>\n<li>A federally regulated institution must tell you before you buy whether you can cash in a GIC early and how that affects your interest.</li>\n<li>The yearly-reporting rule applies to most compound-interest investments made in 1990 or later.</li>\n<li>If you hold bonds or funds that invest outside Canada, foreign tax and the T1135 form may apply; see our guide to <a href=\"/guides/foreign-income-india-foreign-tax-credit-t1135.html\">foreign income and the T1135</a>. This is an area where personal help is often worth it.</li>\n</ul>"
+    }
+  ],
+  "cta_heading": "Not sure how your GICs, funds and ETFs are taxed?",
+  "cta_text": "We're accountants, not investment advisers. We report GIC interest each year, check your investment tax slips, handle foreign funds and the T1135, help you choose which accounts to use, and set up the cost records you'll need. Book a free consultation.",
+  "sources": [
+    {
+      "title": "Types of investments (Ontario Securities Commission, GetSmarterAboutMoney.ca)",
+      "url": "https://www.getsmarteraboutmoney.ca/learning-path/getting-started/types-of-investments/"
+    },
+    {
+      "title": "How stocks and dividends work (Ontario Securities Commission, GetSmarterAboutMoney.ca)",
+      "url": "https://www.getsmarteraboutmoney.ca/learning-path/stocks/how-stocks-and-dividends-work/"
+    },
+    {
+      "title": "How bonds work (Ontario Securities Commission, GetSmarterAboutMoney.ca)",
+      "url": "https://www.getsmarteraboutmoney.ca/learning-path/bonds/how-bonds-work/"
+    },
+    {
+      "title": "What is a GIC and how does it work? (Ontario Securities Commission, GetSmarterAboutMoney.ca)",
+      "url": "https://www.getsmarteraboutmoney.ca/learning-path/gics/what-is-a-gic-and-how-does-it-work/"
+    },
+    {
+      "title": "How to buy and sell mutual funds (Ontario Securities Commission, GetSmarterAboutMoney.ca)",
+      "url": "https://www.getsmarteraboutmoney.ca/learning-path/mutual-funds-segregated-funds/how-to-buy-and-sell-mutual-funds/"
+    },
+    {
+      "title": "How exchange-traded funds (ETFs) work (Ontario Securities Commission, GetSmarterAboutMoney.ca)",
+      "url": "https://www.getsmarteraboutmoney.ca/learning-path/etfs/how-exchange-traded-funds-etfs-work/"
+    },
+    {
+      "title": "What are the different types of ETFs? (Ontario Securities Commission, GetSmarterAboutMoney.ca)",
+      "url": "https://www.getsmarteraboutmoney.ca/learning-path/etfs/what-are-the-different-types-of-exchange-traded-funds-etfs/"
+    },
+    {
+      "title": "Deposit insurance in Canada (Financial Consumer Agency of Canada)",
+      "url": "https://www.canada.ca/en/financial-consumer-agency/services/banking/deposit-insurance.html"
+    },
+    {
+      "title": "Guaranteed investment certificates and term deposits: know your rights (Financial Consumer Agency of Canada)",
+      "url": "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-investing/rights-guaranteed-investment-certificates.html"
+    },
+    {
+      "title": "What's covered (Canada Deposit Insurance Corporation)",
+      "url": "https://www.cdic.ca/depositors/whats-covered/"
+    },
+    {
+      "title": "Guaranteed investment certificates (Canada Deposit Insurance Corporation)",
+      "url": "https://www.cdic.ca/depositors/whats-covered/guaranteed-investment-certificates-gics/"
+    },
+    {
+      "title": "About CUDIC (BC Financial Services Authority)",
+      "url": "https://www.bcfsa.ca/public-resources/credit-union-deposit-insurance/about-cudic"
+    },
+    {
+      "title": "What is a TFSA? (Canada Revenue Agency)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/what.html"
+    },
+    {
+      "title": "Line 12100: Interest and other investment income (Canada Revenue Agency)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html"
+    }
+  ]
+}
