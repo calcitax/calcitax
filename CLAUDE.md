@@ -162,7 +162,6 @@ instead. Label any shorthand as our own (not an official name), and make any tab
 labelled illustration with its assumptions listed. Never give personalised investment advice.
 
 **Guide backlog** (ordered by estimated search demand, highest first):
-- Renting vs buying a home in Metro Vancouver: the full costs to compare (FCAC, CMHC, B.C. property transfer tax)
 - Budgeting and emergency funds: a simple Canadian plan (FCAC budget planner), with any rule of thumb labelled as one
 - Paying down debt: credit cards, lines of credit and consumer proposals explained (FCAC, Office of the Superintendent of Bankruptcy)
 - Secondary suites and rental units in B.C.: income tax, GST and available incentives
