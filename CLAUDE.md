@@ -17,6 +17,26 @@ Do not change the forms, the Worker or other pages unless the task asks for it.
 3. Commit with a clear message and push to `main`.
 4. After 2-3 minutes, confirm `https://calcitax.com/news/<slug>.html` returns the new article.
 
+## Owners' review before publishing (owners' request, December 3, 2026)
+
+The owners review each day's pieces in the evening, and they are published the next morning.
+- **Evening draft run (about 3:45 pm Vancouver time).** Researches and writes the NEXT day's news article, guide
+  and daily Instagram post (plus a "money tips" post on Sundays and Wednesdays, for Monday and Thursday), dated
+  for the next day, and saves them in `content/review/<publish-date>/`: `article.json`, `guide.json` (or
+  `lesson.json`), `instagram.png`, `instagram.json` (caption, alt text, style, colours, page link, source),
+  optionally `tips.png` and `tips.json`, `sources-checked.md` (every fact with its official URL) and
+  `status.json`. It sends the owners PDF previews and a notification. `content/` is not served, so nothing in a
+  review folder is public. Nothing is added to `content/guides/`, `content/news.json` or `public/` at this stage.
+- **Review (7-9 pm).** The owners reply in that run's conversation: "OK", changes, or "don't publish <piece>".
+  Changes are made in the review folder (re-checked against official sources), previews are re-sent, and
+  `status.json` records each piece as `approved`, `changed-approved` or `hold`, with a note.
+- **Morning publish run (about 5:41 am).** Publishes every piece not marked `hold`. If nobody replied, the drafts are
+  published as written (owners' choice). Before publishing, it re-reads each official source page and corrects or
+  drops any fact that has changed. Held pieces stay in their folder and are listed in the report. After
+  publishing, it sets `status.json` to `published`.
+- Instagram image and caption rules: `tools/social/daily-post-spec.md`. Money tips rules: `tools/social/tips-post-spec.md`.
+- When choosing topics, treat pieces in unpublished review folders as already covered.
+
 ## Editorial rules (these matter: articles go out under the firm's name)
 
 **Audience.** Individuals, families, newcomers and small-business owners in Metro Vancouver.
