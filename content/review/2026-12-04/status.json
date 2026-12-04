@@ -1,8 +1,13 @@
 {
  "publish_date": "2026-12-04",
- "article": "changed-approved",
+ "article": "pending",
  "guide": "pending",
- "instagram": "changed-approved",
+ "instagram": "pending",
  "tips": "none",
- "notes": "Dec 3 evening: owner flagged that the EV incentive stays at $5,000 in 2027. Confirmed on Transport Canada's program page (modified 2026-12-03): 'The 2026 EVAP incentive amounts have been extended through 2027.' Article rewritten (new slug federal-ev-incentive-stays-5000-through-2027-december-2026, expires 2027-12-31), Instagram image and caption updated. Guide unchanged, awaiting reply. Dec 3 evening re-check of every official source at the owner's request: article reworded ('new, registered for the first time', 'enrolled dealer'; overview and vehicle list pages not yet updated). Guide: removed 'free' (not stated on the Budget Planner page), the colour-icon description (not on the page), 'gifts' (FCAC says holiday expenses) and the phrase 'pay yourself first' (not FCAC wording); guide still pending owner's OK."
+ "held": [
+  "held/article-ev-incentive.json",
+  "held/instagram-ev-incentive.json",
+  "held/instagram-ev-incentive.png"
+ ],
+ "notes": "Dec 3 evening: EV incentive article and its Instagram post put on HOLD (moved to held/) at the owner's instruction, because two official Transport Canada pages disagree on 2027 amounts (program page modified 2026-12-03 says 2026 amounts extended through 2027; overview page modified 2026-10-16 and vehicle list page modified 2026-03-10 still show a drop on January 1, 2027). Do not publish anything in held/. Replacement article: EI maximum weekly benefit $749 for claims beginning on or after December 27, 2026 (all official pages consistent; re-checked Dec 3 evening). Guide re-checked against every source and reworded where the pages didn't say it word for word. All three pieces awaiting the owner's OK."
 }

@@ -33,7 +33,7 @@ The owners review each day's pieces in the evening, and they are published the n
 - **Morning publish run (about 5:41 am).** Publishes every piece not marked `hold`. If nobody replied, the drafts are
   published as written (owners' choice). Before publishing, it re-reads each official source page and corrects or
   drops any fact that has changed. Held pieces stay in their folder and are listed in the report. After
-  publishing, it sets `status.json` to `published`.
+  publishing, it sets `status.json` to `published`. Files in a review folder's `held/` subfolder are never published.
 - Instagram image and caption rules: `tools/social/daily-post-spec.md`. Money tips rules: `tools/social/tips-post-spec.md`.
 - When choosing topics, treat pieces in unpublished review folders as already covered.
 
@@ -86,6 +86,12 @@ there is a genuinely new development (then say what changed and link the earlier
   on an official page that day, leave it out; if a whole piece can't be, don't publish it and say why.
   Before publishing, check each fact in the piece against its official source and list those sources.
   Instagram posts use only facts from the published page that have an official source.
+- **Official pages that disagree (owners' rule, December 3, 2026).** Before drafting, read every official page
+  the piece relies on, including the program's main page, overview, Q&A and lists, and note each page's
+  "Date modified". If two official pages disagree on a fact the piece depends on (an amount, date, limit or
+  rule), drop that piece and choose another topic. Don't pick one page over the other, and don't publish it
+  with a note about the conflict. The morning run applies the same check before publishing, and holds any
+  piece whose sources now disagree.
 
 **Originality and copyright.** Write in your own words. No copying of sentences from sources;
 at most one short quotation (under 15 words) per article, in quotation marks with attribution.
