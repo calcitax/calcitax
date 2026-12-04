@@ -1,0 +1,25 @@
+{
+  "levels": {
+    "personal tax": "core",
+    "business and corporate tax": "core",
+    "everyday money": "core"
+  },
+  "lessons": [
+    {
+      "date": "2026-12-03",
+      "area": "personal tax",
+      "topic": "RRSP deduction limit for 2026: 18% of 2025 earned income, $33,810 cap, March 1, 2027 deadline, $2,000 overcontribution buffer",
+      "level": "core",
+      "official_sources": [
+        "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/what-happens-you-over-your-rrsp-prpp-deduction-limit.html",
+        "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4040/rrsps-other-registered-plans-retirement.html"
+      ],
+      "question": "Neha arrived in Canada in February 2025. 2025: T4 salary $70,000 (no workplace pension), $3,000 interest from a Canadian savings account. No earlier Canadian returns. She plans to put $15,000 into an RRSP in December 2026 and deduct it all on her 2026 return. What is her 2026 limit, does the interest count, is $15,000 a problem, and what do you tell her?",
+      "answered": "no",
+      "score": null,
+      "notes": ""
+    }
+  ]
+}
