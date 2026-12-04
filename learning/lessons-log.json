@@ -17,9 +17,9 @@
         "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4040/rrsps-other-registered-plans-retirement.html"
       ],
       "question": "Neha arrived in Canada in February 2025. 2025: T4 salary $70,000 (no workplace pension), $3,000 interest from a Canadian savings account. No earlier Canadian returns. She plans to put $15,000 into an RRSP in December 2026 and deduct it all on her 2026 return. What is her 2026 limit, does the interest count, is $15,000 a problem, and what do you tell her?",
-      "answered": "no",
-      "score": null,
-      "notes": ""
+      "answered": "yes",
+      "score": "partly right",
+      "notes": "Strengths: correct limit ($12,600 = 18% x $70,000), correctly excluded interest, knew the 1% tax and the 90-day filing, clear direct reply to the client. Gaps: missed the $2,000 overcontribution buffer (so $15,000 is allowed but $400 is taxed, not 'can't contribute'); 1% is per month, not one-time; 90 days runs from the end of the year (Form T1-OVP); earned income is a defined list (employment, self-employment, net rental, etc.), not 'all taxable income except interest and dividends'; did not mention checking the notice of assessment or the option to contribute now and deduct later. English: articles ('the maximum', 'last year's earnings'), 'at 1%' instead of '@', 'up to' (two words), passive 'this has to pay' -> 'you must pay'; put the answer first."
     }
   ]
 }
