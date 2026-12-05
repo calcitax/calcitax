@@ -1,8 +1,10 @@
 {
  "publish_date": "2026-12-05",
- "article": "pending",
- "guide": "pending",
- "instagram": "pending",
+ "article": "published",
+ "guide": "published",
+ "instagram": "published",
  "tips": "none",
- "notes": "Guide is Learn to invest Lesson 3 (lesson.json); Lesson 2 was published 2026-12-02, so Lesson 3 is due 2026-12-05. On publish, delete content/course-drafts/learn-to-invest/lesson-03.json."
+ "notes": "Guide is Learn to invest Lesson 3 (lesson.json); Lesson 2 was published 2026-12-02, so Lesson 3 is due 2026-12-05. On publish, delete content/course-drafts/learn-to-invest/lesson-03.json.",
+ "published_at": "2026-12-05 04:54 PST",
+ "morning_notes": "No owner reply; published as drafted. Morning re-check (Dec 5): all article facts confirmed on official pages (benefits calendar now modified 2026-12-04, dates unchanged; Bill C-42 still at third reading in the Senate, no Royal Assent). Lesson: FCAC investing page could not be loaded today, so it was removed from sources and the quick version's 'nothing is completely risk-free' became 'investing returns are not guaranteed' (OSC page); CSA Client Focused Reforms link updated to its current URL."
 }

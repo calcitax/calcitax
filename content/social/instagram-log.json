@@ -1,49 +1,60 @@
 [
-  {
-    "date": "2026-11-30",
-    "topic": "Credit scores and credit reports: how to check yours for free",
-    "image": "public/social/2026-11-30.png",
-    "page": "https://calcitax.com/guides/credit-score-credit-report-canada-check-free-improve.html",
-    "posted": "no"
-  },
-  {
-    "date": "2026-12-01",
-    "topic": "2027 TFSA limit $7,500 and 2.6% indexation of tax brackets and credits",
-    "image": "public/social/2026-12-01.png",
-    "page": "https://calcitax.com/news/tfsa-limit-2027-7500-tax-brackets-indexed-2-6-percent-december-2026.html",
-    "posted": "yes"
-  },
-  {
-    "date": "2026-12-02",
-    "topic": "Budget 2026 proposes raising CDIC deposit insurance to $250,000 (not law yet)",
-    "style": "A",
-    "image": "public/social/2026-12-02.png",
-    "page": "https://calcitax.com/news/budget-2026-deposit-insurance-250000-proposed-december-2026.html",
-    "official_source": "Canada Deposit Insurance Corporation (cdic.ca); Budget 2026 (budget.canada.ca)",
-    "buffer_post_id": "6b102643b0432699913b0adf",
-    "posted": "yes",
-    "colours": "green"
-  },
-  {
-    "date": "2026-12-03",
-    "topic": "Renting vs buying a home in Metro Vancouver: full costs (closing costs, B.C. rent increase limit, first-time buyer property transfer tax exemption)",
-    "style": "B",
-    "colours": "cream",
-    "image": "public/social/2026-12-03.png",
-    "page": "https://calcitax.com/guides/renting-vs-buying-home-metro-vancouver-costs-compare.html",
-    "official_source": "Financial Consumer Agency of Canada (canada.ca); Government of B.C. (gov.bc.ca)",
-    "buffer_post_id": "6b1169c80e91d24230c7cd4e",
-    "posted": "yes"
-  },
-  {
-    "date": "2026-12-04",
-    "topic": "EI maximum weekly benefit rises from $729 to $749 for claims beginning on or after December 27, 2026",
-    "style": "A",
-    "colours": "cream",
-    "image": "public/social/2026-12-04.png",
-    "page": "https://calcitax.com/news/ei-maximum-weekly-benefit-rises-to-749-december-2026.html",
-    "official_source": "Employment and Social Development Canada (canada.ca): Important notice about maximum insurable earnings for 2027",
-    "buffer_post_id": "6b12ba9ab8335b08b4ffeea6",
-    "posted": "yes"
-  }
+ {
+  "date": "2026-11-30",
+  "topic": "Credit scores and credit reports: how to check yours for free",
+  "image": "public/social/2026-11-30.png",
+  "page": "https://calcitax.com/guides/credit-score-credit-report-canada-check-free-improve.html",
+  "posted": "no"
+ },
+ {
+  "date": "2026-12-01",
+  "topic": "2027 TFSA limit $7,500 and 2.6% indexation of tax brackets and credits",
+  "image": "public/social/2026-12-01.png",
+  "page": "https://calcitax.com/news/tfsa-limit-2027-7500-tax-brackets-indexed-2-6-percent-december-2026.html",
+  "posted": "yes"
+ },
+ {
+  "date": "2026-12-02",
+  "topic": "Budget 2026 proposes raising CDIC deposit insurance to $250,000 (not law yet)",
+  "style": "A",
+  "image": "public/social/2026-12-02.png",
+  "page": "https://calcitax.com/news/budget-2026-deposit-insurance-250000-proposed-december-2026.html",
+  "official_source": "Canada Deposit Insurance Corporation (cdic.ca); Budget 2026 (budget.canada.ca)",
+  "buffer_post_id": "6b102643b0432699913b0adf",
+  "posted": "yes",
+  "colours": "green"
+ },
+ {
+  "date": "2026-12-03",
+  "topic": "Renting vs buying a home in Metro Vancouver: full costs (closing costs, B.C. rent increase limit, first-time buyer property transfer tax exemption)",
+  "style": "B",
+  "colours": "cream",
+  "image": "public/social/2026-12-03.png",
+  "page": "https://calcitax.com/guides/renting-vs-buying-home-metro-vancouver-costs-compare.html",
+  "official_source": "Financial Consumer Agency of Canada (canada.ca); Government of B.C. (gov.bc.ca)",
+  "buffer_post_id": "6b1169c80e91d24230c7cd4e",
+  "posted": "yes"
+ },
+ {
+  "date": "2026-12-04",
+  "topic": "EI maximum weekly benefit rises from $729 to $749 for claims beginning on or after December 27, 2026",
+  "style": "A",
+  "colours": "cream",
+  "image": "public/social/2026-12-04.png",
+  "page": "https://calcitax.com/news/ei-maximum-weekly-benefit-rises-to-749-december-2026.html",
+  "official_source": "Employment and Social Development Canada (canada.ca): Important notice about maximum insurable earnings for 2027",
+  "buffer_post_id": "6b12ba9ab8335b08b4ffeea6",
+  "posted": "yes"
+ },
+ {
+  "date": "2026-12-05",
+  "topic": "Holiday benefit payment dates: CCB on December 11, 2026 then January 20, 2027; CPP and OAS December 22; CGEB January 5, 2027",
+  "style": "B",
+  "colours": "sage",
+  "image": "public/social/2026-12-05.png",
+  "page": "https://calcitax.com/news/child-benefit-december-11-holiday-payment-dates-december-2026.html",
+  "official_source": "Government of Canada (canada.ca): Benefits payment dates",
+  "buffer_post_id": "",
+  "posted": "no"
+ }
 ]
