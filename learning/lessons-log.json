@@ -20,6 +20,25 @@
       "answered": "yes",
       "score": "partly right",
       "notes": "Strengths: correct limit ($12,600 = 18% x $70,000), correctly excluded interest, knew the 1% tax and the 90-day filing, clear direct reply to the client. Gaps: missed the $2,000 overcontribution buffer (so $15,000 is allowed but $400 is taxed, not 'can't contribute'); 1% is per month, not one-time; 90 days runs from the end of the year (Form T1-OVP); earned income is a defined list (employment, self-employment, net rental, etc.), not 'all taxable income except interest and dividends'; did not mention checking the notice of assessment or the option to contribute now and deduct later. English: articles ('the maximum', 'last year's earnings'), 'at 1%' instead of '@', 'up to' (two words), passive 'this has to pay' -> 'you must pay'; put the answer first."
+    },
+    {
+      "date": "2026-12-04",
+      "area": "business and corporate tax",
+      "topic": "GST/HST registration: $30,000 small supplier threshold (single-quarter and four-quarter tests, associates, what counts), mandatory registration for taxi/ride-sharing, voluntary registration",
+      "level": "core",
+      "official_sources": [
+        "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/when-register-charge",
+        "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/2-2/small-suppliers.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/E-15/section-148.html",
+        "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/gi-196/gst-hst-commercial-ride-sharing-services.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html",
+        "https://www2.gov.bc.ca/gov/content/taxes/sales-taxes/pst/register"
+      ],
+      "question": "Priya: bookkeeping fees 2026 Q1 $4,000, Q2 $5,000, Q3 $6,000, Q4 $7,000; Uber since Sept 1 ($2,000 Q3, $4,000 Q4 so far); never registered; expects a $5,000 bookkeeping job in January 2027. Must she register, from when, and must she charge GST on bookkeeping fees now and in early 2027?",
+      "answer_key_notes": "Must register as ride-sharing driver effective Sept 1, 2026 (first fare), regardless of revenue; overdue. GI-196: registration for ride-sharing alone does not require GST on other supplies while combined taxable supplies stay <= $30,000. 2026 combined = $28,000, so she is a small supplier for bookkeeping through Q1 2027 and April 2027. Four quarters Q2 2026-Q1 2027 = 5+6+7+2+4 = $24,000 plus Q1 2027 ($5,000 bookkeeping + Uber fares) likely > $30,000, so she stops being a small supplier at end of April 2027 and charges GST on all taxable supplies from her next supply after that (or sooner if a single quarter exceeds $30,000). Watch quarterly totals; consider ITCs; B.C. PST generally not relevant to bookkeeping services.",
+      "answered": "no",
+      "score": "",
+      "notes": ""
     }
   ]
 }
