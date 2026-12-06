@@ -36,9 +36,9 @@
       ],
       "question": "Priya: bookkeeping fees 2026 Q1 $4,000, Q2 $5,000, Q3 $6,000, Q4 $7,000; Uber since Sept 1 ($2,000 Q3, $4,000 Q4 so far); never registered; expects a $5,000 bookkeeping job in January 2027. Must she register, from when, and must she charge GST on bookkeeping fees now and in early 2027?",
       "answer_key_notes": "Must register as ride-sharing driver effective Sept 1, 2026 (first fare), regardless of revenue; overdue. GI-196: registration for ride-sharing alone does not require GST on other supplies while combined taxable supplies stay <= $30,000. 2026 combined = $28,000, so she is a small supplier for bookkeeping through Q1 2027 and April 2027. Four quarters Q2 2026-Q1 2027 = 5+6+7+2+4 = $24,000 plus Q1 2027 ($5,000 bookkeeping + Uber fares) likely > $30,000, so she stops being a small supplier at end of April 2027 and charges GST on all taxable supplies from her next supply after that (or sooner if a single quarter exceeds $30,000). Watch quarterly totals; consider ITCs; B.C. PST generally not relevant to bookkeeping services.",
-      "answered": "no",
-      "score": "",
-      "notes": ""
+      "answered": "yes",
+      "score": "partly right",
+      "notes": "Strengths: knew ride-sharing drivers must register regardless of revenue, correct effective date (Sept 1, first fare), knew single-quarter and multi-quarter tests, gross revenue before expenses, exempt supplies excluded. Gaps: missed GI-196 point that ride-sharing registration alone does not require GST on other supplies while combined taxable supplies <= $30,000 (2026 total $28,000), so wrongly said charge GST on all supplies from Sept 1; four-quarter test effect is end of month after the quarter, not next invoice; did not apply the rolling window to 2027 (room $6,000 in Q1 2027, likely GST on bookkeeping from May 2027); did not mention late registration / GST owing on fares since Sept or ITCs. English: answer first with short sentences; 'register for GST' not 'get yourself as GST registered'; 'bookkeeping' one word, avoid 'supplies' with clients; articles ('a rolling test'); 'revenue/sales' rather than Indian 'turnover'; '$30,000' with comma; 'across in' error."
     }
   ]
 }
