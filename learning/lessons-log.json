@@ -39,6 +39,24 @@
       "answered": "yes",
       "score": "partly right",
       "notes": "Strengths: knew ride-sharing drivers must register regardless of revenue, correct effective date (Sept 1, first fare), knew single-quarter and multi-quarter tests, gross revenue before expenses, exempt supplies excluded. Gaps: missed GI-196 point that ride-sharing registration alone does not require GST on other supplies while combined taxable supplies <= $30,000 (2026 total $28,000), so wrongly said charge GST on all supplies from Sept 1; four-quarter test effect is end of month after the quarter, not next invoice; did not apply the rolling window to 2027 (room $6,000 in Q1 2027, likely GST on bookkeeping from May 2027); did not mention late registration / GST owing on fares since Sept or ITCs. English: answer first with short sentences; 'register for GST' not 'get yourself as GST registered'; 'bookkeeping' one word, avoid 'supplies' with clients; articles ('a rolling test'); 'revenue/sales' rather than Indian 'turnover'; '$30,000' with comma; 'across in' error. Follow-up (2026-12-06): asked for a full worked answer; sent quarter-by-quarter table (2026 total $28,000; Q2 2026-Q1 2027 $33,000 -> GST on bookkeeping from first invoice after April 30, 2027), single-quarter contrast, action list and model client answer."
+    },
+    {
+      "date": "2026-12-06",
+      "area": "everyday money",
+      "topic": "FHSA: open by December 31 to start room ($8,000/year, $40,000 lifetime, carryforward up to $8,000), no 60-day rule, opening vs withdrawal first-time buyer tests, foreign homes count",
+      "level": "core",
+      "official_sources": [
+        "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/opening-your-fhsas.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/contributing-your-fhsa.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/tax-deductions-fhsa-contributions.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/withdrawals-transfers-out-your-fhsas.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/closing-your-fhsa.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/definitions.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.6.html"
+      ],
+      "question": "Karan, 30, single, moved from Chandigarh to Surrey in 2023 and rents; in India he lived in his father's flat and has never owned a home. No spare cash until February 2027. Plans to open an FHSA then, put in $8,000 and deduct it on his 2026 return 'like an RRSP'. In January 2027 he marries Simran and moves into the condo she owns and lives in. They hope to buy a home together in late 2027. Can he open one, does the plan work, and what should he do before December 31?",
+      "answer_key_notes": "Eligible today: father's flat does not count (not owned by him or a spouse). February plan fails twice: (1) after marrying and living in Simran's condo he fails the opening test; (2) first-60-days contributions are not deductible for the prior year. Open in December 2026 even with a small or nil amount: $8,000 room starts; nothing contributed -> $16,000 room in 2027. February contribution deductible on 2027 or later return. File Schedule 15 with 2026 return. Withdrawal test looks only at homes he owned, so living in Simran's condo does not block a qualifying withdrawal (if he doesn't become an owner of it). Simran: current owner-occupier, cannot open one. He must be the contributor/deductor; RC725; written agreement; buy before Oct 1 of the year after withdrawal.",
+      "answered": "no"
     }
   ]
 }
