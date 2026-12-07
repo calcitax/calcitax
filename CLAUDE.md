@@ -189,7 +189,6 @@ labelled illustration with its assumptions listed. Never give personalised inves
 
 **Guide backlog** (ordered by estimated search demand, highest first):
 - Secondary suites and rental units in B.C.: income tax, GST and available incentives
-- Buying or leasing a vehicle for your business: CCA limits, interest and lease limits, logbooks (CRA)
 
 ## Courses (the "Courses" tab)
 

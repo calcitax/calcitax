@@ -67,5 +67,16 @@
   "official_source": "Office of the Superintendent of Bankruptcy (ised-isde.canada.ca): You owe money – consumer proposals; Bankruptcy and Insolvency Act s. 66.11 (laws-lois.justice.gc.ca)",
   "posted": "yes",
   "buffer_post_id": "6b155d811c202fc1dc8b394c"
+ },
+ {
+  "date": "2026-12-07",
+  "topic": "November 2026 jobs report: unemployment 6.4% in Canada, 5.9% in B.C., 6.6% in the Vancouver area",
+  "style": "B",
+  "colours": "cream",
+  "image": "public/social/2026-12-07.png",
+  "page": "https://calcitax.com/news/unemployment-falls-canada-bc-vancouver-6-6-percent-december-2026.html",
+  "official_source": "Statistics Canada: Labour Force Survey, November 2026 (statcan.gc.ca)",
+  "buffer_post_id": "",
+  "posted": "no"
  }
 ]

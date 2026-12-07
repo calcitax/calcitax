@@ -20,5 +20,30 @@
     "buffer_post_id": "6b102ea7f00d5d886b02d355",
     "posted": "yes",
     "colours": "cream"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "6 money tips to know in your 20s",
+    "tips": [
+      "ON SIDE HUSTLES: Gig and freelance pay counts as income. Report all of it on your tax return.",
+      "ON CRYPTO: It's not just about selling. Swapping or spending crypto can mean tax too.",
+      "ON BUY NOW, PAY LATER: It's borrowing, even at 0%. Miss a payment and you may pay fees.",
+      "ON YOUR TFSA: Growth is generally tax-free, even when you take the money out.",
+      "ON YOUR FIRST HOME: An FHSA can lower your tax now, and comes out tax-free for a qualifying home.",
+      "ON CREDIT SCORES: Checking your own score won't hurt it. You can see your Equifax score for free."
+    ],
+    "colours": "sage",
+    "image": "public/social/tips-2026-12-07.png",
+    "official_sources": [
+      "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/platform-economy/gig-economy.html",
+      "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/cryptocurrency-guide/income-crypto-transactions.html",
+      "https://www.canada.ca/en/financial-consumer-agency/services/loans/buy-now-pay-later.html",
+      "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/what.html",
+      "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html",
+      "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/withdrawals-transfers-out-your-fhsas.html",
+      "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/order-credit-report.html"
+    ],
+    "buffer_post_id": "",
+    "posted": "no"
   }
 ]
