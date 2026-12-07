@@ -42,9 +42,27 @@ Illustrations: 12,000 / 20,000 = 60%; $6,000 x 60% = $3,600; $350 x 60% = $210; 
 - Home-to-work driving for self-employed people: not covered on the CRA pages read (stated only for company cars).
 - 2027 limits: no official announcement found.
 
-## Money tips post
+## Added after owner's review (evening of December 6)
+
+All news and Instagram numbers re-checked: no differences. October comparison (Canada 6.7%, B.C. 6.3%) also confirmed at https://www150.statcan.gc.ca/n1/daily-quotidien/261106/dq261106a-eng.htm
+
+| New fact in the guide's corporation section | Official URL | Support |
+|---|---|---|
+| Standby charge 24% (simplified) or 2% per 30 days; cost includes GST/PST; leased: 2/3 of monthly cost, excluding insurance | https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/benefits-allowances/automobile/automobile-motor-vehicle-benefits/automobile.html (modified 2026-11-18) | Formulas on page; also T4130 |
+| Reduced charge: three conditions; multiply by personal km / (1,667 x days / 30); logbook needed | same; https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html (modified 2026-08-17) | Conditions and formula |
+| Operating benefit $0.34 per personal km, 2026 | https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/benefits-allowances/automobile/automobile-motor-vehicle-benefits/automobile.html | Rate table |
+| Price ceiling doesn't cap the benefit | same | Cost used is the full cost; no ceiling in the method |
+
+Illustration: $50,000 x 24% = $12,000; x 5,000 / 20,004 = $2,999; 15,000 x $0.34 = $5,100; 5,000 x $0.34 = $1,700; totals $17,100 and $4,699; 5,000 x $0.73 + 10,000 x $0.67 = $10,350.
+
+## Money tips post (new: 6 money tips for your 20s)
 
 | Tip | Official URL | Date modified |
 |---|---|---|
-| Parcel texts, gift card payments, donations, prizes, big deals | https://antifraudcentre-centreantifraude.ca/features-vedette/2021/11/holiday-fetes-eng.htm | 2026-11-30 |
-| CRA: won't threaten arrest, won't send refunds by e-transfer or text | https://www.canada.ca/en/revenue-agency/corporate/scams-fraud/recognize-scam.html | 2026-11-13 |
+| Side hustles: report all self-employment income | https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/platform-economy/gig-economy.html | 2025-01-31 |
+| Crypto: selling, swapping and spending are dispositions | https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/cryptocurrency-guide/income-crypto-transactions.html | 2025-12-03 |
+| Buy now, pay later: credit; usually fees if a payment is missed | https://www.canada.ca/en/financial-consumer-agency/services/loans/buy-now-pay-later.html | 2025-10-14 |
+| TFSA: generally tax-free, even on withdrawal | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/what.html | 2026-09-17 |
+| FHSA: generally deductible | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html | 2026-02-02 |
+| FHSA: qualifying withdrawals tax-free | https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/withdrawals-transfers-out-your-fhsas.html | 2026-02-10 |
+| Checking your credit score doesn't affect it; Equifax score free in all provinces | https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/order-credit-report.html | 2026-11-04 |

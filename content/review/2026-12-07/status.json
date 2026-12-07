@@ -1,8 +1,8 @@
 {
  "publish_date": "2026-12-07",
- "article": "pending",
- "guide": "pending",
- "instagram": "pending",
+ "article": "approved",
+ "guide": "changed-approved",
+ "instagram": "approved",
  "tips": "pending",
- "notes": "Guide is from the backlog (business vehicles, moved ahead of secondary suites because year-end is when people buy). On publish, remove the vehicle topic from the CLAUDE.md guide backlog. Lesson 4 is due 2026-12-08. The guide deliberately leaves out GST input tax credit vehicle limits and first-year CCA figures: official CRA pages differ or are unsettled (see sources-checked.md). Don't add them."
+ "notes": "Guide is from the backlog (business vehicles, moved ahead of secondary suites because year-end is when people buy). On publish, remove the vehicle topic from the CLAUDE.md guide backlog. Lesson 4 is due 2026-12-08. The guide deliberately leaves out GST input tax credit vehicle limits and first-year CCA figures: official CRA pages differ or are unsettled (see sources-checked.md). Don't add them. Dec 6 evening: owner approved the article and Instagram post subject to a number check; all numbers re-checked against Statistics Canada, Bank of Canada and canada.ca, no differences. Guide approved, with a more detailed corporation section and worked examples added at the owner's request (deliberately longer than the 500-word 'deeper' limit). Owner asked to replace the holiday scam tips post: new tips post '6 money tips for your 20s' is in tips.png/tips.json. The owner hasn't replied about the new tips post yet; publish unless told to hold."
 }
