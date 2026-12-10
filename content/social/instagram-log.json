@@ -78,5 +78,16 @@
   "official_source": "Statistics Canada: Labour Force Survey, November 2026 (statcan.gc.ca)",
   "buffer_post_id": "6b16ace8bdbc5be186d137e6",
   "posted": "yes"
+ },
+ {
+  "date": "2026-12-10",
+  "topic": "Bank of Canada raises its policy interest rate by 0.25 points to 2.75% on December 9, 2026 (from 2.5%); what it means for variable-rate mortgages, lines of credit and savings",
+  "style": "A",
+  "colours": "sky",
+  "image": "public/social/2026-12-10.png",
+  "page": "https://calcitax.com/news/bank-of-canada-raises-rate-to-2-75-percent-december-2026.html",
+  "official_source": "Bank of Canada (bankofcanada.ca): home page policy interest rate 2.75%, Dec 9, 2026; October 28, 2026 rate announcement (2.5%)",
+  "buffer_post_id": "",
+  "posted": "no"
  }
 ]

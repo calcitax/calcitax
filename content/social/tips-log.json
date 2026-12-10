@@ -1,49 +1,72 @@
 [
-  {
-    "date": "2026-12-02",
-    "title": "6 money habits that build wealth over time",
-    "tips": [
-      "pay yourself on payday (automatic transfer)",
-      "emergency fund 3-6 months of expenses",
-      "needs vs wants, track spending for a month",
-      "pay credit card in full by due date",
-      "diversify (eggs in one basket)",
-      "start early, compound interest"
-    ],
-    "image": "public/social/tips-2026-12-02.png",
-    "official_sources": [
-      "https://www.canada.ca/en/financial-consumer-agency/services/savings-investments/setting-up-emergency-funds.html",
-      "https://www.canada.ca/en/financial-consumer-agency/services/make-budget.html",
-      "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
-      "https://www.canada.ca/en/financial-consumer-agency/services/financial-basics/financial-basics-videos/financial-basics-video-saving-investing.html"
-    ],
-    "buffer_post_id": "6b102ea7f00d5d886b02d355",
-    "posted": "yes",
-    "colours": "cream"
-  },
-  {
-    "date": "2026-12-07",
-    "title": "6 money tips to know in your 20s",
-    "tips": [
-      "ON SIDE HUSTLES: Gig and freelance pay counts as income. Report all of it on your tax return.",
-      "ON CRYPTO: It's not just about selling. Swapping or spending crypto can mean tax too.",
-      "ON BUY NOW, PAY LATER: It's borrowing, even at 0%. Miss a payment and you may pay fees.",
-      "ON YOUR TFSA: Growth is generally tax-free, even when you take the money out.",
-      "ON YOUR FIRST HOME: An FHSA can lower your tax now, and comes out tax-free for a qualifying home.",
-      "ON CREDIT SCORES: Checking your own score won't hurt it. You can see your Equifax score for free."
-    ],
-    "colours": "sage",
-    "image": "public/social/tips-2026-12-07.png",
-    "official_sources": [
-      "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/platform-economy/gig-economy.html",
-      "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/cryptocurrency-guide/income-crypto-transactions.html",
-      "https://www.canada.ca/en/financial-consumer-agency/services/loans/buy-now-pay-later.html",
-      "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/what.html",
-      "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html",
-      "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/withdrawals-transfers-out-your-fhsas.html",
-      "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/order-credit-report.html"
-    ],
-    "buffer_post_id": "6b16acf3fc1c5fcb1c3f6a9f",
-    "posted": "yes"
-  }
+ {
+  "date": "2026-12-02",
+  "title": "6 money habits that build wealth over time",
+  "tips": [
+   "pay yourself on payday (automatic transfer)",
+   "emergency fund 3-6 months of expenses",
+   "needs vs wants, track spending for a month",
+   "pay credit card in full by due date",
+   "diversify (eggs in one basket)",
+   "start early, compound interest"
+  ],
+  "image": "public/social/tips-2026-12-02.png",
+  "official_sources": [
+   "https://www.canada.ca/en/financial-consumer-agency/services/savings-investments/setting-up-emergency-funds.html",
+   "https://www.canada.ca/en/financial-consumer-agency/services/make-budget.html",
+   "https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/pay-off-credit-card.html",
+   "https://www.canada.ca/en/financial-consumer-agency/services/financial-basics/financial-basics-videos/financial-basics-video-saving-investing.html"
+  ],
+  "buffer_post_id": "6b102ea7f00d5d886b02d355",
+  "posted": "yes",
+  "colours": "cream"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "6 money tips to know in your 20s",
+  "tips": [
+   "ON SIDE HUSTLES: Gig and freelance pay counts as income. Report all of it on your tax return.",
+   "ON CRYPTO: It's not just about selling. Swapping or spending crypto can mean tax too.",
+   "ON BUY NOW, PAY LATER: It's borrowing, even at 0%. Miss a payment and you may pay fees.",
+   "ON YOUR TFSA: Growth is generally tax-free, even when you take the money out.",
+   "ON YOUR FIRST HOME: An FHSA can lower your tax now, and comes out tax-free for a qualifying home.",
+   "ON CREDIT SCORES: Checking your own score won't hurt it. You can see your Equifax score for free."
+  ],
+  "colours": "sage",
+  "image": "public/social/tips-2026-12-07.png",
+  "official_sources": [
+   "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/platform-economy/gig-economy.html",
+   "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/cryptocurrency-guide/income-crypto-transactions.html",
+   "https://www.canada.ca/en/financial-consumer-agency/services/loans/buy-now-pay-later.html",
+   "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/what.html",
+   "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html",
+   "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/withdrawals-transfers-out-your-fhsas.html",
+   "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/order-credit-report.html"
+  ],
+  "buffer_post_id": "6b16acf3fc1c5fcb1c3f6a9f",
+  "posted": "yes"
+ },
+ {
+  "date": "2026-12-10",
+  "title": "5 year-end money moves",
+  "tips": [
+   "ON YOUR TFSA: Need to take money out? Do it by Dec 31. The room comes back on January 1.",
+   "ON YOUR FHSA: Want a 2026 deduction? Contribute by Dec 31. January money won't count for 2026.",
+   "ON YOUR RESP: The government adds 20% on the first $2,500 you put in each year: up to $500 a child.",
+   "ON DONATIONS: Keep official receipts. Gifts you do not claim now can be claimed in the next 5 years.",
+   "ON DEBT: Rates went up again on December 9. Pay off your highest-interest debt first."
+  ],
+  "colours": "sky",
+  "image": "public/social/tips-2026-12-10.png",
+  "official_sources": [
+   "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/withdraw.html",
+   "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/tax-deductions-fhsa-contributions.html",
+   "https://www.canada.ca/en/services/benefits/education/education-savings/estimating-amounts.html",
+   "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/p113/p113-gifts-income-tax.html",
+   "https://www.bankofcanada.ca/",
+   "https://www.canada.ca/en/financial-consumer-agency/services/interest-rates-rise.html"
+  ],
+  "buffer_post_id": "",
+  "posted": "no"
+ }
 ]
