@@ -57,6 +57,20 @@
       "question": "Karan, 30, single, moved from Chandigarh to Surrey in 2023 and rents; in India he lived in his father's flat and has never owned a home. No spare cash until February 2027. Plans to open an FHSA then, put in $8,000 and deduct it on his 2026 return 'like an RRSP'. In January 2027 he marries Simran and moves into the condo she owns and lives in. They hope to buy a home together in late 2027. Can he open one, does the plan work, and what should he do before December 31?",
       "answer_key_notes": "Eligible today: father's flat does not count (not owned by him or a spouse). February plan fails twice: (1) after marrying and living in Simran's condo he fails the opening test; (2) first-60-days contributions are not deductible for the prior year. Open in December 2026 even with a small or nil amount: $8,000 room starts; nothing contributed -> $16,000 room in 2027. February contribution deductible on 2027 or later return. File Schedule 15 with 2026 return. Withdrawal test looks only at homes he owned, so living in Simran's condo does not block a qualifying withdrawal (if he doesn't become an owner of it). Simran: current owner-occupier, cannot open one. He must be the contributor/deductor; RC725; written agreement; buy before Oct 1 of the year after withdrawal.",
       "answered": "no"
+    },
+    {
+      "date": "2026-12-09",
+      "area": "personal tax",
+      "topic": "TFSA: annual limit ($7,000 for 2025 and 2026), carry-forward, withdrawals restored only on January 1 of next year, re-contribution trap and 1% monthly tax on excess",
+      "level": "core",
+      "official_sources": [
+        "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/withdraw.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/overcontribute.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/before.html"
+      ],
+      "question": "Simran has used all her TFSA room. On December 10, 2026 she withdraws $12,000 for a car deposit. She wants to put $12,000 back on December 20 from savings, or wait until her bonus in February 2027. What happens under each plan, and how does she check her room?",
+      "answer_key_notes": "Withdrawal restored only Jan 1, 2027 (plus 2027 limit). Dec 20 recontribution with no other room = excess, taxed 1% per month while it remains ($120/month on $12,000), must file TFSA return, withdraw promptly. Waiting until after Jan 1 is fine. Check room in CRA account (page says updated room appears from April 2026 for 2025 records) and with institution; room is one total across all TFSAs.",
+      "answered": "no"
     }
   ]
 }
