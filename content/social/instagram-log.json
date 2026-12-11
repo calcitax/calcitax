@@ -98,7 +98,8 @@
   "image": "public/social/2026-12-11.png",
   "page": "https://calcitax.com/guides/when-is-my-tax-return-due-canada.html",
   "official_source": "Canada Revenue Agency (canada.ca): Filing due dates for the tax return; Income Tax Act s. 150 (laws-lois.justice.gc.ca)",
-  "buffer_post_id": "",
-  "posted": "no"
+  "buffer_post_id": "6b1bf560fa274dba8055cbf4",
+  "posted": "yes",
+  "note": "Buffer status was still \"sending\" (no error) about 5 minutes after shareNow on December 11, 2026."
  }
 ]
