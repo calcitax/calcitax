@@ -71,6 +71,23 @@
       "question": "Simran has used all her TFSA room. On December 10, 2026 she withdraws $12,000 for a car deposit. She wants to put $12,000 back on December 20 from savings, or wait until her bonus in February 2027. What happens under each plan, and how does she check her room?",
       "answer_key_notes": "Withdrawal restored only Jan 1, 2027 (plus 2027 limit). Dec 20 recontribution with no other room = excess, taxed 1% per month while it remains ($120/month on $12,000), must file TFSA return, withdraw promptly. Waiting until after Jan 1 is fine. Check room in CRA account (page says updated room appears from April 2026 for 2025 records) and with institution; room is one total across all TFSAs.",
       "answered": "no"
+    },
+    {
+      "date": "2026-12-10",
+      "area": "business and corporate tax",
+      "topic": "Income tax instalments for self-employed individuals: $3,000 threshold (2026 and 2025 or 2024), Dec 15 due date, three calculation options, interest and penalty",
+      "level": "core",
+      "official_sources": [
+        "https://www.canada.ca/en/revenue-agency/services/payments/payments-cra/individual-payments/income-tax-instalments/who-pays-instalments.html",
+        "https://www.canada.ca/en/revenue-agency/services/payments/payments-cra/individual-payments/income-tax-instalments/options-calculate.html",
+        "https://www.canada.ca/en/revenue-agency/services/payments/payments-cra/individual-payments/income-tax-instalments/due-dates.html",
+        "https://www.canada.ca/en/revenue-agency/services/payments/payments-cra/individual-payments/income-tax-instalments/interest-penalty-charges.html",
+        "https://www.canada.ca/content/dam/cra-arc/migration/cra-arc/tx/ndvdls/tpcs/ncm-tx/pymnts/nstlmnts/Instalment-chart-fill-26e.pdf",
+        "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002/t4002-3.html"
+      ],
+      "question": "Harpreet, freelance designer: net tax owing 2024 $2,500, 2025 $9,000, 2026 expected ~$14,000; paid nothing in 2026; says CRA sent no reminders so he owes nothing. Dec 10: must he pay, which option for Dec 15, what if late, what to tell him?",
+      "answer_key_notes": "Yes: 2026 > $3,000 and 2025 > $3,000 (2025 or 2024 test met). No reminder does not remove the obligation; check CRA account. Dec 15 (Tuesday). Prior-year option: 2025 chart total/4 (incl. CPP); current-year option if estimate higher; no-calc amount from reminder. Late/short: interest compounded daily at prescribed rate, ignored if $25 or less; penalty only if interest > $1,000 (formula in interest page); overpaying Dec 15 earns non-refundable credit interest for same year. Note: reminder wording on page: interest applies if a reminder showing an amount due was received; if no reminder was sent, advise checking account and paying anyway. Balance due April 30, 2027.",
+      "answered": "no"
     }
   ]
 }
