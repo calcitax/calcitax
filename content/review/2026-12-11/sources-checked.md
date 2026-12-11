@@ -54,3 +54,8 @@ All pages below were read on December 10, 2026. "Modified" = the page's Date mod
 ## Instagram (guide)
 
 Facts used: April 30, 2027 for most people; June 15, 2027 for self-employed; pay any tax by April 30 — all from ITA s. 150 and the CRA filing due dates page above.
+
+## Morning re-check (December 11, 2026, publish run)
+
+All article and guide facts re-read on the official pages; no figure, date or rule had changed. The ESDC release (modified 2026-12-10) still gives December 13, 2026, 15 weeks, 55% and the 5-week/17-week timing; no Service Canada page gives a different figure, so the article is not held.
+Change: the CRA page `individuals/topics/prescribed-interest-penalties.html` could not be loaded in this run, so the guide now links [CRA: Interest and penalties on late or incorrect payments](https://www.canada.ca/en/revenue-agency/services/payments/payments-cra/interest-penalties-late-incorrect-payments.html) (modified 2026-01-20), which states "Interest begins accumulating on your debt from the day your payment was due" and that rates may change each quarter.

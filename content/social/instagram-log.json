@@ -89,5 +89,16 @@
   "official_source": "Bank of Canada (bankofcanada.ca): home page policy interest rate 2.75%, Dec 9, 2026; October 28, 2026 rate announcement (2.5%)",
   "buffer_post_id": "6b1aa2bb0cf73148a37a2db8",
   "posted": "yes"
+ },
+ {
+  "date": "2026-12-11",
+  "topic": "Client question 1 of 20: When is my tax return due? 2026 return due April 30, 2027; self-employed file by June 15, 2027 but pay by April 30",
+  "style": "B",
+  "colours": "cream",
+  "image": "public/social/2026-12-11.png",
+  "page": "https://calcitax.com/guides/when-is-my-tax-return-due-canada.html",
+  "official_source": "Canada Revenue Agency (canada.ca): Filing due dates for the tax return; Income Tax Act s. 150 (laws-lois.justice.gc.ca)",
+  "buffer_post_id": "",
+  "posted": "no"
  }
 ]

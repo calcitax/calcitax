@@ -1,9 +1,11 @@
 {
  "publish_date": "2026-12-11",
- "article": "pending",
- "guide": "pending",
- "instagram": "pending",
+ "article": "published",
+ "guide": "published",
+ "instagram": "published",
  "tips": "none",
  "client_question": 1,
- "notes": "Friday: client question series day, question 1 of 20 ('When is my tax return due?', NEW guide; no existing guide answered it, the instalments and final-return guides only touch on it). On publish, save guide.json as content/guides/when-is-my-tax-return-due-canada.json and run build_guides.py. Instagram post is for the guide (style B, cream). No tips post (Thursday run). Article: new EI adoption benefit (ESDC release December 10, 2026), effective December 13, 2026. Service Canada's main EI maternity/parental, eligibility and apply pages had not yet been updated to describe the new benefit (not a disagreement: they don't mention it at all; the article says so). MORNING RUN: if any official page now gives a different start date, number of weeks or rate for the adoption benefit, hold the article. CRA's important-dates pages still show 2025-return dates; the 2026-return dates come from the Income Tax Act s. 150 (same rule)."
+ "notes": "Friday: client question series day, question 1 of 20 ('When is my tax return due?', NEW guide; no existing guide answered it, the instalments and final-return guides only touch on it). On publish, save guide.json as content/guides/when-is-my-tax-return-due-canada.json and run build_guides.py. Instagram post is for the guide (style B, cream). No tips post (Thursday run). Article: new EI adoption benefit (ESDC release December 10, 2026), effective December 13, 2026. Service Canada's main EI maternity/parental, eligibility and apply pages had not yet been updated to describe the new benefit (not a disagreement: they don't mention it at all; the article says so). MORNING RUN: if any official page now gives a different start date, number of weeks or rate for the adoption benefit, hold the article. CRA's important-dates pages still show 2025-return dates; the 2026-return dates come from the Income Tax Act s. 150 (same rule).",
+ "published_at": "2026-12-11 05:58 MST",
+ "publish_notes": "No owner reply: published as drafted. Morning re-check: all facts unchanged; guide link to CRA prescribed-interest page swapped for CRA payments interest page (original could not be loaded)."
 }
