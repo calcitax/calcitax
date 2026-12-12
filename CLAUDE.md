@@ -188,7 +188,7 @@ instead. Label any shorthand as our own (not an official name), and make any tab
 labelled illustration with its assumptions listed. Never give personalised investment advice.
 
 **Guide backlog** (ordered by estimated search demand, highest first):
-- Secondary suites and rental units in B.C.: income tax, GST and available incentives
+- (empty: refresh the guide with the oldest `updated` date, as described above)
 
 ## Courses (the "Courses" tab)
 

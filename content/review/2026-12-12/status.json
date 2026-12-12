@@ -1,8 +1,10 @@
 {
  "publish_date": "2026-12-12",
- "article": "approved",
- "guide": "approved",
- "instagram": "approved",
+ "article": "published",
+ "guide": "published",
+ "instagram": "published",
  "tips": "none",
- "notes": "Saturday run: not a client-question day and no tips post. No Learn to invest lesson due (Lesson 4 published 2026-12-10; Lesson 5 is due 2026-12-13). Guide is the last backlog topic (secondary suites); on publish save guide.json as content/guides/secondary-suites-rental-units-bc-tax-gst-incentives.json, run build_guides.py and --rebuild, and remove the topic from the CLAUDE.md backlog (backlog then empty). Guide deliberately omits the Canada Secondary Suite Loan Program (official pages disagree on its status) and the MHRTC rate/maximum (CRA pages give different rates for different years; no 2026 rate confirmed). Article: CRA release of December 7, 2026 gives no start dates; the T1135 $200,000 filing threshold is a Budget 2026 proposal for tax years ending after 2026. MORNING RUN: if the CRA T1135 page or release now gives different thresholds or dates, correct or hold. Instagram post is for the guide (style A, cream). Dec 11 evening: owner replied 'Ok to send': article, guide and Instagram post approved as sent, no changes."
+ "notes": "Saturday run: not a client-question day and no tips post. No Learn to invest lesson due (Lesson 4 published 2026-12-10; Lesson 5 is due 2026-12-13). Guide is the last backlog topic (secondary suites); on publish save guide.json as content/guides/secondary-suites-rental-units-bc-tax-gst-incentives.json, run build_guides.py and --rebuild, and remove the topic from the CLAUDE.md backlog (backlog then empty). Guide deliberately omits the Canada Secondary Suite Loan Program (official pages disagree on its status) and the MHRTC rate/maximum (CRA pages give different rates for different years; no 2026 rate confirmed). Article: CRA release of December 7, 2026 gives no start dates; the T1135 $200,000 filing threshold is a Budget 2026 proposal for tax years ending after 2026. MORNING RUN: if the CRA T1135 page or release now gives different thresholds or dates, correct or hold. Instagram post is for the guide (style A, cream). Dec 11 evening: owner replied 'Ok to send': article, guide and Instagram post approved as sent, no changes.",
+ "published_at": "2026-12-12 04:48 PST",
+ "morning_changes": "Article: Quick Method sentence reworded to match RC4058 (can't cancel the election until it has been in place for at least one year). Guide: Notice 336 was cancelled (Nov 4, 2025) and replaced by GST/HST Memorandum 19-3-9; link and source updated. All other facts re-confirmed on official pages Dec 12, 2026."
 }

@@ -1,122 +1,122 @@
 {
-  "slug": "secondary-suites-rental-units-bc-tax-gst-incentives",
-  "title": "Secondary suites and laneway homes in B.C.: income tax, GST and help to build",
-  "seo_title": "Secondary Suite & Laneway Home Tax in B.C.: Rent, GST and Incentives",
-  "description": "Renting a basement suite or laneway home in B.C.? How suite rent is taxed, what you can deduct, the principal residence risk, GST and help to build.",
-  "topic": "Personal tax",
-  "audience": "individuals",
-  "updated": "2026-12-12",
-  "published": "2026-12-12",
-  "figures_for": "2026",
-  "quick_version": "Rent from a suite is taxable, but you can deduct the suite's share of costs like mortgage interest and property tax. Building a suite or claiming depreciation can make part of your home taxable when you sell. Long-term rent has no GST, but a new laneway home can trigger GST. A federal tax credit helps build a family suite, and insured mortgages can help pay for one.",
-  "key_points": [
-    "Report suite rent and expenses on Form T776 with your tax return.",
-    "Split shared costs, like property tax and mortgage interest, by floor area or number of rooms.",
-    "Claiming CCA or building a separate suite can cost you part of your principal residence exemption.",
-    "B.C.'s forgivable suite loans closed in 2025, but a federal family-suite credit and insured refinancing are available."
-  ],
-  "lead": "A basement suite or laneway home can help pay the mortgage. Here is how the rent is taxed, what to watch with GST, and what help exists to build one.",
-  "sections": [
-    {
-      "id": "tax-on-suite-rent",
-      "heading": "Do I pay tax on rent from my suite, and what can I deduct?",
-      "html": "<p>Yes. Rent from a basement suite, laneway home or rented room is income. You report it, with your expenses, on <strong>Form T776</strong> with your tax return (see the CRA's <a href=\"https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html\">rental income guide</a>). You pay tax only on your <strong>net rental income</strong>: the rent minus the costs you can deduct.</p>\n<p>When you live upstairs, there are two kinds of costs:</p>\n<ul>\n<li><strong>Suite-only costs</strong>, such as fixing the suite's bathroom or advertising it. You can deduct all of these.</li>\n<li><strong>Shared costs</strong>, such as mortgage interest, property tax, insurance and utilities. You deduct only the suite's share. The CRA lets you split them by floor area or by number of rooms.</li>\n</ul>\n<p>You can't deduct mortgage <em>principal</em> (the loan itself), only the interest. Work to build or fix up the suite so it can be rented is usually a <strong>capital expense</strong>: a cost that adds lasting value. It can't be deducted all at once. Instead, you may claim <strong>capital cost allowance (CCA)</strong>, a yearly deduction for wear and tear, but read the next section first.</p>\n<p><strong>For example</strong> (made-up round numbers): your house is 2,000 square feet and the suite is 500, so 25% is rented. The suite rents for $1,800 a month, or $21,600 a year, with hydro and gas included.</p>\n<ul>\n<li>Shared costs for the year: mortgage interest $20,000, property tax $4,000, insurance $2,000, hydro and gas $3,600. Total $29,600, and 25% of that is <strong>$7,400</strong>.</li>\n<li>Suite-only repair: <strong>$600</strong>.</li>\n<li>Net rental income: $21,600 minus $8,000 = <strong>$13,600</strong>, added to your other income.</li>\n</ul>\n<p>Renting to family for less than market rent? The CRA says you can't claim a rental loss then. Our <a href=\"/guides/rental-income-tax-guide.html\">rental income tax guide</a> covers this and other landlord rules in more detail.</p>"
-    },
-    {
-      "id": "principal-residence",
-      "heading": "Will a suite affect my principal residence exemption?",
-      "html": "<p>The <strong>principal residence exemption</strong> can make the gain on selling your home tax-free. A suite can reduce it. The CRA usually lets the whole home keep the exemption only if <strong>all three</strong> of these are true:</p>\n<ul>\n<li>the rental use is small compared with your own use of the home,</li>\n<li>you made <strong>no structural changes</strong> to make it suitable for renting, and</li>\n<li>you claim <strong>no CCA</strong> on the rented part.</li>\n</ul>\n<p>Building a separate suite with its own kitchen and entrance usually means structural changes. If any condition fails, the CRA treats the suite's share as <strong>sold and bought back</strong> at market value when the rental starts. This is called a <strong>change in use</strong>. Later, when you sell, part of your gain on the suite's share may be taxable.</p>\n<p>In some cases an election can stop this deemed sale (see \"Go deeper\" below). Our <a href=\"/guides/capital-gains-selling-home-property-investments.html\">guide to capital gains when you sell</a> explains the exemption.</p>\n<div class=\"callout\"><strong>Think before claiming CCA.</strong> A CCA claim on part of your home lowers tax now but can make part of your gain taxable when you sell. Weigh both before you claim it.</div>"
-    },
-    {
-      "id": "gst",
-      "heading": "Do I charge GST on the rent?",
-      "html": "<p>No, not for a normal long-term tenant. The CRA lists <a href=\"https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-type-supply.html\">long-term rentals of residential accommodation</a> of one month or more as <strong>exempt</strong>. That means you don't charge GST on the rent.</p>\n<p><strong>Building a laneway home is different.</strong> The CRA's <a href=\"https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/gi-168/gst-hst-implications-construction-secondary-housing-units-laneway-housing.html\">laneway housing info sheet</a> covers this. If you build a detached laneway home and rent it to someone who isn't a relative, you are usually a <strong>builder</strong>. You then owe GST on its market value once a tenant moves in. This applies even if you are not registered for GST. Rebates can give some of that back. The details are in the \"Go deeper\" section below.</p>\n<p>The 100% GST rebate for <a href=\"https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/notice336/purpose-built-rental-housing-rebate.html\">purpose-built rental buildings</a> needs at least 4 units. A single suite or laneway home does not qualify.</p>"
-    },
-    {
-      "id": "help-to-build",
-      "heading": "What help is there to build a suite?",
-      "html": "<p><strong>Is a suite allowed?</strong> B.C. now <a href=\"https://www2.gov.bc.ca/gov/content/housing-tenancy/local-governments-and-housing/housing-initiatives/smale-scale-multi-unit-housing\">allows secondary suites or accessory dwelling units</a> in single-family zones across the province. An <strong>accessory dwelling unit</strong> is a separate unit on the same lot, such as a laneway home. You still need your city's permits, and the <a href=\"https://www2.gov.bc.ca/gov/content/housing-tenancy/building-or-renovating/secondary-suite\">suite must meet the BC Building Code</a>.</p>\n<p><strong>A family suite tax credit.</strong> The <a href=\"https://www.canada.ca/cra-mhrtc\">Multigenerational Home Renovation Tax Credit</a> is a <strong>refundable</strong> credit (you can get it even if you owe no tax). It helps pay for a self-contained unit where a senior (65 or older) or an adult eligible for the disability tax credit lives with a relative. You can claim up to <strong>$50,000</strong> of eligible costs, once in that person's lifetime. The unit needs its own entrance, kitchen, bathroom and sleeping area. Keep contracts, invoices and proof of payment.</p>\n<p><strong>Mortgage help.</strong> Since January 15, 2025, an <a href=\"https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/refinance\">insured refinance</a> can lend up to 90% of the home's value with the suite built. That value must be under $2 million. You or a close relative must live in one unit, and the suite can't be a short-term rental. Ask your lender before construction starts.</p>\n<p><strong>Closed:</strong> B.C.'s Secondary Suite Incentive Program (forgivable loans) stopped taking applications after <a href=\"https://news.gov.bc.ca/releases/2025HMA0014-000226\">March 30, 2025</a>.</p>\n<p><strong>Heating:</strong> the federal heat pump rebate can apply to a home you rent out. Heat pumps installed from November 1, 2026 may qualify, and applications open in early 2027. See <a href=\"/news/national-heat-pump-rebate-up-to-10000-november-2026.html\">our heat pump rebate article</a>.</p>"
-    },
-    {
-      "id": "checklist",
-      "heading": "Checklist",
-      "html": "<ul>\n<li>Check zoning and get permits from your city before you build.</li>\n<li>Keep every invoice for building the suite, separate from yearly running costs.</li>\n<li>Measure the suite and the house, and keep your floor-area split on file.</li>\n<li>Report all rent on Form T776, even from family or in cash.</li>\n<li>Talk through CCA and the principal residence exemption before you claim CCA.</li>\n<li>Keep records for six years from the end of each tax year.</li>\n</ul>"
-    },
-    {
-      "id": "t776-change-in-use",
-      "heading": "Form T776 lines and the change-in-use rules",
-      "deeper": true,
-      "html": "<p><strong>Personal share.</strong> On <a href=\"https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/rental-income/completing-form-t776-statement-real-estate-rentals.html\">Form T776</a>, you list the full shared expenses, then take out the part for your own use on <strong>line 9949</strong>. The CRA's example: if you rent 3 of 12 rooms, you deduct 25% of shared costs such as property tax, electricity and insurance, and 100% of the advertising for the rented rooms.</p>\n<p><strong>CCA class.</strong> Most buildings bought after 1987 are in <strong>class 1</strong>. CCA can't create or increase a rental loss.</p>\n<p><strong>Deemed sale of part of a home.</strong> If the three conditions above are not all met, the CRA treats the suite's part as sold and bought back right away. The amount is that part's share of the home's market value. In that year, you can designate that part as your principal residence on Schedule 3 and Form T2091(IND). When you later sell, you split the price between the home and the rental part, for example by floor area, and report any gain on the rental part.</p>\n<p><strong>Elections.</strong> Since March 19, 2019, an election under <strong>subsection 45(2)</strong> or <strong>45(3)</strong> of the Income Tax Act may stop the deemed sale when only part of a property changes use. Get advice before choosing.</p>\n<p><strong>Family credit details.</strong> Under <a href=\"https://laws-lois.justice.gc.ca/eng/acts/I-3.3/page-101.html\">section 122.92</a>, the relative must be 18 or older and be a parent, grandparent, child, grandchild, brother, sister, aunt, uncle, niece or nephew of the senior or disabled adult (or of their spouse). One of them must own the home, and they must live there, or expect to within 12 months after the work ends. Appliances, routine repairs and financing costs don't count. The CRA says you claim it on <a href=\"https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2023/new-tax-credit-help-offset-cost-adding-secondary-unit-family.html\">line 45355 with Schedule 12</a>. The credit is a percentage of eligible costs, and the CRA's rate has changed over the years, so check the CRA page for the year you claim.</p>"
-    },
-    {
-      "id": "laneway-gst",
-      "heading": "GST when you build and rent a laneway home",
-      "deeper": true,
-      "html": "<p>The CRA's <a href=\"https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/gi-168/gst-hst-implications-construction-secondary-housing-units-laneway-housing.html\">info sheet GI-168</a> covers a <strong>detached</strong> laneway home on the same lot as your house. It does not cover basement suites or additions.</p>\n<ul>\n<li><strong>Self-supply rule.</strong> When the home is substantially finished and a tenant moves in under a lease, you are treated as selling it to yourself at market value. You report and pay GST on that value, using Form GST62, even if you are not registered.</li>\n<li><strong>Exception.</strong> This doesn't apply if the home is used mainly as a residence by you or a relative (or a former spouse), and you claimed no input tax credits for building it.</li>\n<li><strong>Rebates.</strong> A non-registrant can apply on Form GST189 for GST paid on building costs. You may also get the <a href=\"https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/new-residential-rental-property-rebate.html\">new residential rental property rebate</a> if the unit's value is under $450,000.</li>\n</ul>\n<p>These rules are easy to miss and costly to fix later. Get advice before a tenant moves in.</p>"
-    }
-  ],
-  "cta_heading": "Get your suite's tax set up right",
-  "cta_text": "We report suite rent on Form T776, split shared costs properly, and help you decide whether CCA is worth the risk to your principal residence exemption. We can also check the family suite credit and GST on a laneway home. Book a free consultation.",
-  "sources": [
-    {
-      "title": "Rental Income, Guide T4036 (Canada Revenue Agency)",
-      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html"
-    },
-    {
-      "title": "Completing Form T776, Statement of Real Estate Rentals (Canada Revenue Agency)",
-      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/rental-income/completing-form-t776-statement-real-estate-rentals.html"
-    },
-    {
-      "title": "Type of supply: GST/HST (Canada Revenue Agency)",
-      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-type-supply.html"
-    },
-    {
-      "title": "GST/HST Info Sheet GI-168: Construction of secondary housing units (laneway housing) (Canada Revenue Agency)",
-      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/gi-168/gst-hst-implications-construction-secondary-housing-units-laneway-housing.html"
-    },
-    {
-      "title": "GST/HST new residential rental property rebate (Canada Revenue Agency)",
-      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/new-residential-rental-property-rebate.html"
-    },
-    {
-      "title": "GST/HST Notice 336: Purpose-built rental housing rebate (Canada Revenue Agency)",
-      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/notice336/purpose-built-rental-housing-rebate.html"
-    },
-    {
-      "title": "Multigenerational home renovation tax credit (Canada Revenue Agency)",
-      "url": "https://www.canada.ca/cra-mhrtc"
-    },
-    {
-      "title": "New tax credit to help offset cost of adding a secondary unit for family (Canada Revenue Agency tax tip)",
-      "url": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2023/new-tax-credit-help-offset-cost-adding-secondary-unit-family.html"
-    },
-    {
-      "title": "Income Tax Act, section 122.92 (Justice Laws)",
-      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/page-101.html"
-    },
-    {
-      "title": "Refinance for secondary suites (CMHC)",
-      "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/refinance"
-    },
-    {
-      "title": "Mortgage insurance rule changes to enable homeowners to add secondary suites (Finance Canada)",
-      "url": "https://www.canada.ca/en/department-finance/news/2024/10/mortgage-insurance-rule-changes-to-enable-homeowners-to-add-secondary-suites.html"
-    },
-    {
-      "title": "Add a secondary suite or accessory dwelling unit (Province of British Columbia)",
-      "url": "https://www2.gov.bc.ca/gov/content/housing-tenancy/building-or-renovating/secondary-suite"
-    },
-    {
-      "title": "Small-scale, multi-unit housing (Province of British Columbia)",
-      "url": "https://www2.gov.bc.ca/gov/content/housing-tenancy/local-governments-and-housing/housing-initiatives/smale-scale-multi-unit-housing"
-    },
-    {
-      "title": "Secondary suite incentive program closing to new applications, March 19, 2025 (B.C. Government News)",
-      "url": "https://news.gov.bc.ca/releases/2025HMA0014-000226"
-    },
-    {
-      "title": "One million home energy retrofits: National Heat Pump Rebate (Environment and Climate Change Canada)",
-      "url": "https://www.canada.ca/en/environment-climate-change/campaigns/one-million-home-energy-retrofits.html"
-    }
-  ]
+ "slug": "secondary-suites-rental-units-bc-tax-gst-incentives",
+ "title": "Secondary suites and laneway homes in B.C.: income tax, GST and help to build",
+ "seo_title": "Secondary Suite & Laneway Home Tax in B.C.: Rent, GST and Incentives",
+ "description": "Renting a basement suite or laneway home in B.C.? How suite rent is taxed, what you can deduct, the principal residence risk, GST and help to build.",
+ "topic": "Personal tax",
+ "audience": "individuals",
+ "updated": "2026-12-12",
+ "published": "2026-12-12",
+ "figures_for": "2026",
+ "quick_version": "Rent from a suite is taxable, but you can deduct the suite's share of costs like mortgage interest and property tax. Building a suite or claiming depreciation can make part of your home taxable when you sell. Long-term rent has no GST, but a new laneway home can trigger GST. A federal tax credit helps build a family suite, and insured mortgages can help pay for one.",
+ "key_points": [
+  "Report suite rent and expenses on Form T776 with your tax return.",
+  "Split shared costs, like property tax and mortgage interest, by floor area or number of rooms.",
+  "Claiming CCA or building a separate suite can cost you part of your principal residence exemption.",
+  "B.C.'s forgivable suite loans closed in 2025, but a federal family-suite credit and insured refinancing are available."
+ ],
+ "lead": "A basement suite or laneway home can help pay the mortgage. Here is how the rent is taxed, what to watch with GST, and what help exists to build one.",
+ "sections": [
+  {
+   "id": "tax-on-suite-rent",
+   "heading": "Do I pay tax on rent from my suite, and what can I deduct?",
+   "html": "<p>Yes. Rent from a basement suite, laneway home or rented room is income. You report it, with your expenses, on <strong>Form T776</strong> with your tax return (see the CRA's <a href=\"https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html\">rental income guide</a>). You pay tax only on your <strong>net rental income</strong>: the rent minus the costs you can deduct.</p>\n<p>When you live upstairs, there are two kinds of costs:</p>\n<ul>\n<li><strong>Suite-only costs</strong>, such as fixing the suite's bathroom or advertising it. You can deduct all of these.</li>\n<li><strong>Shared costs</strong>, such as mortgage interest, property tax, insurance and utilities. You deduct only the suite's share. The CRA lets you split them by floor area or by number of rooms.</li>\n</ul>\n<p>You can't deduct mortgage <em>principal</em> (the loan itself), only the interest. Work to build or fix up the suite so it can be rented is usually a <strong>capital expense</strong>: a cost that adds lasting value. It can't be deducted all at once. Instead, you may claim <strong>capital cost allowance (CCA)</strong>, a yearly deduction for wear and tear, but read the next section first.</p>\n<p><strong>For example</strong> (made-up round numbers): your house is 2,000 square feet and the suite is 500, so 25% is rented. The suite rents for $1,800 a month, or $21,600 a year, with hydro and gas included.</p>\n<ul>\n<li>Shared costs for the year: mortgage interest $20,000, property tax $4,000, insurance $2,000, hydro and gas $3,600. Total $29,600, and 25% of that is <strong>$7,400</strong>.</li>\n<li>Suite-only repair: <strong>$600</strong>.</li>\n<li>Net rental income: $21,600 minus $8,000 = <strong>$13,600</strong>, added to your other income.</li>\n</ul>\n<p>Renting to family for less than market rent? The CRA says you can't claim a rental loss then. Our <a href=\"/guides/rental-income-tax-guide.html\">rental income tax guide</a> covers this and other landlord rules in more detail.</p>"
+  },
+  {
+   "id": "principal-residence",
+   "heading": "Will a suite affect my principal residence exemption?",
+   "html": "<p>The <strong>principal residence exemption</strong> can make the gain on selling your home tax-free. A suite can reduce it. The CRA usually lets the whole home keep the exemption only if <strong>all three</strong> of these are true:</p>\n<ul>\n<li>the rental use is small compared with your own use of the home,</li>\n<li>you made <strong>no structural changes</strong> to make it suitable for renting, and</li>\n<li>you claim <strong>no CCA</strong> on the rented part.</li>\n</ul>\n<p>Building a separate suite with its own kitchen and entrance usually means structural changes. If any condition fails, the CRA treats the suite's share as <strong>sold and bought back</strong> at market value when the rental starts. This is called a <strong>change in use</strong>. Later, when you sell, part of your gain on the suite's share may be taxable.</p>\n<p>In some cases an election can stop this deemed sale (see \"Go deeper\" below). Our <a href=\"/guides/capital-gains-selling-home-property-investments.html\">guide to capital gains when you sell</a> explains the exemption.</p>\n<div class=\"callout\"><strong>Think before claiming CCA.</strong> A CCA claim on part of your home lowers tax now but can make part of your gain taxable when you sell. Weigh both before you claim it.</div>"
+  },
+  {
+   "id": "gst",
+   "heading": "Do I charge GST on the rent?",
+   "html": "<p>No, not for a normal long-term tenant. The CRA lists <a href=\"https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-type-supply.html\">long-term rentals of residential accommodation</a> of one month or more as <strong>exempt</strong>. That means you don't charge GST on the rent.</p>\n<p><strong>Building a laneway home is different.</strong> The CRA's <a href=\"https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/gi-168/gst-hst-implications-construction-secondary-housing-units-laneway-housing.html\">laneway housing info sheet</a> covers this. If you build a detached laneway home and rent it to someone who isn't a relative, you are usually a <strong>builder</strong>. You then owe GST on its market value once a tenant moves in. This applies even if you are not registered for GST. Rebates can give some of that back. The details are in the \"Go deeper\" section below.</p>\n<p>The 100% GST rebate for <a href=\"https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/19-3-9/purpose-built-rental-housing-rebate.html\">purpose-built rental buildings</a> needs at least 4 units. A single suite or laneway home does not qualify.</p>"
+  },
+  {
+   "id": "help-to-build",
+   "heading": "What help is there to build a suite?",
+   "html": "<p><strong>Is a suite allowed?</strong> B.C. now <a href=\"https://www2.gov.bc.ca/gov/content/housing-tenancy/local-governments-and-housing/housing-initiatives/smale-scale-multi-unit-housing\">allows secondary suites or accessory dwelling units</a> in single-family zones across the province. An <strong>accessory dwelling unit</strong> is a separate unit on the same lot, such as a laneway home. You still need your city's permits, and the <a href=\"https://www2.gov.bc.ca/gov/content/housing-tenancy/building-or-renovating/secondary-suite\">suite must meet the BC Building Code</a>.</p>\n<p><strong>A family suite tax credit.</strong> The <a href=\"https://www.canada.ca/cra-mhrtc\">Multigenerational Home Renovation Tax Credit</a> is a <strong>refundable</strong> credit (you can get it even if you owe no tax). It helps pay for a self-contained unit where a senior (65 or older) or an adult eligible for the disability tax credit lives with a relative. You can claim up to <strong>$50,000</strong> of eligible costs, once in that person's lifetime. The unit needs its own entrance, kitchen, bathroom and sleeping area. Keep contracts, invoices and proof of payment.</p>\n<p><strong>Mortgage help.</strong> Since January 15, 2025, an <a href=\"https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/refinance\">insured refinance</a> can lend up to 90% of the home's value with the suite built. That value must be under $2 million. You or a close relative must live in one unit, and the suite can't be a short-term rental. Ask your lender before construction starts.</p>\n<p><strong>Closed:</strong> B.C.'s Secondary Suite Incentive Program (forgivable loans) stopped taking applications after <a href=\"https://news.gov.bc.ca/releases/2025HMA0014-000226\">March 30, 2025</a>.</p>\n<p><strong>Heating:</strong> the federal heat pump rebate can apply to a home you rent out. Heat pumps installed from November 1, 2026 may qualify, and applications open in early 2027. See <a href=\"/news/national-heat-pump-rebate-up-to-10000-november-2026.html\">our heat pump rebate article</a>.</p>"
+  },
+  {
+   "id": "checklist",
+   "heading": "Checklist",
+   "html": "<ul>\n<li>Check zoning and get permits from your city before you build.</li>\n<li>Keep every invoice for building the suite, separate from yearly running costs.</li>\n<li>Measure the suite and the house, and keep your floor-area split on file.</li>\n<li>Report all rent on Form T776, even from family or in cash.</li>\n<li>Talk through CCA and the principal residence exemption before you claim CCA.</li>\n<li>Keep records for six years from the end of each tax year.</li>\n</ul>"
+  },
+  {
+   "id": "t776-change-in-use",
+   "heading": "Form T776 lines and the change-in-use rules",
+   "deeper": true,
+   "html": "<p><strong>Personal share.</strong> On <a href=\"https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/rental-income/completing-form-t776-statement-real-estate-rentals.html\">Form T776</a>, you list the full shared expenses, then take out the part for your own use on <strong>line 9949</strong>. The CRA's example: if you rent 3 of 12 rooms, you deduct 25% of shared costs such as property tax, electricity and insurance, and 100% of the advertising for the rented rooms.</p>\n<p><strong>CCA class.</strong> Most buildings bought after 1987 are in <strong>class 1</strong>. CCA can't create or increase a rental loss.</p>\n<p><strong>Deemed sale of part of a home.</strong> If the three conditions above are not all met, the CRA treats the suite's part as sold and bought back right away. The amount is that part's share of the home's market value. In that year, you can designate that part as your principal residence on Schedule 3 and Form T2091(IND). When you later sell, you split the price between the home and the rental part, for example by floor area, and report any gain on the rental part.</p>\n<p><strong>Elections.</strong> Since March 19, 2019, an election under <strong>subsection 45(2)</strong> or <strong>45(3)</strong> of the Income Tax Act may stop the deemed sale when only part of a property changes use. Get advice before choosing.</p>\n<p><strong>Family credit details.</strong> Under <a href=\"https://laws-lois.justice.gc.ca/eng/acts/I-3.3/page-101.html\">section 122.92</a>, the relative must be 18 or older and be a parent, grandparent, child, grandchild, brother, sister, aunt, uncle, niece or nephew of the senior or disabled adult (or of their spouse). One of them must own the home, and they must live there, or expect to within 12 months after the work ends. Appliances, routine repairs and financing costs don't count. The CRA says you claim it on <a href=\"https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2023/new-tax-credit-help-offset-cost-adding-secondary-unit-family.html\">line 45355 with Schedule 12</a>. The credit is a percentage of eligible costs, and the CRA's rate has changed over the years, so check the CRA page for the year you claim.</p>"
+  },
+  {
+   "id": "laneway-gst",
+   "heading": "GST when you build and rent a laneway home",
+   "deeper": true,
+   "html": "<p>The CRA's <a href=\"https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/gi-168/gst-hst-implications-construction-secondary-housing-units-laneway-housing.html\">info sheet GI-168</a> covers a <strong>detached</strong> laneway home on the same lot as your house. It does not cover basement suites or additions.</p>\n<ul>\n<li><strong>Self-supply rule.</strong> When the home is substantially finished and a tenant moves in under a lease, you are treated as selling it to yourself at market value. You report and pay GST on that value, using Form GST62, even if you are not registered.</li>\n<li><strong>Exception.</strong> This doesn't apply if the home is used mainly as a residence by you or a relative (or a former spouse), and you claimed no input tax credits for building it.</li>\n<li><strong>Rebates.</strong> A non-registrant can apply on Form GST189 for GST paid on building costs. You may also get the <a href=\"https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/new-residential-rental-property-rebate.html\">new residential rental property rebate</a> if the unit's value is under $450,000.</li>\n</ul>\n<p>These rules are easy to miss and costly to fix later. Get advice before a tenant moves in.</p>"
+  }
+ ],
+ "cta_heading": "Get your suite's tax set up right",
+ "cta_text": "We report suite rent on Form T776, split shared costs properly, and help you decide whether CCA is worth the risk to your principal residence exemption. We can also check the family suite credit and GST on a laneway home. Book a free consultation.",
+ "sources": [
+  {
+   "title": "Rental Income, Guide T4036 (Canada Revenue Agency)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html"
+  },
+  {
+   "title": "Completing Form T776, Statement of Real Estate Rentals (Canada Revenue Agency)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/rental-income/completing-form-t776-statement-real-estate-rentals.html"
+  },
+  {
+   "title": "Type of supply: GST/HST (Canada Revenue Agency)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-type-supply.html"
+  },
+  {
+   "title": "GST/HST Info Sheet GI-168: Construction of secondary housing units (laneway housing) (Canada Revenue Agency)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/gi-168/gst-hst-implications-construction-secondary-housing-units-laneway-housing.html"
+  },
+  {
+   "title": "GST/HST new residential rental property rebate (Canada Revenue Agency)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/new-residential-rental-property-rebate.html"
+  },
+  {
+   "title": "GST/HST Memorandum 19-3-9: Purpose-built rental housing rebate (Canada Revenue Agency)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/19-3-9/purpose-built-rental-housing-rebate.html"
+  },
+  {
+   "title": "Multigenerational home renovation tax credit (Canada Revenue Agency)",
+   "url": "https://www.canada.ca/cra-mhrtc"
+  },
+  {
+   "title": "New tax credit to help offset cost of adding a secondary unit for family (Canada Revenue Agency tax tip)",
+   "url": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2023/new-tax-credit-help-offset-cost-adding-secondary-unit-family.html"
+  },
+  {
+   "title": "Income Tax Act, section 122.92 (Justice Laws)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/page-101.html"
+  },
+  {
+   "title": "Refinance for secondary suites (CMHC)",
+   "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/refinance"
+  },
+  {
+   "title": "Mortgage insurance rule changes to enable homeowners to add secondary suites (Finance Canada)",
+   "url": "https://www.canada.ca/en/department-finance/news/2024/10/mortgage-insurance-rule-changes-to-enable-homeowners-to-add-secondary-suites.html"
+  },
+  {
+   "title": "Add a secondary suite or accessory dwelling unit (Province of British Columbia)",
+   "url": "https://www2.gov.bc.ca/gov/content/housing-tenancy/building-or-renovating/secondary-suite"
+  },
+  {
+   "title": "Small-scale, multi-unit housing (Province of British Columbia)",
+   "url": "https://www2.gov.bc.ca/gov/content/housing-tenancy/local-governments-and-housing/housing-initiatives/smale-scale-multi-unit-housing"
+  },
+  {
+   "title": "Secondary suite incentive program closing to new applications, March 19, 2025 (B.C. Government News)",
+   "url": "https://news.gov.bc.ca/releases/2025HMA0014-000226"
+  },
+  {
+   "title": "One million home energy retrofits: National Heat Pump Rebate (Environment and Climate Change Canada)",
+   "url": "https://www.canada.ca/en/environment-climate-change/campaigns/one-million-home-energy-retrofits.html"
+  }
+ ]
 }
