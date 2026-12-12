@@ -88,6 +88,21 @@
       "question": "Harpreet, freelance designer: net tax owing 2024 $2,500, 2025 $9,000, 2026 expected ~$14,000; paid nothing in 2026; says CRA sent no reminders so he owes nothing. Dec 10: must he pay, which option for Dec 15, what if late, what to tell him?",
       "answer_key_notes": "Yes: 2026 > $3,000 and 2025 > $3,000 (2025 or 2024 test met). No reminder does not remove the obligation; check CRA account. Dec 15 (Tuesday). Prior-year option: 2025 chart total/4 (incl. CPP); current-year option if estimate higher; no-calc amount from reminder. Late/short: interest compounded daily at prescribed rate, ignored if $25 or less; penalty only if interest > $1,000 (formula in interest page); overpaying Dec 15 earns non-refundable credit interest for same year. Note: reminder wording on page: interest applies if a reminder showing an amount due was received; if no reminder was sent, advise checking account and paying anyway. Balance due April 30, 2027.",
       "answered": "no"
+    },
+    {
+      "date": "2026-12-11",
+      "area": "everyday money",
+      "topic": "Minimum down payment (5% to $500k + 10% to $1.5M, 20% above) and CMHC mortgage insurance premiums, $1.5M cap, 30-year amortization for first-time buyers and new builds",
+      "level": "core",
+      "official_sources": [
+        "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+        "https://www.cmhc-schl.gc.ca/consumers/home-buying/mortgage-loan-insurance-for-consumers/faqs-mortgage-loan-insurance",
+        "https://www.cmhc-schl.gc.ca/en/consumers/home-buying/mortgage-loan-insurance-for-consumers/cmhc-mortgage-loan-insurance-cost",
+        "https://www.canada.ca/en/department-finance/news/2024/12/boldest-mortgage-reforms-in-decades-come-into-force-today.html"
+      ],
+      "question": "Aman (self-employed) and Riya, first-time buyers, $780,000 resale townhouse in Surrey, $50,000 saved. Minimum down payment and shortfall, CMHC premium at minimum, 20% down, what to check with lender.",
+      "answer_key_notes": "Min = 25,000 + 28,000 = 53,000 (short 3,000). Loan 727,000, LTV 93.2%, 4.00% = 29,080. 20% = 156,000. Self-employed: lender may require insurance even at 20%, income documentation; closing costs extra; 30-year amortization available as first-time buyers; FCAC page stale on $1M cap vs CMHC $1.5M.",
+      "answered": "no"
     }
   ]
 }
