@@ -103,6 +103,24 @@
       "question": "Aman (self-employed) and Riya, first-time buyers, $780,000 resale townhouse in Surrey, $50,000 saved. Minimum down payment and shortfall, CMHC premium at minimum, 20% down, what to check with lender.",
       "answer_key_notes": "Min = 25,000 + 28,000 = 53,000 (short 3,000). Loan 727,000, LTV 93.2%, 4.00% = 29,080. 20% = 156,000. Self-employed: lender may require insurance even at 20%, income documentation; closing costs extra; 30-year amortization available as first-time buyers; FCAC page stale on $1M cap vs CMHC $1.5M.",
       "answered": "no"
+    },
+    {
+      "date": "2026-12-12",
+      "area": "personal tax",
+      "topic": "Year-end tax-loss selling: superficial loss rule, 1/2 inclusion, net capital loss carryback 3 years / forward indefinitely, T+1 settlement (trade by Dec 30, 2026), in-kind TFSA loss denied",
+      "level": "core",
+      "official_sources": [
+        "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+        "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax-audit-manual-domestic-compliance-programs-branch-dcpb-29.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/before.html",
+        "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4091/t5008-guide-return-securities-transactions.html",
+        "https://www.securities-administrators.ca/news/canadian-securities-regulators-announce-move-to-t1-settlement-cycle/",
+        "https://www.ciro.ca/newsroom/publications/amendments-facilitate-investment-industrys-move-t1-settlement"
+      ],
+      "question": "Meena has a $9,000 capital gain from March 2026 and shares down $5,000. She plans to sell Dec 31 and rebuy Jan 8, or have her husband buy them the day she sells. Does either save tax?",
+      "answer_key_notes": "Dec 31 trade settles in 2027 (T+1, Jan 1 holiday), so no 2026 loss: trade by Dec 30. Rebuy Jan 8 is within 30 days and if still held at day 30 the loss is superficial (added to ACB). Husband is affiliated, same result (verify on an official page how the denied loss attaches to his ACB before saying). Alternative: sell by Dec 30 and nobody affiliated buys identical property for 30 days after (and none in the 30 days before still held); $5,000 loss offsets $5,000 of the $9,000 gain, leaving $4,000 gain, $2,000 taxable. A 2027 loss could be carried back to 2026 via T1A.",
+      "answered": "no"
     }
   ]
 }
