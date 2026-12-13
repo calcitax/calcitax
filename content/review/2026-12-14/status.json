@@ -1,0 +1,9 @@
+{
+ "publish_date": "2026-12-14",
+ "article": "pending",
+ "guide": "pending",
+ "instagram": "pending",
+ "tips": "pending",
+ "client_question": 2,
+ "notes": "Monday: client question series day, question 2 of 20 ('Should I put money in an RRSP, TFSA or FHSA first?', EXISTING). The existing page public/guides/rrsp-tfsa-fhsa.html was hand-written HTML with no JSON; it is rewritten into the short guide shape as guide.json with the same slug and original published date 2026-10-31. On publish, save guide.json as content/guides/rrsp-tfsa-fhsa.json and run build_guides.py (it will regenerate public/guides/rrsp-tfsa-fhsa.html at the same address) and publish_article.py --rebuild. Instagram post is for the guide (style B, peach). Tips post: '5 holiday money tips' (peach). Article: B.C. paused Province-funded home energy rebates (BC Hydro page: as of December 1, 2026); BC Hydro-funded heat pump rebates and the federal National Heat Pump Rebate continue. Deadlines for existing Energy Savings Program code holders are deliberately left out (only on contractor sites). MORNING RUN: re-read the BC Hydro and Better Homes pages; if the pause has been lifted, a reopening date is given, or BC Hydro amounts changed, correct or hold the article. Statistics Canada releases November 2026 CPI on December 14 (not used in any piece). No Learn to invest lesson on Monday (series day; Lesson 5 waits for the next Thursday or Saturday). The Sunday weekly infographic (tax return due dates) was sent to the owners for manual sharing and is not part of the morning publish."
+}

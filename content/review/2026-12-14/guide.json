@@ -1,0 +1,119 @@
+{
+  "slug": "rrsp-tfsa-fhsa",
+  "title": "RRSP, TFSA or FHSA: which should I put money in first?",
+  "seo_title": "RRSP, TFSA or FHSA First? How to Choose (2026 and 2027 Limits)",
+  "description": "Which account comes first: RRSP, TFSA or FHSA? A plain answer, the 2026 and 2027 limits, and examples, with links to the CRA's rules.",
+  "topic": "Savings & tax",
+  "audience": "individuals",
+  "updated": "2026-12-14",
+  "published": "2026-10-31",
+  "figures_for": "2026 and 2027",
+  "quick_version": "It depends on your goal. Saving for your first home? An FHSA gives a tax deduction now and tax-free money for the home. Saving for retirement? An RRSP usually helps most when your income is higher now than it will be later. Need money you can reach any time? A TFSA is the most flexible.",
+  "key_points": [
+    "FHSA: a deduction when you put money in, and tax-free withdrawals to buy a qualifying first home.",
+    "RRSP: a deduction now, but withdrawals are taxed as income later.",
+    "TFSA: no deduction, but growth and withdrawals are generally tax-free and don't affect federal benefits.",
+    "2027 limits: TFSA $7,500, RRSP up to $35,390, FHSA $8,000 a year ($40,000 for life)."
+  ],
+  "lead": "A plain answer to one of the questions we hear most, with this year's and next year's limits and simple examples.",
+  "sections": [
+    {
+      "id": "which-first",
+      "heading": "Which account should I put money in first?",
+      "html": "<p>There is no single answer for everyone. As the CRA puts it, the right account \"may depend on what your savings goals are\". So start with your goal:</p>\n<ul>\n<li><strong>Buying your first home?</strong> Look at the <strong>FHSA</strong> (First Home Savings Account) first. It is the only one of the three that gives a deduction going in <em>and</em> tax-free money coming out for a home.</li>\n<li><strong>Saving for retirement, and earning more now than you expect to later?</strong> The <strong>RRSP</strong> (Registered Retirement Savings Plan) is built for this.</li>\n<li><strong>Saving for anything else, or an emergency fund?</strong> The <strong>TFSA</strong> (Tax-Free Savings Account) lets you take money out any time.</li>\n</ul>\n<p>Many people use more than one. The order just tells you where your next dollar goes.</p>\n<p>A <strong>deduction</strong> means the amount you put in is subtracted from your income, so you pay less tax that year. (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/educational-programs/saving-future.html\">CRA: Saving for the future</a>)</p>"
+    },
+    {
+      "id": "differences",
+      "heading": "How are the three accounts different?",
+      "html": "<table>\n<thead><tr><th></th><th>FHSA</th><th>RRSP</th><th>TFSA</th></tr></thead>\n<tbody>\n<tr><td>Main purpose</td><td>First home</td><td>Retirement</td><td>Any goal</td></tr>\n<tr><td>Deduction when you put money in?</td><td>Yes</td><td>Yes</td><td>No</td></tr>\n<tr><td>Tax when you take money out?</td><td>None for a qualifying home</td><td>Taxed as income</td><td>Generally none</td></tr>\n<tr><td>2027 limit</td><td>$8,000 a year, $40,000 for life</td><td>18% of 2026 earned income, up to $35,390</td><td>$7,500</td></tr>\n</tbody>\n</table>\n<p>One more difference matters a lot. TFSA income and withdrawals won't affect federal income-tested benefits. These include the Canada child benefit, the GST credit and Old Age Security. (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/what.html\">CRA: What is a TFSA</a>) RRSP withdrawals are different: they are added to your taxable income. (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/tax-rates-on-withdrawals.html\">CRA: Tax rates on RRSP withdrawals</a>)</p>"
+    },
+    {
+      "id": "first-home",
+      "heading": "I'm saving for my first home. Where should my money go?",
+      "html": "<p>For a first-time buyer, the FHSA is usually the first account to look at, for three reasons:</p>\n<ul>\n<li>What you put in can be deducted, like an RRSP.</li>\n<li>A qualifying withdrawal to buy your first home is not taxed, and you never pay it back. (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/withdrawals-transfers-out-your-fhsas.html\">CRA: FHSA withdrawals and transfers</a>)</li>\n<li>If you don't buy, you can move the money straight to your RRSP without tax, and it doesn't use up your RRSP room.</li>\n</ul>\n<p>Your FHSA room only starts the year you <strong>open</strong> the account. So even a small first deposit can help. (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/contributing-your-fhsa.html\">CRA: Participating in your FHSA</a>)</p>\n<p>You can also use the RRSP <strong>Home Buyers' Plan</strong> (HBP) for the same home. It lets you withdraw up to $60,000 from your RRSPs. Unlike the FHSA, you must pay it back, over 15 years. (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan.html\">CRA: Home Buyers' Plan</a>) For what you can afford, see <a href=\"/guides/how-much-home-can-you-afford-canada-mortgage-rules.html\">our guide to mortgage rules</a>.</p>\n<p><strong>For example:</strong> Priya rents in Surrey and has never owned a home. She opens an FHSA in January 2027 and puts in $8,000 that year. If she deducts it on her 2027 return, her taxable income drops by $8,000. When she buys a qualifying home, she can take the money and its growth out tax-free.</p>"
+    },
+    {
+      "id": "rrsp-or-tfsa",
+      "heading": "Not buying a home? How do I choose between an RRSP and a TFSA?",
+      "html": "<p>Ask yourself one question: <strong>will my income be higher now, or when I take the money out?</strong></p>\n<p>An RRSP gives you the tax break now and taxes the money later. The CRA explains the idea: you usually contribute while you earn more, and pay less tax in retirement when your income is lower. (<a href=\"https://www.canada.ca/en/revenue-agency/news/cra-multimedia-library/podcasts/taxology-episode-2-tfsa-rrsp-whats-difference.html\">CRA Taxology podcast: TFSA vs. RRSP</a>)</p>\n<p>A TFSA works the other way. There is no tax break now, but the growth and withdrawals are generally tax-free. So a TFSA can suit you if:</p>\n<ul>\n<li>your income is low now, or you expect it to be higher later,</li>\n<li>you may need the money before retirement, or</li>\n<li>you get, or will get, income-tested benefits, since TFSA withdrawals don't reduce them.</li>\n</ul>\n<p><strong>For example:</strong> Sam takes $3,000 out of his TFSA in March 2027 to fix his car. He pays no tax on it. The $3,000 is added back to his TFSA room on January 1, 2028. (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/withdraw.html\">CRA: Withdrawing from a TFSA</a>) If he had taken $10,000 from an RRSP instead, his bank would hold back 20% ($2,000) for tax, and the full $10,000 would count as income.</p>\n<p>For an emergency fund, see <a href=\"/guides/budgeting-emergency-fund-canada-simple-plan.html\">our simple budgeting plan</a>. For what to hold inside these accounts, read <a href=\"/guides/risk-return-diversification-investing-basics.html\">our guide to risk and diversification</a>.</p>"
+    },
+    {
+      "id": "mistakes",
+      "heading": "Common mistakes",
+      "html": "<ul>\n<li><strong>Waiting to open an FHSA.</strong> No room builds until the account exists.</li>\n<li><strong>Putting TFSA money back too soon.</strong> Withdrawn room only comes back on January 1 of the next year. Re-contributing earlier can mean a 1% a month tax.</li>\n<li><strong>Guessing your room.</strong> Check your own limits with the CRA before you contribute.</li>\n<li><strong>Missing FHSA deadlines.</strong> FHSA money must go in by December 31 to count for that year. There is no 60-day grace period like the RRSP's.</li>\n<li><strong>Forgetting RRSP tax.</strong> The tax held back on a withdrawal may be less than you owe at tax time.</li>\n</ul>\n<p>New to Canada? Read <a href=\"/guides/newcomers-tax-guide.html\">our newcomers' tax guide</a> before you open these accounts.</p>"
+    },
+    {
+      "id": "official-sources",
+      "heading": "Official sources: read the full rules",
+      "html": "<ul>\n<li><a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/educational-programs/saving-future.html\">CRA: Saving for the future (all three accounts)</a></li>\n<li><a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/what.html\">CRA: What is a TFSA</a></li>\n<li><a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html\">CRA: RRSP deduction limit</a></li>\n<li><a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/opening-closing-and-fhsa.html\">CRA: Opening and closing your FHSAs</a></li>\n<li><a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan.html\">CRA: The Home Buyers' Plan</a></li>\n<li><a href=\"https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html\">CRA: Table of RRSP and TFSA dollar limits</a></li>\n</ul>"
+    },
+    {
+      "id": "limits",
+      "heading": "Limits and deadlines for 2026 and 2027",
+      "deeper": true,
+      "html": "<table>\n<thead><tr><th>Account</th><th>2026</th><th>2027</th></tr></thead>\n<tbody>\n<tr><td>TFSA dollar limit</td><td>$7,000</td><td>$7,500</td></tr>\n<tr><td>TFSA total room if eligible every year since 2009 and never contributed</td><td>$109,000</td><td>$116,500</td></tr>\n<tr><td>RRSP dollar limit</td><td>$33,810</td><td>$35,390</td></tr>\n<tr><td>FHSA</td><td>$8,000 a year, $40,000 for life</td><td>$8,000 a year, $40,000 for life</td></tr>\n</tbody>\n</table>\n<p>The TFSA and RRSP dollar limits come from the <a href=\"https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html\">CRA's table of limits</a>. We added up the yearly TFSA limits from 2009 to get the total room. It only applies if you were 18 or older and lived in Canada in every one of those years. For more on next year's figures, see <a href=\"/news/tfsa-limit-2027-7500-tax-brackets-indexed-2-6-percent-december-2026.html\">our news on the 2027 TFSA limit</a>.</p>\n<ul>\n<li><strong>RRSP room</strong> is 18% of last year's earned income, up to the dollar limit, minus any pension adjustment, plus unused room from earlier years. Contributions made up to <strong>March 1, 2027</strong> can be deducted on your 2026 return. Going more than $2,000 over your limit costs 1% a month. (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html\">CRA: RRSP deduction limit</a>)</li>\n<li><strong>FHSA room</strong> is $8,000 in the year you open your first FHSA. Up to $8,000 of unused room carries forward. You don't have to deduct your contributions in the year you make them; you can carry the deduction forward. (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/tax-deductions-fhsa-contributions.html\">CRA: FHSA deductions</a>)</li>\n<li><strong>RRSP withholding</strong> (outside Quebec): 10% on withdrawals up to $5,000, 20% on $5,000 to $15,000, and 30% over $15,000.</li>\n</ul>"
+    },
+    {
+      "id": "fhsa-rules",
+      "heading": "Who can open an FHSA, and when must it close?",
+      "deeper": true,
+      "html": "<p>To open an FHSA, you must be a resident of Canada and at least 18 (or 19 if that is the legal age in your province). You must also be 71 or younger on December 31 of the year you open it. You must also be a <strong>first-time home buyer</strong>: in this year and the previous 4 calendar years, you did not live in a home that you, or your current spouse or common-law partner, owned. (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/opening-closing-and-fhsa.html\">CRA: Opening your FHSA</a>)</p>\n<p>For a tax-free withdrawal, you generally need a written agreement to buy or build a qualifying home before October 1 of the next year, and you must plan to live in it within a year.</p>\n<p>Your FHSA must close by December 31 of the year of the earliest of these: the 15th anniversary of opening your first FHSA, the year you turn 71, or the year after your first qualifying withdrawal. Money left over can be moved directly to an RRSP or RRIF without immediate tax. (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/closing-your-fhsa.html\">CRA: Closing your FHSA</a>)</p>"
+    }
+  ],
+  "cta_heading": "Not sure which account to use first?",
+  "cta_text": "We can check your room in all three accounts, help you claim RRSP and FHSA deductions in the best year, and plan Home Buyers' Plan repayments. Book a free consultation.",
+  "sources": [
+    {
+      "title": "CRA: MP, DB, RRSP, DPSP, ALDA, TFSA limits, YMPE and the YAMPE",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html"
+    },
+    {
+      "title": "CRA: Saving for the future (TFSA, RRSP and FHSA basics)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/educational-programs/saving-future.html"
+    },
+    {
+      "title": "CRA: What is a TFSA",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/what.html"
+    },
+    {
+      "title": "CRA: Withdrawing from a TFSA",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/withdraw.html"
+    },
+    {
+      "title": "CRA: How contributions affect your RRSP deduction limit",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html"
+    },
+    {
+      "title": "CRA: Tax rates on RRSP withdrawals",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/tax-rates-on-withdrawals.html"
+    },
+    {
+      "title": "CRA: The Home Buyers' Plan",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan.html"
+    },
+    {
+      "title": "CRA: Opening and closing your FHSAs",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/opening-closing-and-fhsa.html"
+    },
+    {
+      "title": "CRA: Participating in your FHSAs",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/contributing-your-fhsa.html"
+    },
+    {
+      "title": "CRA: Tax deductions for FHSA contributions",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/tax-deductions-fhsa-contributions.html"
+    },
+    {
+      "title": "CRA: Withdrawals and transfers out of your FHSAs",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/withdrawals-transfers-out-your-fhsas.html"
+    },
+    {
+      "title": "CRA: Closing your FHSA",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/closing-your-fhsa.html"
+    },
+    {
+      "title": "CRA Taxology podcast, Episode 2: TFSA vs. RRSP, what's the difference?",
+      "url": "https://www.canada.ca/en/revenue-agency/news/cra-multimedia-library/podcasts/taxology-episode-2-tfsa-rrsp-whats-difference.html"
+    }
+  ]
+}
