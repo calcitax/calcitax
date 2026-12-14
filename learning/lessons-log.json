@@ -121,6 +121,25 @@
       "question": "Meena has a $9,000 capital gain from March 2026 and shares down $5,000. She plans to sell Dec 31 and rebuy Jan 8, or have her husband buy them the day she sells. Does either save tax?",
       "answer_key_notes": "Dec 31 trade settles in 2027 (T+1, Jan 1 holiday), so no 2026 loss: trade by Dec 30. Rebuy Jan 8 is within 30 days and if still held at day 30 the loss is superficial (added to ACB). Husband is affiliated, same result (verify on an official page how the denied loss attaches to his ACB before saying). Alternative: sell by Dec 30 and nobody affiliated buys identical property for 30 days after (and none in the 30 days before still held); $5,000 loss offsets $5,000 of the $9,000 gain, leaving $4,000 gain, $2,000 taxable. A 2027 loss could be carried back to 2026 via T1A.",
       "answered": "no"
+    },
+    {
+      "date": "2026-12-13",
+      "area": "business and corporate tax",
+      "topic": "Motor vehicle expenses for the self-employed: business-km share, 2026 passenger vehicle limits, logbook and base-year sample, home-base travel, ITCs",
+      "level": "core",
+      "official_sources": [
+        "https://www.canada.ca/en/revenue-agency/services/tax/businesses/small-businesses-self-employed-income/business-income-tax-reporting/business-expenses/motor-vehicle-expenses.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/business-expenses/motor-vehicle-expenses/motor-vehicle-records.html",
+        "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002/t4002-5.html",
+        "https://www.canada.ca/en/department-finance/news/2026/01/government-announces-the-2026-automobile-deduction-limits-and-expense-benefit-rates-for-businesses.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses/claiming-capital-cost-allowance/classes.html",
+        "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/it521r/archived-motor-vehicle-expenses-claimed-self-employed-individuals.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-18.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/calculate-prepare-report/input-tax-credit/calculate-eligibility-percentage.html"
+      ],
+      "question": "Manpreet, self-employed home-staging consultant in Surrey, no office outside home, bought a $52,000 (before tax) sedan in March 2026 with a loan, family also uses it, no logbook. Says about 90% business, write off the $52,000 and all costs this year. What do you tell her, and what should she do now and in 2027?",
+      "answer_key_notes": "Cannot expense the car: CCA only (Class 10.1, capital cost capped at $39,000 before sales tax, 30% class; first-year calculation has its own rules), business share only. Interest capped $350/month, business share. 90% needs support: reconstruct 2026 trips from calendar/invoices, record odometer Dec 31, full logbook for 2027 (can become base year). Home is likely base of operations (IT-521R para 24, archived), so trips to clients can be business. Ask about GST registration (ITC depends on use). Verify first-year CCA rules on an official page before stating them.",
+      "answered": "no"
     }
   ]
 }
