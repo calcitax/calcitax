@@ -1,0 +1,8 @@
+{
+ "publish_date": "2026-12-19",
+ "article": "pending",
+ "guide": "pending",
+ "instagram": "pending",
+ "tips": "none",
+ "notes": "Saturday run: not a client-question day, no tips post. Guide is Learn to invest Lesson 5 (lesson.json): Lesson 4 published 2026-12-10, so Lesson 5 is due (it waited past Monday Dec 14, a series day). On publish, save lesson.json as content/guides/how-to-start-investing-canada-brokerage-robo-advisor.json, delete content/course-drafts/learn-to-invest/lesson-05.json, run build_guides.py and publish_article.py --rebuild. Article: November 2026 CPI (released Dec 14), expires 2027-01-18 (next CPI release). Instagram: article, style B, peach (log: two cream posts after sky). MORNING RUN: re-read the StatCan Daily and Bank of Canada key rate page; if the Bank's rate has changed or StatCan revised figures, correct or hold. NOTE: content/review/2026-12-14 is still 'pending' (never published) and no review folders exist for Dec 15-18; flagged to the owners."
+}
