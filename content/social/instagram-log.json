@@ -111,5 +111,16 @@
   "official_source": "Canada Revenue Agency: Multigenerational home renovation tax credit (canada.ca/cra-mhrtc); Income Tax Act s. 122.92 (laws-lois.justice.gc.ca) for age 65 and relative rules",
   "buffer_post_id": "6b1d444c6424bceeb21895bb",
   "posted": "yes"
+ },
+ {
+  "date": "2026-12-19",
+  "topic": "November 2026 CPI: inflation slowed to 2.4% (October 3.1%); B.C. 1.8%; gasoline up 11.1% (October 30.9%)",
+  "style": "B",
+  "colours": "peach",
+  "image": "public/social/2026-12-19.png",
+  "page": "https://calcitax.com/news/canada-inflation-slows-2-4-percent-november-cpi-december-2026.html",
+  "official_source": "Statistics Canada: The Daily, Consumer Price Index, November 2026 (statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm) and Table 2 (t002a-eng.htm)",
+  "buffer_post_id": "",
+  "posted": "no"
  }
 ]
