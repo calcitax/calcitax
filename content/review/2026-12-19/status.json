@@ -5,7 +5,7 @@
  "instagram": "published",
  "tips": "none",
  "notes": "Saturday run: not a client-question day, no tips post. Guide is Learn to invest Lesson 5 (lesson.json): Lesson 4 published 2026-12-10, so Lesson 5 is due (it waited past Monday Dec 14, a series day). On publish, save lesson.json as content/guides/how-to-start-investing-canada-brokerage-robo-advisor.json, delete content/course-drafts/learn-to-invest/lesson-05.json, run build_guides.py and publish_article.py --rebuild. Article: November 2026 CPI (released Dec 14), expires 2027-01-18 (next CPI release). Instagram: article, style B, peach (log: two cream posts after sky). MORNING RUN: re-read the StatCan Daily and Bank of Canada key rate page; if the Bank's rate has changed or StatCan revised figures, correct or hold. NOTE: content/review/2026-12-14 is still 'pending' (never published) and no review folders exist for Dec 15-18; flagged to the owners.",
- "published_at": "2026-12-19 12:57 UTC (site push); Instagram sent 13:10 UTC",
+ "published_at": "2026-12-19 13:04 UTC (site push); Instagram sent 13:10 UTC",
  "morning_run_notes": "No owner reply recorded; published as drafted. Morning re-check (Dec 19): all article figures unchanged on StatCan Daily, Table 2, PDF; Bank of Canada rate still 2.75%, next decision Jan 27, 2027. Lesson facts unchanged; 8 lesson source links switched to the regulators' current canonical URLs (CIRO DIY page, CIRO OEO guidance, CIRO account-opening PDF, CSA Are They Registered, BCSC Disciplined List, InvestRight registered-advisor page, CRA line 12100 full URL). Instagram posted via Buffer (see log).",
  "instagram_buffer_post_id": "6b26822d7424fca923dd2b12"
 }
