@@ -140,6 +140,22 @@
       "question": "Manpreet, self-employed home-staging consultant in Surrey, no office outside home, bought a $52,000 (before tax) sedan in March 2026 with a loan, family also uses it, no logbook. Says about 90% business, write off the $52,000 and all costs this year. What do you tell her, and what should she do now and in 2027?",
       "answer_key_notes": "Cannot expense the car: CCA only (Class 10.1, capital cost capped at $39,000 before sales tax, 30% class; first-year calculation has its own rules), business share only. Interest capped $350/month, business share. 90% needs support: reconstruct 2026 trips from calendar/invoices, record odometer Dec 31, full logbook for 2027 (can become base year). Home is likely base of operations (IT-521R para 24, archived), so trips to clients can be business. Ask about GST registration (ITC depends on use). Verify first-year CCA rules on an official page before stating them.",
       "answered": "no"
+    },
+    {
+      "date": "2026-12-18",
+      "area": "everyday money",
+      "topic": "CDIC deposit insurance: $100,000 per category per member institution, principal and interest, categories, joint per set of owners, trade names",
+      "level": "core",
+      "official_sources": [
+        "https://www.cdic.ca/depositors/whats-covered/",
+        "https://www.cdic.ca/what-happens-in-a-failure/resolution-of-small-and-medium-size-banks/reimbursement-of-insured-deposits/for-depositors/",
+        "https://www.cdic.ca/wp-content/uploads/2026-RID-Manual.pdf"
+      ],
+      "question": "Meera at one bank: $85,000 savings + $30,000 GIC (single name), $60,000 TFSA, $120,000 joint with husband. How much insured, what to advise?",
+      "answer_key_notes": "Single $115,000 -> $100,000 insured, $15,000 over; TFSA $60,000 insured; joint $120,000 -> $100,000 insured, $20,000 over. Insured $260,000 of $295,000; uninsured $35,000. Advise moving excess to another member institution or into other categories (RRSP/FHSA if eligible), check trade names/same parent.",
+      "answered": "no",
+      "score": null,
+      "notes": "India comparison omitted (no official Indian page read)."
     }
   ]
 }
