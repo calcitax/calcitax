@@ -176,6 +176,20 @@
       "answered": "no",
       "score": null,
       "notes": "India comparison omitted (no official Indian page read). Federal 2026 above-$200 rate taken from ITA s.118.1(3) (29%); federal top-bracket threshold not confirmed so omitted."
+    },
+    {
+      "date": "2026-12-20",
+      "area": "business and corporate tax",
+      "topic": "Business-use-of-home expenses (T2125 line 9945): two tests, area/hours allocation, no loss creation, indefinite carry-forward, CCA/principal residence trap",
+      "level": "core",
+      "official_sources": [
+        "https://www.canada.ca/en/revenue-agency/services/tax/businesses/small-businesses-self-employed-income/business-income-tax-reporting/business-expenses/running-a-business-your-home.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-4-businesses/series-4-businesses-folio-2-deducting-business-expenses/income-tax-folio-s4-f2-c2-business-use-home-expenses.html",
+        "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002/t4002-5.html"
+      ],
+      "question": "Gurpreet, freelance translator, owns 900 sq ft condo, 108 sq ft (12%) spare room used 8h/day 5 days, daughter does homework there evenings; costs interest 9,000, tax 2,400, condo fees 4,800, utilities 2,200, insurance 600 (=19,000); net income before home costs 1,800; wants 12% plus CCA. Qualify? Amount? Excess? CCA advice?",
+      "answer_key_notes": "Principal place of business test met; personal evening use means apportion by hours (Folio para 2.20), so 12% is an upper bound. 12% x 19,000 = 2,280 before hours adjustment; deduction limited to net income 1,800 (cannot create loss), remainder (480 if no hours adjustment) carries forward indefinitely, same business, test still met. Advise against CCA: capital gain and recapture on sale, principal residence effects (T4002). Condo fees count as maintenance-type costs - verify wording if asserting. Keep floor plan and bills.",
+      "answered": "no"
     }
   ]
 }
