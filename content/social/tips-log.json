@@ -68,5 +68,24 @@
   ],
   "buffer_post_id": "6b1aa2cab133c83aa51297ab",
   "posted": "yes"
+ },
+ {
+  "date": "2026-12-21",
+  "title": "6 ways to spot a CRA scam",
+  "tips": [
+   "ON PAYMENT: The CRA won't demand payment by gift cards, prepaid cards, crypto or e-transfer.",
+   "ON THREATS: The CRA won't threaten arrest, prison or deportation, or use aggressive language.",
+   "ON LINKS: CRA emails won't ask you to enter personal details through a link.",
+   "ON PHONE CALLS: Caller ID can be faked. Hang up, find the official number and call it yourself.",
+   "ON \"NEW BENEFITS\": Ignore messages asking you to apply for a \"Grocery Rebate\". Check canada.ca.",
+   "IF IN DOUBT: Sign in to your CRA account yourself. Report fraud to police and antifraudcentre.ca."
+  ],
+  "colours": "lavender",
+  "image": "public/social/tips-2026-12-21.png",
+  "official_sources": [
+   "https://www.canada.ca/en/revenue-agency/corporate/security/protect-yourself-against-fraud/scam-alerts.html"
+  ],
+  "buffer_post_id": "",
+  "posted": "no"
  }
 ]

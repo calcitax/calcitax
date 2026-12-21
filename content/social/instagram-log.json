@@ -122,5 +122,16 @@
   "official_source": "Statistics Canada: The Daily, Consumer Price Index, November 2026 (statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm) and Table 2 (t002a-eng.htm)",
   "buffer_post_id": "6b26822d7424fca923dd2b12",
   "posted": "yes"
+ },
+ {
+  "date": "2026-12-21",
+  "topic": "Client question 3 of 20: Which medical expenses can I claim? 2026 threshold 3% of net income or $2,890, whichever is less",
+  "style": "A",
+  "colours": "cream",
+  "image": "public/social/2026-12-21.png",
+  "page": "https://calcitax.com/guides/which-medical-expenses-can-i-claim-canada.html",
+  "official_source": "Canada Revenue Agency: Indexation of personal income tax and benefit amounts (2026 medical expense threshold $2,890) and Lines 33099/33199 eligible medical expenses (canada.ca/line-33099)",
+  "buffer_post_id": "",
+  "posted": "no"
  }
 ]
