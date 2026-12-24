@@ -133,5 +133,16 @@
   "official_source": "Canada Revenue Agency: Indexation of personal income tax and benefit amounts (2026 medical expense threshold $2,890) and Lines 33099/33199 eligible medical expenses (canada.ca/line-33099)",
   "buffer_post_id": "6b2923023f25fd601ec326d8",
   "posted": "yes"
+ },
+ {
+  "date": "2026-12-24",
+  "topic": "Bill C-42 law (Royal Assent December 16, 2026): one-time Canada Groceries and Essentials Benefit supplement, 50% of 2026-27 benefit, up to $339 single / $679 couple with two children, January 2027",
+  "style": "B",
+  "colours": "cream",
+  "image": "public/social/2026-12-24.png",
+  "page": "https://calcitax.com/news/grocery-benefit-supplement-now-law-january-2027-december-2026.html",
+  "official_source": "Finance Canada news release December 16, 2026 (canada.ca/en/department-finance/news/2026/12/legislation-passes-to-ease-grocery-costs-support-homeownership-and-encourage-homebuilding.html); Parliament of Canada LEGISinfo and Bill C-42 text (parl.ca)",
+  "buffer_post_id": "",
+  "posted": "no"
  }
 ]

@@ -87,5 +87,28 @@
   ],
   "buffer_post_id": "6b2923164241eed151a1a641",
   "posted": "yes"
+ },
+ {
+  "date": "2026-12-24",
+  "title": "5 tax habits for 2027",
+  "tips": [
+   "ON RECEIPTS: Keep receipts and slips for at least 6 years after you file. The CRA may ask.",
+   "ON FILING ON TIME: Owe tax and file late? The penalty is 5% of what you owe + 1% per full month (up to 12).",
+   "ON BENEFITS: File every year, even with no income. Benefit payments are based on your return.",
+   "ON YOUR CRA ACCOUNT: See your tax slips, TFSA room and benefit payments online in one place.",
+   "ON DIRECT DEPOSIT: Sign up in your CRA account or at your bank. A mailed form can take 3+ months."
+  ],
+  "colours": "cream",
+  "image": "public/social/tips-2026-12-24.png",
+  "official_sources": [
+   "https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/students/what-you-include-your-return-what-records-you-keep.html",
+   "https://www.canada.ca/en/revenue-agency/services/tax/individuals/educational-programs/preparing-your-taxes.html",
+   "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4210/canada-groceries-essentials-benefit.html",
+   "https://www.canada.ca/en/revenue-agency/services/e-services/digital-services-individuals/account-individuals/about-account/services-my-account.html",
+   "https://www.canada.ca/en/revenue-agency/services/about-canada-revenue-agency-cra/direct-deposit/individuals.html"
+  ],
+  "buffer_post_id": "",
+  "posted": "no",
+  "page": "https://calcitax.com/guides/when-is-my-tax-return-due-canada.html"
  }
 ]
