@@ -190,6 +190,22 @@
       "question": "Gurpreet, freelance translator, owns 900 sq ft condo, 108 sq ft (12%) spare room used 8h/day 5 days, daughter does homework there evenings; costs interest 9,000, tax 2,400, condo fees 4,800, utilities 2,200, insurance 600 (=19,000); net income before home costs 1,800; wants 12% plus CCA. Qualify? Amount? Excess? CCA advice?",
       "answer_key_notes": "Principal place of business test met; personal evening use means apportion by hours (Folio para 2.20), so 12% is an upper bound. 12% x 19,000 = 2,280 before hours adjustment; deduction limited to net income 1,800 (cannot create loss), remainder (480 if no hours adjustment) carries forward indefinitely, same business, test still met. Advise against CCA: capital gain and recapture on sale, principal residence effects (T4002). Condo fees count as maintenance-type costs - verify wording if asserting. Keep floor plan and bills.",
       "answered": "no"
+    },
+    {
+      "date": "2026-12-23",
+      "area": "everyday money",
+      "topic": "Home Buyers' Plan: $60,000 limit, first-time buyer test (incl. spouse's home), written agreement, buy by Oct 1 of year after withdrawal, 15-year repayment starting 5th year for 2026-2028 withdrawals, 89-day contribution rule",
+      "level": "core",
+      "official_sources": [
+        "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan/participate-home-buyers-plan.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan/withdraw-funds-rrsp-s-under-home-buyers-plan.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan/repay-funds-withdrawn-rrsp-s-under-home-buyers-plan.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan/avoid-common-home-buyers-plan-mistakes.html"
+      ],
+      "question": "Rohan, 31, rented in Surrey since 2022, never owned; wife Sneha owns and lives in the condo; they plan to sell and buy a $900,000 townhouse, signed agreement Feb 2027; Rohan has $45,000 RRSP incl. $15,000 contributed last week; wants to withdraw all in March 2027 under HBP. Can he? $15,000? Timeline?",
+      "answer_key_notes": "Fails first-time test: Sneha's condo is his principal residence and she owns it (page: new spouse's owned residence blocks withdrawal; check exception for selling before withdrawal is NOT confirmed - verify before stating). Max $60,000 but only $45,000 available; $15,000 contributed within 89 days is non-deductible to extent it exceeds RRSP value after withdrawal (withdrawing all = $0 -> all non-deductible). If eligible: written agreement at withdrawal, buy before Oct 1, 2028 (year after 2027), repay from 2032 for 2027 withdrawal, min = balance/15. Typo in sent lesson: 'buy a withdrawal date' should read 'pick a withdrawal date'; FHSA-combination remark was not source-checked.",
+      "answered": "no"
     }
   ]
 }
