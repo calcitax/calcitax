@@ -1,0 +1,84 @@
+{
+ "slug": "resp-education-savings-grants-guide",
+ "title": "RESPs: how do I get free government money for my child's education?",
+ "seo_title": "RESP Guide for B.C. Families: CESG, Canada Learning Bond and $1,200 BCTESG (2026)",
+ "description": "How an RESP works and how to get the 20% federal grant, the Canada Learning Bond and B.C.'s $1,200 grant, with simple examples and official links.",
+ "topic": "Family finances",
+ "audience": "individuals",
+ "updated": "2026-12-26",
+ "published": "2026-11-05",
+ "lead": "An RESP is one of the few savings accounts where the government adds money for you. Here is how B.C. families can get every grant available.",
+ "figures_for": "2026",
+ "key_points": [
+  "The federal grant adds 20% of what you save, up to $500 a year and $7,200 per child.",
+  "The Canada Learning Bond gives low-income families up to $2,000, with no saving needed.",
+  "B.C.'s $1,200 grant must be applied for between ages 6 and 9.",
+  "Each child has a $50,000 lifetime contribution limit across all RESPs."
+ ],
+ "sections": [
+  {
+   "id": "what-is-an-resp",
+   "heading": "What is an RESP, and how do I open one?",
+   "html": "<p>A <strong>registered education savings plan (RESP)</strong> is a savings account for a child's education after high school. The person who opens it and puts money in is the <strong>subscriber</strong>. The child it is for is the <strong>beneficiary</strong>.</p>\n<p>To open one:</p>\n<ol>\n<li><strong>Get a Social Insurance Number (SIN)</strong> for your child, and for yourself if you don't have one. A SIN is the nine-digit number the government uses to identify you.</li>\n<li><strong>Choose a provider</strong> (called a <strong>promoter</strong>). Most banks and credit unions offer RESPs, and so do financial planners and group plan dealers. Ask which grants they offer before you sign.</li>\n<li><strong>Apply for the grants when you open it.</strong> Your provider helps you apply for the federal grant, the Canada Learning Bond and B.C.'s grant at the same time.</li>\n</ol>\n<p>You don't need a bank account to open an RESP. (<a href=\"https://www.canada.ca/en/services/benefits/education/education-savings/opening-plan.html\">Government of Canada: Open an RESP and apply for benefits</a>)</p>"
+  },
+  {
+   "id": "cesg",
+   "heading": "How much will the government add?",
+   "html": "<p>The main federal grant is the <strong>Canada Education Savings Grant (CESG)</strong>. Any family can get it, whatever their income. You do have to put money in.</p>\n<ul>\n<li>The government adds <strong>20%</strong> of the first <strong>$2,500</strong> you contribute each year. That is up to <strong>$500 a year</strong>.</li>\n<li>If you missed earlier years, you can catch up. With unused grant room, you can get up to <strong>$1,000</strong> in one year by putting in $5,000.</li>\n<li>The most one child can get over their lifetime is <strong>$7,200</strong>. The grant is available until the end of the year the child turns 17.</li>\n</ul>\n<p>Families with lower or middle incomes can get an extra 10% or 20% on the first $500 they put in each year. It depends on the family's <strong>adjusted family net income</strong>, roughly the net income of the child's parents. Check the income chart on the official page. (<a href=\"https://www.canada.ca/en/services/benefits/education/education-savings/savings-grant.html\">Government of Canada: How the CESG works</a>)</p>\n<p><strong>For example:</strong> a family puts $2,500 into their child's RESP by December 31, 2026. The government adds $500. To collect the full $7,200 lifetime grant at the basic rate, a family would contribute $36,000 over the years ($36,000 x 20% = $7,200). Once the application is processed, the grant is deposited within 6 to 8 weeks of your contribution. (<a href=\"https://www.canada.ca/en/services/benefits/education/education-savings/opening-plan.html\">Government of Canada: Open an RESP</a>)</p>\n<div class=\"callout\"><p><strong>Year-end tip:</strong> the grant is based on what you put in each calendar year. Ask your provider how early you need to send money for it to count for 2026.</p></div>"
+  },
+  {
+   "id": "free-money-no-contribution",
+   "heading": "Can my child get money if I can't save?",
+   "html": "<p>Yes. Two grants need <strong>no contribution at all</strong>. You only need an RESP open.</p>\n<h3>Canada Learning Bond (CLB)</h3>\n<ul>\n<li>For children from low-income families, born in 2004 or later.</li>\n<li><strong>$500</strong> for the first year the child qualifies, then <strong>$100</strong> for each later year, up to age 15. The most is <strong>$2,000</strong>.</li>\n<li>The government also pays <strong>$25</strong> into the RESP that gets the first $500.</li>\n</ul>\n<p>(<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/canada-education-savings-programs-cesp/canada-learning-bond.html\">CRA: Canada Learning Bond</a>) For July 1, 2026 to June 30, 2027, a family with 1 to 3 children qualifies with adjusted income of <strong>$58,523 or less</strong>. Larger families have higher limits. (<a href=\"https://www.canada.ca/en/employment-social-development/services/student-financial-aid/education-savings/resp/resp-promoters/bulletin/notice-2026-1138.html\">ESDC: 2026-27 Canada Learning Bond income brackets</a>) File a tax return every year, even with little income, so the government can check.</p>\n<h3>B.C. Training and Education Savings Grant (BCTESG)</h3>\n<ul>\n<li>A one-time <strong>$1,200</strong> from the B.C. government.</li>\n<li>Apply between your child's <strong>6th birthday</strong> and the <strong>day before they turn 9</strong>.</li>\n<li>You and your child must live in B.C. when you apply, and your child needs a valid SIN. Apply through a bank or financial institution.</li>\n</ul>\n<p>(<a href=\"https://www2.gov.bc.ca/gov/content/education-training/k-12/support/scholarships/bc-training-and-education-savings-grant\">Government of B.C.: BCTESG</a>) <strong>For example:</strong> a child born on March 10, 2020 can get the $1,200 if you apply from March 10, 2026 up to March 9, 2029. After that, the chance is gone.</p>"
+  },
+  {
+   "id": "checklist",
+   "heading": "Checklist",
+   "html": "<ul>\n<li>Get your child a SIN early.</li>\n<li>Open an RESP and apply for the CESG, CLB and BCTESG together.</li>\n<li>Contribute by December 31 each year to use that year's grant room.</li>\n<li>Set a reminder for your child's 6th birthday for the $1,200 B.C. grant.</li>\n<li>File both parents' tax returns every year.</li>\n<li>Keep track of every RESP for your child, so no one goes over $50,000.</li>\n</ul>\n<p>For other family benefits, see our <a href=\"/guides/canada-child-benefit-bc-family-benefits-guide.html\">guide to the Canada child benefit and B.C. family benefits</a> and our <a href=\"/guides/often-missed-tax-credits.html\">guide to often-missed tax credits</a>. New to Canada? Start with our <a href=\"/guides/newcomers-tax-guide.html\">newcomers tax guide</a>.</p>"
+  },
+  {
+   "id": "official-sources",
+   "heading": "Official sources: read the full rules",
+   "html": "<ul>\n<li><a href=\"https://www.canada.ca/en/services/benefits/education/education-savings/opening-plan.html\">Government of Canada: Open an RESP and apply for benefits</a></li>\n<li><a href=\"https://www.canada.ca/en/services/benefits/education/education-savings/savings-grant.html\">Government of Canada: Canada Education Savings Grant (amounts and income chart)</a></li>\n<li><a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/canada-education-savings-programs-cesp/canada-education-savings-grant-cesg.html\">CRA: Canada Education Savings Grant</a></li>\n<li><a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/canada-education-savings-programs-cesp/canada-learning-bond.html\">CRA: Canada Learning Bond</a></li>\n<li><a href=\"https://www.canada.ca/en/employment-social-development/services/student-financial-aid/education-savings/resp/resp-promoters/bulletin/notice-2026-1138.html\">ESDC: Canada Learning Bond income brackets, July 2026 to June 2027</a></li>\n<li><a href=\"https://www2.gov.bc.ca/gov/content/education-training/k-12/support/scholarships/bc-training-and-education-savings-grant\">Government of B.C.: B.C. Training and Education Savings Grant</a></li>\n<li><a href=\"https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4092/registered-education-savings-plans-resps.html\">CRA: Guide RC4092, Registered Education Savings Plans</a></li>\n</ul>"
+  },
+  {
+   "id": "limits-and-withdrawals",
+   "heading": "Limits, overcontributions and taking money out",
+   "deeper": true,
+   "html": "<h3>The $50,000 lifetime limit</h3>\n<p>There is no yearly limit, but the lifetime limit is <strong>$50,000</strong> per child, across all RESPs for that child. If the total goes over, each subscriber pays a tax of <strong>1% per month</strong> on their share of the extra until it is taken out. This can happen, for example, when grandparents open a second RESP without checking. (<a href=\"https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4092/registered-education-savings-plans-resps.html\">CRA: Guide RC4092</a>)</p>\n<h3>When your child goes to school</h3>\n<p>Your own contributions can come back to you tax-free. The grants and investment growth are paid to the student as <strong>educational assistance payments (EAPs)</strong>. The student reports EAPs as income on their own tax return.</p>\n<p>In the first 13 weeks in a row of a qualifying program (at least 10 hours a week), EAPs are limited to <strong>$8,000</strong>. For a specified program (at least 12 hours a month), the limit is <strong>$4,000</strong> for each 13-week period. (<a href=\"https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4092/registered-education-savings-plans-resps.html\">CRA: Guide RC4092</a>)</p>\n<h3>If your child doesn't go to school</h3>\n<p>The investment growth can be paid to you as an <strong>accumulated income payment (AIP)</strong>, generally after the year of the plan's 9th anniversary, once each beneficiary is at least 21 and doesn't qualify for EAPs. An AIP is taxed at your normal rate <strong>plus an extra 20%</strong>. You can reduce the taxable amount, up to a lifetime <strong>$50,000</strong>, by contributing to your RRSP if you have room. (<a href=\"https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4092/registered-education-savings-plans-resps.html\">CRA: Guide RC4092</a>)</p>\n<h3>Rules for 16- and 17-year-olds</h3>\n<p>A child aged 16 or 17 only gets the CESG if, before the end of the year they turned 15, at least $2,000 was contributed and not taken out, or at least $100 a year was contributed in any four years. (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/canada-education-savings-programs-cesp/canada-education-savings-grant-cesg.html\">CRA: Canada Education Savings Grant</a>)</p>"
+  }
+ ],
+ "cta_heading": "Want help getting every RESP grant for your child?",
+ "cta_text": "We can check which grants your family qualifies for, file both parents' returns so the extra grant and Canada Learning Bond flow, and help with the tax when RESP money comes out. Book a free consultation or write to us.",
+ "sources": [
+  {
+   "title": "Government of Canada: Open a Registered Education Savings Plan and apply for benefits",
+   "url": "https://www.canada.ca/en/services/benefits/education/education-savings/opening-plan.html"
+  },
+  {
+   "title": "Government of Canada: How much money benefits could add to the RESP (Canada Education Savings Grant)",
+   "url": "https://www.canada.ca/en/services/benefits/education/education-savings/savings-grant.html"
+  },
+  {
+   "title": "CRA: Canada Education Savings Grant (CESG)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/canada-education-savings-programs-cesp/canada-education-savings-grant-cesg.html"
+  },
+  {
+   "title": "CRA: Canada Learning Bond",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/canada-education-savings-programs-cesp/canada-learning-bond.html"
+  },
+  {
+   "title": "ESDC: Revised income brackets for the Canada Learning Bond, July 1, 2026 to June 30, 2027 (Notice 1138)",
+   "url": "https://www.canada.ca/en/employment-social-development/services/student-financial-aid/education-savings/resp/resp-promoters/bulletin/notice-2026-1138.html"
+  },
+  {
+   "title": "Government of B.C.: B.C. Training and Education Savings Grant",
+   "url": "https://www2.gov.bc.ca/gov/content/education-training/k-12/support/scholarships/bc-training-and-education-savings-grant"
+  },
+  {
+   "title": "CRA: RC4092, Registered Education Savings Plans",
+   "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4092/registered-education-savings-plans-resps.html"
+  }
+ ],
+ "quick_version": "An RESP is a savings account for your child's education after high school. The federal government adds 20% of the first $2,500 you put in each year, up to $500. Lower-income families can get up to $2,000 more through the Canada Learning Bond without saving anything. B.C. adds a one-time $1,200 if you apply between your child's 6th birthday and the day before they turn 9."
+}
