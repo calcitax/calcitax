@@ -206,6 +206,23 @@
       "question": "Rohan, 31, rented in Surrey since 2022, never owned; wife Sneha owns and lives in the condo; they plan to sell and buy a $900,000 townhouse, signed agreement Feb 2027; Rohan has $45,000 RRSP incl. $15,000 contributed last week; wants to withdraw all in March 2027 under HBP. Can he? $15,000? Timeline?",
       "answer_key_notes": "Fails first-time test: Sneha's condo is his principal residence and she owns it (page: new spouse's owned residence blocks withdrawal; check exception for selling before withdrawal is NOT confirmed - verify before stating). Max $60,000 but only $45,000 available; $15,000 contributed within 89 days is non-deductible to extent it exceeds RRSP value after withdrawal (withdrawing all = $0 -> all non-deductible). If eligible: written agreement at withdrawal, buy before Oct 1, 2028 (year after 2027), repay from 2032 for 2027 withdrawal, min = balance/15. Typo in sent lesson: 'buy a withdrawal date' should read 'pick a withdrawal date'; FHSA-combination remark was not source-checked.",
       "answered": "no"
+    },
+    {
+      "date": "2026-12-24",
+      "area": "personal tax",
+      "topic": "Medical expense tax credit: any 12-month period ending in 2026, lesser of 3% of net income and $2,890 (2026), lines 33099 vs 33199, which spouse claims, reimbursements, records, year-end timing",
+      "level": "core",
+      "official_sources": [
+        "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-33099-33199-eligible-medical-expenses-you-claim-on-your-tax-return.html",
+        "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4065/medical-expenses.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-1-health-medical/income-tax-folio-s1-f1-c1-medical-expense-tax-credit.html"
+      ],
+      "question": "Jas (net income $120,000) and Kiran ($40,000), son 9, daughter 20 (student, net income $0, supported by them). 2026: $3,500 dental for Jas, Kiran, son; $2,500 orthodontics for daughter; $800 more billed Jan 2027. Who claims and on which lines, can the daughter's costs be included, pay the $800 before Dec 31?",
+      "answer_key_notes": "Parents' own and son's expenses on line 33099 ($3,500); Kiran's threshold 3% x 40,000 = $1,200 -> claim $2,300 vs Jas threshold $2,890 -> $610, so Kiran better. Daughter (18+, dependent for support) on line 33199 separately: threshold 3% x her $0 net income = $0, so full $2,500 (CRA page: 3% based on dependant's net income; whether she is a 'dependant' for support must be confirmed; proof of support may be asked). $800 paid before Dec 31 falls in a 12-month window ending 2026, otherwise 2027 window; consider window choice and what was claimed in 2025. Keep receipts; reimbursements reduce claim; check B.C. rules.",
+      "answered": "no",
+      "score": null,
+      "notes": ""
     }
   ]
 }
