@@ -223,6 +223,22 @@
       "answered": "no",
       "score": null,
       "notes": ""
+    },
+    {
+      "date": "2026-12-25",
+      "area": "business and corporate tax",
+      "topic": "T4/T4A year-end slips: due Feb 28, 2027 (Sunday, next business day Mar 1), e-file if more than 5 returns, $25/day slip-distribution penalty (min $100, max $2,500)",
+      "level": "core",
+      "official_sources": [
+        "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4157/deducting-income-tax-on-pension-other-income-filing-t4a-slip-summary.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/completing-filing-information-returns/t4-information-employers/t4-slip/distribute-your-t4-slips.html",
+        "https://www.canada.ca/en/services/taxes/resources-for-small-and-medium-businesses/2026-tax-deadlines-canadian-businesses-self-employed-individuals.html",
+        "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4120/employers-guide-filing-t4-slip-summary.html"
+      ],
+      "question": "Surrey cafe, 8 employees plus one $4,000 freelance designer; January 20; what to tell owner about slips, deadlines, penalties; what to ask first",
+      "answered": "no",
+      "score": null,
+      "notes": "T4 late-filing penalty schedule not confirmed on a current page; left out"
     }
   ]
 }
