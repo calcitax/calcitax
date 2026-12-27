@@ -1,0 +1,9 @@
+{
+ "publish_date": "2026-12-28",
+ "article": "pending",
+ "guide": "pending",
+ "instagram": "pending",
+ "tips": "pending",
+ "client_question": 5,
+ "notes": "Monday: client question series day, question 5 of 20 ('Can I claim childcare costs?', NEW guide; no existing guide covers line 21400, often-missed-tax-credits only mentions it in a checklist). Question 2 is still waiting in content/review/2026-12-14 (pending, never published), so it is not repeated. On publish, save guide.json as content/guides/can-i-claim-child-care-expenses-canada.json, run build_guides.py and publish_article.py --rebuild. Instagram post is for the guide (style A, cream: last log entry was B/cream after lavender). Tips post (Sunday run, for Monday): '6 first-home tips' (sage: tips-log last colour is cream), ties in with the mortgage article; first-home theme not used in the last 90 days. ARTICLE: Finance Canada December 21, 2026 confirmation of low-ratio mortgage insurance changes ($1.5M limit, 30-year amortization, first-time buyers or new builds, mortgages funded on or after February 1, 2027). The backgrounder says the property value must be 'less than $1.5 million' while the news release and budget say the limit rises 'to $1.5 million'; the article uses the backgrounder's wording for the detail and does not say 'up to and including'. No 'expires'. GUIDE: CRA line 21400 pages still describe the 2025 tax year; the fixed limits ($8,000/$5,000/$11,000) come from Folio S1-F3-C1 and are not indexed. Pooling of limits between children is deliberately not stated (Folio para 1.38 words the limit per child). MORNING RUN: re-read the two Finance Canada December 21 pages (hold the article if the February 1, 2027 date or limits changed) and the CRA line 21400 pages and Folio."
+}
