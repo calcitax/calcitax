@@ -239,6 +239,20 @@
       "answered": "no",
       "score": null,
       "notes": "T4 late-filing penalty schedule not confirmed on a current page; left out"
+    },
+    {
+      "date": "2026-12-26",
+      "area": "everyday money",
+      "topic": "Breaking a mortgage early: closed vs open, penalty = higher of 3 months' interest or IRD, prepayment privileges, other fees, blend-and-extend",
+      "level": "core",
+      "official_sources": [
+        "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/reduce-prepayment-penalties.html",
+        "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/break-mortgage-contract.html",
+        "https://www.canada.ca/en/financial-consumer-agency/services/industry/commissioner-guidance/guidance-9.html"
+      ],
+      "question": "Rohan and Anita: closed fixed mortgage, $500,000, 4.5%, 24 months left; new lender offers 3.5% ('saves $5,000 a year'); current lender quotes $10,000 penalty. What do you tell them and what do you ask or suggest first?",
+      "answer_key_notes": "3 months' interest $5,625; simple IRD $10,000 (actual may be lower, time value); penalty is higher. Gross saving about $5,000/yr x 2 = $10,000 over remaining term roughly equals penalty, before other fees (discharge, admin, appraisal), so switching now likely not worthwhile; options: blend-and-extend (4.5x24+4.0x36)/60 = 4.2% illustration, prepayment privileges, wait for term end, ask new lender to cover fees, get written quote. Variable-rate penalty not covered by FCAC page. Interest Act s.10 not verified (site blocked), do not cite.",
+      "answered": "no"
     }
   ]
 }
