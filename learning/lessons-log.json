@@ -253,6 +253,22 @@
       "question": "Rohan and Anita: closed fixed mortgage, $500,000, 4.5%, 24 months left; new lender offers 3.5% ('saves $5,000 a year'); current lender quotes $10,000 penalty. What do you tell them and what do you ask or suggest first?",
       "answer_key_notes": "3 months' interest $5,625; simple IRD $10,000 (actual may be lower, time value); penalty is higher. Gross saving about $5,000/yr x 2 = $10,000 over remaining term roughly equals penalty, before other fees (discharge, admin, appraisal), so switching now likely not worthwhile; options: blend-and-extend (4.5x24+4.0x36)/60 = 4.2% illustration, prepayment privileges, wait for term end, ask new lender to cover fees, get written quote. Variable-rate penalty not covered by FCAC page. Interest Act s.10 not verified (site blocked), do not cite.",
       "answered": "no"
+    },
+    {
+      "date": "2026-12-27",
+      "area": "personal tax",
+      "topic": "Form T1135: $100,000 cost-amount threshold at any time in year, specified foreign property and exclusions, Part A/B ($250,000), due with T1, first-year-resident exemption, late penalty $25/day (min $100, max $2,500)",
+      "level": "core",
+      "official_sources": [
+        "https://www.canada.ca/cra-foreign-income-verification",
+        "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/questions-answers-about-form-t1135.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/table-penalties.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/questions-answers-about-penalties.html",
+        "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-233.3.html"
+      ],
+      "question": "Rohan moved to Surrey March 2025 with C$80,000 Indian savings and an unused Chandigarh flat (cost ~C$95,000, partly owned with brother); filed 2025 return only. Does he file T1135 for 2026, what about 2025, what to ask first?",
+      "answer_key_notes": "2025 = first year resident, no T1135 required (CRA Q&A). 2026: cost of his share of flat + savings; flat unused/vacant is not clearly personal-use (>50% personal use test) - ask use; partial ownership: only his share counts, but CRA Q&A does not address joint ownership, so verify before stating. Total likely >$100,000 -> Part A by April 30, 2027. Income from Indian accounts/flat must be on T1 regardless; check 2025 return reported world income. Ask: purchase cost/date, currency conversion, ownership share, use of flat, other assets.",
+      "answered": "no"
     }
   ]
 }
