@@ -166,5 +166,15 @@
   "official_source": "Government of B.C.: Provincial budget tax changes and Personal income tax rates (gov.bc.ca); CRA: Indexation adjustment for personal income tax and benefit amounts (canada.ca)",
   "posted": "yes",
   "buffer_post_id": "6b2fbcf273b72b98a41f2f69"
+ },
+ {
+  "date": "2026-12-28",
+  "topic": "Client question 5 of 20: Can I claim childcare costs? Line 21400 limits $8,000 under 7, $5,000 ages 7-15; lower-income parent usually claims",
+  "style": "A",
+  "colours": "cream",
+  "image": "public/social/2026-12-28.png",
+  "page": "https://calcitax.com/guides/can-i-claim-child-care-expenses-canada.html",
+  "official_source": "Canada Revenue Agency: Line 21400 pages (who is eligible, who can claim, expenses you can claim, how to claim) and Income Tax Folio S1-F3-C1 (annual limits)",
+  "posted": "no"
  }
 ]

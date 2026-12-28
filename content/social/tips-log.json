@@ -110,5 +110,27 @@
   "buffer_post_id": "6b2d164fcf4001168b7a4af0",
   "posted": "yes",
   "page": "https://calcitax.com/guides/when-is-my-tax-return-due-canada.html"
+ },
+ {
+  "date": "2026-12-28",
+  "title": "6 first-home tips to plan your first purchase",
+  "tips": [
+   "ON SAVING: An FHSA lets you put in up to $8,000 a year, to a $40,000 lifetime limit.",
+   "ON YOUR RRSP: The Home Buyers' Plan lets you take out up to $60,000, repaid over 15 years.",
+   "ON CLOSING COSTS: Set aside 1.5% to 4% of the price for legal fees, inspection and other costs.",
+   "ON YOUR BUDGET: Keep housing costs to about 39% of gross income, and all debts to 44%.",
+   "ON PRE-APPROVAL: Get pre-approved before you shop, so you know what you qualify for.",
+   "ON AMORTIZATION: A longer mortgage lowers payments but you pay more interest overall."
+  ],
+  "colours": "sage",
+  "image": "public/social/tips-2026-12-28.png",
+  "official_sources": [
+   "https://www.canada.ca/en/financial-consumer-agency/services/buying-home.html",
+   "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html",
+   "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan.html",
+   "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/mortgage-terms-amortization.html"
+  ],
+  "page": "https://calcitax.com/guides/how-much-home-can-you-afford-canada-mortgage-rules.html",
+  "posted": "no"
  }
 ]
