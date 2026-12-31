@@ -177,5 +177,15 @@
   "official_source": "Canada Revenue Agency: Line 21400 pages (who is eligible, who can claim, expenses you can claim, how to claim) and Income Tax Folio S1-F3-C1 (annual limits)",
   "posted": "yes",
   "buffer_post_id": "6b325c6868f15583ca2e54e8"
+ },
+ {
+  "date": "2026-12-31",
+  "topic": "Crypto-Asset Reporting Framework (Bill C-31, Royal Assent December 16, 2026): from 2027, crypto exchanges, brokers and crypto ATM operators report customers' yearly activity to the CRA; first reports for 2027 due May 1, 2028",
+  "style": "B",
+  "colours": "sage",
+  "page": "https://calcitax.com/news/crypto-platforms-report-trades-to-cra-from-january-2027-december-2026.html",
+  "official_source": "Canada Revenue Agency: Crypto-Asset Reporting Framework pages (what it is, information shared, filing information returns) and crypto-asset tax obligations (canada.ca)",
+  "image": "public/social/2026-12-31.png",
+  "posted": "no"
  }
 ]

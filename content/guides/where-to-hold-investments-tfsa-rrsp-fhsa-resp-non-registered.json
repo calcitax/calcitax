@@ -1,0 +1,148 @@
+{
+  "slug": "where-to-hold-investments-tfsa-rrsp-fhsa-resp-non-registered",
+  "title": "Where to hold your investments: TFSA, RRSP, FHSA, RESP or a regular account",
+  "seo_title": "TFSA, RRSP, FHSA, RESP or Non-Registered: Where to Hold Investments",
+  "description": "Lesson 7 of Learn to invest: how a TFSA, RRSP, FHSA, RESP or regular account taxes investment income, the 2026 and 2027 limits, and what goes where.",
+  "topic": "Learn to invest · Lesson 7",
+  "audience": "individuals",
+  "series": "learn-to-invest",
+  "lesson": 7,
+  "updated": "2026-12-31",
+  "published": "2026-12-31",
+  "lead": "The same investment can be taxed very differently depending on the account it sits in. This lesson shows how each account treats your investment income.",
+  "figures_for": "2026 and 2027",
+  "quick_version": "A TFSA, RRSP, FHSA or RESP is not an investment. It is a tax wrapper around investments. Inside one, income isn't taxed while it stays there; in a regular account it is taxed every year. Interest is taxed most heavily outside a wrapper, so sheltering it often saves the most. One catch: moving a losing investment into a TFSA throws the loss away.",
+  "key_points": [
+    "TFSA room: $7,000 for 2026 and $7,500 for 2027. FHSA: $8,000 a year, $40,000 lifetime.",
+    "RRSP: 18% of last year's earned income, up to $33,810 for 2026 or $35,390 for 2027.",
+    "In a regular account, interest, dividends and capital gains are each taxed differently.",
+    "Going over a limit generally costs 1% a month on the extra."
+  ],
+  "sections": [
+    {
+      "id": "account-is-a-wrapper",
+      "heading": "Is a TFSA or RRSP an investment?",
+      "html": "<p>A TFSA, RRSP or FHSA is a type of account. Think of it as a tax \"wrapper\" around your investments. It can hold savings deposits, GICs, bonds, mutual funds, ETFs and shares. The CRA says the investments allowed in a TFSA are generally the same as in an RRSP. (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/before.html\">CRA: Before you contribute to a TFSA</a>)</p>\n<p>A regular account, often called a <strong>non-registered</strong> or taxable account, has no special tax treatment.</p>\n<table>\n<thead><tr><th>Account</th><th>How much you can put in</th><th>Income inside</th><th>When money comes out</th></tr></thead>\n<tbody>\n<tr><td><strong>TFSA</strong></td><td>$7,000 for 2026 and $7,500 for 2027, plus unused room</td><td>Generally not taxed</td><td>Tax-free. The amount is added back to your room on January 1 of the next year</td></tr>\n<tr><td><strong>RRSP</strong></td><td>18% of last year's earned income, up to $33,810 for 2026 or $35,390 for 2027, plus unused room (less any pension adjustment)</td><td>Usually not taxed while it stays in</td><td>You generally pay tax on the payments you receive</td></tr>\n<tr><td><strong>FHSA</strong></td><td>$8,000 a year, $40,000 lifetime</td><td>Grows tax-free</td><td>Tax-free for a qualifying first home; other withdrawals are taxed as income</td></tr>\n<tr><td><strong>RESP</strong></td><td>$50,000 lifetime per child</td><td>Not taxed until money comes out</td><td>Your own contributions come back tax-free; education payments are taxed to the student</td></tr>\n<tr><td><strong>Regular</strong></td><td>No limit</td><td>Taxed every year</td><td>A gain or loss on a sale is reported that year</td></tr>\n</tbody>\n</table>\n<p>Official pages: <a href=\"https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html\">CRA limits</a>, <a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/what.html\">TFSA</a>, <a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/registered-retirement-savings-plan-rrsp.html\">RRSP</a>, <a href=\"https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/make-most-your-first-home-savings-account.html\">FHSA</a>, <a href=\"https://www.canada.ca/en/services/benefits/education/education-savings/managing-plan.html\">RESP</a>. Our <a href=\"/guides/rrsp-tfsa-fhsa.html\">guide to RRSPs, TFSAs and FHSAs</a> and our <a href=\"/guides/resp-education-savings-grants-guide.html\">guide to RESPs and education grants</a> cover room, withdrawals and grants.</p>"
+    },
+    {
+      "id": "regular-account-tax",
+      "heading": "How is income taxed in a regular account?",
+      "html": "<p>In a regular account, each kind of investment income is taxed in its own way:</p>\n<ul>\n<li><strong>Interest</strong> (from GICs, savings and bonds) is fully taxed at your regular rate. You report it every year, even on a GIC that pays only at the end. (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html\">CRA: Line 12100</a>)</li>\n<li><strong>Dividends</strong> from taxable Canadian companies get a <strong>dividend tax credit</strong>, which lowers the tax on them. Foreign dividends don't get it. (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-40425-federal-dividend-tax-credit.html\">CRA: Dividend tax credit</a>)</li>\n<li><strong>Capital gains:</strong> a capital gain is the profit when you sell something for more than you paid. Only half of it is taxed. A capital loss can be used against capital gains. (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html\">CRA: Capital losses</a>)</li>\n</ul>\n<p>Interest is fully taxed, while only half of a gain is. So keeping interest inside a TFSA or RRSP often saves more tax than sheltering the same amount of gains. Next lesson works through each type in detail.</p>\n<h3>A worked example (made-up, round numbers)</h3>\n<p>Priya has $10,000 in a GIC paying 4% a year. It earns $400 of interest. Assume her combined federal and B.C. tax rate on extra income is 30%. That rate is a round number for illustration only.</p>\n<ul>\n<li><strong>Regular account:</strong> she pays about $120 in tax and keeps $280.</li>\n<li><strong>TFSA:</strong> she keeps the full $400. Taking it out later is tax-free.</li>\n<li><strong>RRSP:</strong> no tax this year. When she takes the money out, it is taxed at her rate at that time.</li>\n</ul>\n<p>The $120 may look small. But it comes back every year the money stays in the regular account.</p>"
+    },
+    {
+      "id": "moving-investments-in-kind",
+      "heading": "Can I move investments I already own into a TFSA?",
+      "html": "<p>You can often move investments you already own \"in kind\" from a regular account into a TFSA. In kind means you move the investment itself instead of selling it first. The CRA treats this as selling the investment at its market value that day:</p>\n<ul>\n<li>If it has gone <strong>up</strong>, you report the capital gain.</li>\n<li>If it has gone <strong>down</strong>, you <strong>can't</strong> claim the capital loss.</li>\n<li>The move uses TFSA room equal to the market value.</li>\n</ul>\n<p>(<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/before.html\">CRA: in-kind contributions to a TFSA</a>)</p>\n<div class=\"callout\"><p><strong>Watch out with losing investments.</strong> Moving an investment that has dropped into a TFSA throws the loss away. Selling it first may let you claim the loss. But buying the same investment back within 30 days can cancel the loss under the <a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html\">superficial loss rule</a>. Get advice before you do this.</p></div>"
+    },
+    {
+      "id": "what-people-hold-where",
+      "heading": "What do people often hold where?",
+      "html": "<p>These are general patterns, not recommendations. They don't fit everyone:</p>\n<ul>\n<li><strong>Interest-paying investments</strong> (GICs, bonds, bond funds) are often kept in registered accounts, because interest is fully taxed outside them.</li>\n<li><strong>U.S. dividend-paying shares</strong> are often held in an RRSP, because the U.S. generally doesn't withhold tax on dividends paid to an RRSP (see \"Go deeper\" below).</li>\n<li><strong>Investments people hope will grow the most</strong> often go in a TFSA, because gains there are generally tax-free.</li>\n<li><strong>Canadian dividend-paying shares</strong> are sometimes held in a regular account once registered room is used up, because of the dividend tax credit.</li>\n<li><strong>FHSA and RESP money</strong> has a goal date, so people often move to lower-risk holdings as the home purchase or school start gets close.</li>\n</ul>\n<p>Using the room you have, and matching each account to a goal, usually matters more than these patterns. With several accounts, foreign holdings or a spouse's accounts in the mix, the right setup gets personal. That is where a tax review can pay for itself.</p>"
+    },
+    {
+      "id": "common-mistakes",
+      "heading": "Common mistakes",
+      "html": "<ul>\n<li>Thinking a TFSA or RRSP is an investment, and leaving the money in cash for years.</li>\n<li>Holding GICs and bonds in a regular account while TFSA or RRSP room sits unused.</li>\n<li>Moving an investment that has lost value into a TFSA.</li>\n<li>Taking money out of a TFSA and putting it back in the same year without enough room. The CRA warns against this. (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/withdraw.html\">CRA: Withdrawing from a TFSA</a>)</li>\n<li>Forgetting that RRSP withdrawals are generally taxed, even if the money came from gains.</li>\n<li>Assuming U.S. dividends are free of U.S. tax in a TFSA.</li>\n</ul>\n<p>Previous lesson: <a href=\"/guides/index-investing-dollar-cost-averaging-canada.html\">investing regularly with index funds and dollar-cost averaging</a>. See every lesson on our <a href=\"/courses/learn-to-invest.html\">Learn to invest course page</a>. Next: how investment income is taxed in Canada.</p>\n<h3>Official sources: read the full rules</h3>\n<ul><li><a href=\"https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html\">MP, DB, RRSP, DPSP, ALDA, TFSA limits, YMPE and the YAMPE (CRA)</a></li><li><a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/what.html\">What is a TFSA (CRA)</a></li><li><a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/before.html\">Before you contribute to a TFSA: investments and in-kind contributions (CRA)</a></li><li><a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/withdraw.html\">Withdrawing from a TFSA (CRA)</a></li><li><a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/overcontribute.html\">If you over-contribute to a TFSA (CRA)</a></li><li><a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/registered-retirement-savings-plan-rrsp.html\">Registered Retirement Savings Plan (RRSP) (CRA)</a></li><li><a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html\">How contributions affect your RRSP deduction limit (CRA)</a></li><li><a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/what-happens-you-over-your-rrsp-prpp-deduction-limit.html\">Excess RRSP contributions (CRA)</a></li><li><a href=\"https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/make-most-your-first-home-savings-account.html\">Make the most of your first home savings account (CRA tax tip)</a></li><li><a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/contributing-your-fhsa.html\">Participating in your FHSAs (CRA)</a></li><li><a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/withdrawals-transfers-out-your-fhsas.html\">Withdrawals and transfers out of your FHSAs (CRA)</a></li><li><a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/what-happens-contribute-transfer-too-much.html\">What happens if you contribute or transfer too much to your FHSAs (CRA)</a></li><li><a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/resp-contributions.html\">Registered Education Savings Plans contributions (CRA)</a></li><li><a href=\"https://www.canada.ca/en/services/benefits/education/education-savings/managing-plan.html\">Managing the Registered Education Savings Plan, taxes and transfers (Government of Canada)</a></li><li><a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html\">Line 12100: Interest and other investment income (CRA)</a></li><li><a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-40425-federal-dividend-tax-credit.html\">Federal dividend tax credit, line 40425 (CRA)</a></li><li><a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html\">Capital losses and deductions (CRA)</a></li><li><a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-40500-federal-foreign-tax-credit.html\">Federal foreign tax credit, line 40500 (CRA)</a></li></ul>"
+    },
+    {
+      "id": "over-contribution-penalties",
+      "deeper": true,
+      "heading": "Penalties: over-contribution rules and forms for each account",
+      "html": "<ul>\n<li><strong>TFSA:</strong> the excess is taxed at 1% a month for as long as it stays in. You must file a TFSA Return for the excess, even after you take it out. A withdrawal doesn't free up room until January 1 of the next year. (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/overcontribute.html\">CRA</a>)</li>\n<li><strong>RRSP:</strong> you can be up to $2,000 over your deduction limit without this tax, if you were 18 or older at some time in the year. Above that, the tax is 1% a month on the extra. You report it on Form T1-OVP and pay within 90 days after the end of the year. (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/what-happens-you-over-your-rrsp-prpp-deduction-limit.html\">CRA</a>)</li>\n<li><strong>FHSA:</strong> 1% a month on the highest excess in each month. You can fix it with a designated withdrawal or transfer using Form RC727, and you report the tax on Form RC728. (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/what-happens-contribute-transfer-too-much.html\">CRA</a>)</li>\n<li><strong>RESP:</strong> over $50,000 for a child across all their RESPs, each person who contributed pays 1% a month on their share of the excess not withdrawn by month-end. The tax is due within 90 days after the end of the year, on Form T1E-OVP. (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/resp-contributions.html\">CRA</a>)</li>\n</ul>\n<p><em>An illustration:</em> $1,000 over your TFSA room for three months costs about $10 a month, or $30.</p>"
+    },
+    {
+      "id": "foreign-withholding-tax",
+      "deeper": true,
+      "heading": "U.S. dividends: withholding tax in each account",
+      "html": "<p>When you own U.S. shares, the U.S. usually keeps part of each dividend. This is called <strong>withholding tax</strong>. Under the Canada-U.S. tax treaty, the rate for an ordinary investor is generally capped at 15%. (<a href=\"https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1995-1997-2007.html\">Finance Canada: the treaty, Article X</a>)</p>\n<ul>\n<li><strong>RRSP and RRIF:</strong> the treaty exempts plans run only to provide retirement benefits (Article XXI). The U.S. tax agency has ruled that RRSPs and RRIFs fit this rule, so U.S. dividends there are generally not taxed by the U.S. (<a href=\"https://irs.gov/pub/irs-wd/0810013.pdf\">IRS ruling 200810013</a>)</li>\n<li><strong>TFSA and RESP:</strong> these are not retirement plans, so U.S. tax is usually withheld, and it simply lowers your return. Ask your dealer how it is handled.</li>\n<li><strong>FHSA:</strong> we could not confirm on an official page how the treaty applies. Ask your dealer.</li>\n<li><strong>Regular account:</strong> tax is withheld, but you may be able to claim a <strong>foreign tax credit</strong> for it on your Canadian return. (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-40500-federal-foreign-tax-credit.html\">CRA: Foreign tax credit</a>)</li>\n</ul>\n<p><em>An illustration:</em> $10,000 of U.S. shares paying a 2% dividend pays $200 a year. At 15%, $30 is withheld. In a TFSA that $30 is usually lost; in an RRSP it would generally not be withheld. If you hold foreign investments outside registered accounts, see our guide to <a href=\"/guides/foreign-income-india-foreign-tax-credit-t1135.html\">foreign income and the T1135</a>.</p>"
+    }
+  ],
+  "cta_heading": "Not sure which account each investment belongs in?",
+  "cta_text": "We're accountants, not investment advisers. We check your contribution room, fix TFSA or RRSP over-contributions and file the T1-OVP or TFSA Return, review U.S. withholding tax and foreign reporting, and plan in-kind transfers so you keep your capital losses. Book a free consultation.",
+  "sources": [
+    {
+      "title": "MP, DB, RRSP, DPSP, ALDA, TFSA limits, YMPE and the YAMPE (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html"
+    },
+    {
+      "title": "What is a TFSA (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/what.html"
+    },
+    {
+      "title": "Before you contribute to a TFSA: investments and in-kind contributions (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/before.html"
+    },
+    {
+      "title": "Withdrawing from a TFSA (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/withdraw.html"
+    },
+    {
+      "title": "If you over-contribute to a TFSA (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/overcontribute.html"
+    },
+    {
+      "title": "Registered Retirement Savings Plan (RRSP) (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/registered-retirement-savings-plan-rrsp.html"
+    },
+    {
+      "title": "How contributions affect your RRSP deduction limit (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html"
+    },
+    {
+      "title": "Excess RRSP contributions (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/what-happens-you-over-your-rrsp-prpp-deduction-limit.html"
+    },
+    {
+      "title": "Make the most of your first home savings account (CRA tax tip)",
+      "url": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/make-most-your-first-home-savings-account.html"
+    },
+    {
+      "title": "Participating in your FHSAs (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/contributing-your-fhsa.html"
+    },
+    {
+      "title": "Withdrawals and transfers out of your FHSAs (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/withdrawals-transfers-out-your-fhsas.html"
+    },
+    {
+      "title": "What happens if you contribute or transfer too much to your FHSAs (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/what-happens-contribute-transfer-too-much.html"
+    },
+    {
+      "title": "Registered Education Savings Plans contributions (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/resp-contributions.html"
+    },
+    {
+      "title": "Managing the Registered Education Savings Plan, taxes and transfers (Government of Canada)",
+      "url": "https://www.canada.ca/en/services/benefits/education/education-savings/managing-plan.html"
+    },
+    {
+      "title": "Line 12100: Interest and other investment income (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html"
+    },
+    {
+      "title": "Federal dividend tax credit, line 40425 (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-40425-federal-dividend-tax-credit.html"
+    },
+    {
+      "title": "Capital losses and deductions (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html"
+    },
+    {
+      "title": "Federal foreign tax credit, line 40500 (CRA)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-40500-federal-foreign-tax-credit.html"
+    },
+    {
+      "title": "Canada-United States tax convention, consolidated text (Finance Canada)",
+      "url": "https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1995-1997-2007.html"
+    },
+    {
+      "title": "Private letter ruling 200810013 on Canadian RRSPs and RRIFs under Article XXI (U.S. Internal Revenue Service)",
+      "url": "https://irs.gov/pub/irs-wd/0810013.pdf"
+    },
+    {
+      "title": "Types of investments and types of accounts (CIRO)",
+      "url": "https://www.ciro.ca/office-investor/investing-basics/types-investments-and-types-accounts"
+    }
+  ]
+}

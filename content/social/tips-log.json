@@ -133,5 +133,28 @@
   "page": "https://calcitax.com/guides/how-much-home-can-you-afford-canada-mortgage-rules.html",
   "posted": "yes",
   "buffer_post_id": "6b325c7d08f19e7bb3fa8760"
+ },
+ {
+  "date": "2026-12-31",
+  "title": "6 retirement basics about CPP, OAS and your RRSP",
+  "tips": [
+   "ON STARTING CPP: Start between 60 and 70. Each month before 65 cuts payments by 0.6%.",
+   "ON WAITING FOR CPP: Each month after 65 adds 0.7%, up to 42% more at age 70.",
+   "ON OAS: Delay it past 65 and it rises 0.6% a month, up to 36% more at 70.",
+   "ON APPLYING: CPP is not automatic: you must apply. You can apply up to 12 months ahead.",
+   "ON YOUR CPP RECORD: See your contributions and an estimate in My Service Canada Account.",
+   "ON YOUR RRSP: In the year you turn 71, cash it out, move it to a RRIF or buy an annuity."
+  ],
+  "colours": "sky",
+  "image": "public/social/tips-2026-12-31.png",
+  "official_sources": [
+   "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+   "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+   "https://www.canada.ca/en/services/benefits/publicpensions/cpp/apply.html",
+   "https://www.canada.ca/en/services/benefits/publicpensions/cpp/statement-contributions.html",
+   "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/rrsp-options-when-you-turn-71/options-your-rrsps.html"
+  ],
+  "page": "https://calcitax.com/guides/retirement-income-oas-cpp-rrif-pension-splitting.html",
+  "posted": "no"
  }
 ]
