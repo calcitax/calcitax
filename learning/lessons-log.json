@@ -269,6 +269,24 @@
       "question": "Rohan moved to Surrey March 2025 with C$80,000 Indian savings and an unused Chandigarh flat (cost ~C$95,000, partly owned with brother); filed 2025 return only. Does he file T1135 for 2026, what about 2025, what to ask first?",
       "answer_key_notes": "2025 = first year resident, no T1135 required (CRA Q&A). 2026: cost of his share of flat + savings; flat unused/vacant is not clearly personal-use (>50% personal use test) - ask use; partial ownership: only his share counts, but CRA Q&A does not address joint ownership, so verify before stating. Total likely >$100,000 -> Part A by April 30, 2027. Income from Indian accounts/flat must be on T1 regardless; check 2025 return reported world income. Ask: purchase cost/date, currency conversion, ownership share, use of flat, other assets.",
       "answered": "no"
+    },
+    {
+      "date": "2026-12-30",
+      "area": "business and corporate tax",
+      "topic": "Small business deduction for CCPCs: 19% deduction (net 9% federal), B.C. 2% / 12%, $500,000 business limit shared by associated corporations, passive income reduction (mention only), 3-month balance-due rule",
+      "level": "core",
+      "official_sources": [
+        "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
+        "https://www2.gov.bc.ca/gov/content/taxes/income-taxes/corporate/tax-rates",
+        "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/provincial-territorial-corporation-tax/british-columbia-provincial-corporation-tax.html",
+        "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-4-page-4-t2-return.html",
+        "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/budget-2018-equality-growth-strong-middle-class/passive-investment-income/small-business-deduction-rules.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/business-tax-credits/how-relationships-affect-small-business-deduction-sred-investment-tax-credits.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-payments/paying-your-balance-corporation-tax/balance-day.html"
+      ],
+      "question": "Jaspreet owns 100% of two B.C. CCPCs (Corp A $400,000 and Corp B $300,000 active business income). She says each gets the $500,000 low rate. Right? Total tax? Advice?",
+      "answer_key_notes": "Wrong: associated (same controlling person) share one $500,000 limit, allocated on Schedule 23. Total income $700,000: $500,000 at 11% = $55,000 + $200,000 at 27% = $54,000 -> $109,000 total (vs $77,000 if she were right). Allocation can be split any way agreeing to 100% (T2 Schedule 23); ensure CCPC status all year; check passive income (AAII over $50,000 reduces limit); balance due 3 months only if prior-year taxable income within limit. Note: Justice Laws blocked; no ITA section cited; taxable capital reduction thresholds not stated (pages conflict).",
+      "answered": "no"
     }
   ]
 }
