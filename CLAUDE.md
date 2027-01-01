@@ -36,13 +36,11 @@ The owners review each day's pieces in the evening, and they are published the n
   publishing, it sets `status.json` to `published`. Files in a review folder's `held/` subfolder are never published.
 - Instagram image and caption rules: `tools/social/daily-post-spec.md`. Money tips rules: `tools/social/tips-post-spec.md`.
 - When choosing topics, treat pieces in unpublished review folders as already covered.
-- **January 1, 2027 posts (owner's request, December 31, 2026).** (1) Make the January 1 daily Instagram post
-  more eye-catching and engaging than usual, to grow reach: a strong first-line hook, one big bold number or
-  short phrase, and a closing question in the caption that invites comments (for example "Will you use your
-  new TFSA room this year?"). All the usual spec and official-source rules still apply. (2) A separate "Happy
-  New Year 2027" greeting post (`public/social/newyear-2027.png`) is handled outside the daily run, so the
-  daily post should not be a greeting and should not repeat its facts (TFSA $7,500, RRSP $35,390, crypto
-  reporting). Remove this item after January 1, 2027.
+- **January 1, 2027 posts (owner's request, December 31, 2026).** The January 1 daily Instagram post in
+  `content/review/2027-01-01/` was redesigned that evening to be more eye-catching (approved; the evening
+  version is in `held/`). A separate "Happy New Year 2027" greeting (`content/review/2027-01-01/newyear/`) is
+  posted through Buffer outside the morning run, once the owner OKs it: the morning run does not publish or
+  post anything from `newyear/`. Remove this item after January 1, 2027.
 
 ## Editorial rules (these matter: articles go out under the firm's name)
 

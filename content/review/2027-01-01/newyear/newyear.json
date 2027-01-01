@@ -1,0 +1,15 @@
+{
+ "date": "2027-01-01",
+ "kind": "greeting",
+ "title": "Happy New Year 2027",
+ "image": "content/review/2027-01-01/newyear/newyear-2027.png",
+ "publish_as": "public/social/newyear-2027.png",
+ "caption": "🎉 Happy New Year from all of us at Calcitax Advisors!\n2027 starts with more room to save: your TFSA limit goes up to $7,500 and the RRSP dollar limit to $35,390.\nWhat's your money goal for 2027? Tell us in the comments 👇\nSource: Canada Revenue Agency (canada.ca)\n🔗 What changes this year, with links to the official rules: tap the link in our bio → calcitax.com\ncalcitax.com/news/tfsa-limit-2027-7500-tax-brackets-indexed-2-6-percent-december-2026.html\n#HappyNewYear2027 #SurreyBC #CanadianTax #TFSA #RRSP #NewYearGoals",
+ "alt_text": "Festive cream graphic with gold stars and confetti reading 'Happy New Year 2027', wishing a healthy, happy and money-smart year, with 3 money changes for 2027: TFSA room $7,500 (up from $7,000), RRSP limit $35,390 (up from $33,810), and crypto platforms reporting trades to the CRA from January 1; source Canada Revenue Agency.",
+ "page": "https://calcitax.com/news/tfsa-limit-2027-7500-tax-brackets-indexed-2-6-percent-december-2026.html",
+ "official_sources": [
+  "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html (modified 2026-12-01, read 2026-12-31)",
+  "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/crypto-asset-reporting-framework/what-is-crypto-asset-reporting-framework.html (modified 2026-12-17, read 2026-12-31)"
+ ],
+ "status": "awaiting owner's OK on preview (requested December 31, 2026)"
+}
