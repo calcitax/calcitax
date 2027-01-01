@@ -18,5 +18,7 @@
   "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/business-expenses/motor-vehicle-expenses/motor-vehicle-records.html (modified 2026-08-31): logbook with date, destination, purpose, km",
   "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/cryptocurrency-guide/books-records-crypto.html (modified 2025-11-10): crypto transaction records"
  ],
- "status": "approved by owner request; to be scheduled for 2 pm January 1, 2027"
+ "status": "scheduled",
+ "buffer_post_id": "6b37419c5871fb99d541ead0",
+ "scheduled_for": "2027-01-01T14:00:00-07:00"
 }
