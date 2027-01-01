@@ -287,6 +287,22 @@
       "question": "Jaspreet owns 100% of two B.C. CCPCs (Corp A $400,000 and Corp B $300,000 active business income). She says each gets the $500,000 low rate. Right? Total tax? Advice?",
       "answer_key_notes": "Wrong: associated (same controlling person) share one $500,000 limit, allocated on Schedule 23. Total income $700,000: $500,000 at 11% = $55,000 + $200,000 at 27% = $54,000 -> $109,000 total (vs $77,000 if she were right). Allocation can be split any way agreeing to 100% (T2 Schedule 23); ensure CCPC status all year; check passive income (AAII over $50,000 reduces limit); balance due 3 months only if prior-year taxable income within limit. Note: Justice Laws blocked; no ITA section cited; taxable capital reduction thresholds not stated (pages conflict).",
       "answered": "no"
+    },
+    {
+      "date": "2026-12-31",
+      "area": "everyday money",
+      "topic": "B.C. property transfer tax: 1%/2%/3% bands (+2% residential over $3M), first-time buyers' exemption ($500k full, $8,000 to $835k, phased out to $860k), eligibility, 92-day occupancy, co-buyer share",
+      "level": "core",
+      "official_sources": [
+        "https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax",
+        "https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax/exemptions/first-time-home-buyers",
+        "https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax/exemptions/first-time-home-buyers/current-amount",
+        "https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax/calculation-examples"
+      ],
+      "question": "Jaspreet (PR 2024, in B.C. since March 2025, never owned) and her mother (owns a home in Kelowna) buy an $845,000 Surrey townhouse 50/50, registering March 2027. PTT payable, does Jaspreet pass the tests, what after closing?",
+      "answer_key_notes": "Tax on $845,000 = $14,900. Full exemption at this value = $8,000 x (860,000-845,000)/25,000 = $4,800; Jaspreet's 50% share = $2,400; payable $12,500. Residency: 12 months in B.C. before registration met (March 2025 to March 2027); PR; never owned anywhere. Mother not eligible. Move in within 92 days, occupy to first anniversary; keep move-in evidence; lawyer applies exemption on return.",
+      "answered": "no",
+      "notes": "India comparison omitted (no official Indian page read)."
     }
   ]
 }
