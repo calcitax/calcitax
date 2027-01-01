@@ -188,5 +188,15 @@
   "image": "public/social/2026-12-31.png",
   "posted": "yes",
   "buffer_post_id": "6b3654a9897ea2906612b7ea"
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Client question 6 of 20: What should I do if I get a letter from the CRA? Check it's real, a review is not an audit, reply by the date with the reference number",
+  "style": "B",
+  "colours": "cream",
+  "page": "https://calcitax.com/guides/cra-letters-reviews-audits-guide.html",
+  "official_source": "Canada Revenue Agency: Review of your tax return (a review does not represent a tax audit), Responding to us (reply within the time frame, reference number), Recognize a scam",
+  "image": "public/social/2027-01-01.png",
+  "posted": "no"
  }
 ]
