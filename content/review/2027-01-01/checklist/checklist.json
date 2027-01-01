@@ -1,0 +1,22 @@
+{
+ "date": "2027-01-01",
+ "kind": "checklist",
+ "title": "Tax Season 2027 Client Document Checklist (2026 tax year)",
+ "requested": "Owner's request, December 31, 2026: make a checklist like a sample flyer from another firm, adapted for Calcitax and Canada, and post it in the afternoon of January 1.",
+ "image": "public/social/tax-checklist-2027.png",
+ "caption": "✅ Tax season is almost here. Is your paperwork ready?\nSave this checklist: slips, receipts and info to gather before your 2026 tax return, including the B.C. renter's tax credit and self-employed records.\nWhich item do you always forget? Tell us in the comments 👇\nSource: Canada Revenue Agency and Government of B.C.\n🔗 Book your tax appointment: tap the link in our bio → calcitax.com\ncalcitax.com/guides/when-is-my-tax-return-due-canada.html\n#SurreyBC #BCTax #CanadianTax #TaxSeason #TaxChecklist #CRA",
+ "alt_text": "Cream and green checklist titled 'Tax Season 2027 Client Document Checklist' for the 2026 tax year, with six boxes: about you (SIN, spouse's income, notice of assessment, CRA account, address and direct deposit), income slips (T4, T4A, T4E, T5, T3, T5008, T4A(P), T4A(OAS), T4RSP, T4RIF, T4FHSA, T5007, T5018), income without a slip, deductions and credits receipts, B.C. renters' rent details, and self-employed records, plus a reminder to keep records 6 years.",
+ "page": "https://calcitax.com/guides/when-is-my-tax-return-due-canada.html",
+ "official_sources": [
+  "https://www.canada.ca/en/revenue-agency/services/tax/individuals/educational-programs/preparing-your-taxes.html (modified 2026-08-26): SIN, spouse's SIN and net income, notice of assessment, T4/T4A/T4E/T5007/T5018, income not on a slip (tips, delivery, social media), keep supporting documents 6 years",
+  "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips.html (modified 2026-11-30): slip list incl. T3, T5, T5008, T4A(P), T4A(OAS), T4RSP, T4RIF, T4FHSA, T2202, RRSP receipts; slips may be viewable in My Account",
+  "https://www.canada.ca/en/services/taxes/income-tax/personal-income-tax/get-ready-taxes.html (modified 2026-03-09): update address and direct deposit, confirm CRA account sign-in",
+  "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/deductions-credits-expenses.html (modified 2026-01-20): RRSP, FHSA, child care, medical, donations, moving, union dues, home office (employment expenses), tuition, student loan interest, disability, caregiver",
+  "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/5000-g.html (modified 2026-01-20): rental income statement (T776), foreign property T1135",
+  "https://www2.gov.bc.ca/gov/content/taxes/income-taxes/personal/credits/renters-tax-credit (updated 2026-01-12): address, rent paid, months, landlord name on BC479",
+  "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/business-records.html (modified 2026-12-23): income records, expense receipts, property purchases and sales, bank statements",
+  "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/business-expenses/motor-vehicle-expenses/motor-vehicle-records.html (modified 2026-08-31): logbook with date, destination, purpose, km",
+  "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/cryptocurrency-guide/books-records-crypto.html (modified 2025-11-10): crypto transaction records"
+ ],
+ "status": "approved by owner request; to be scheduled for 2 pm January 1, 2027"
+}
