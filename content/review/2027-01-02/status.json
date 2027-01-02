@@ -1,8 +1,10 @@
 {
  "publish_date": "2027-01-02",
- "article": "pending",
- "guide": "pending",
- "instagram": "pending",
+ "article": "published",
+ "guide": "published",
+ "instagram": "published",
  "tips": "none",
- "notes": "Saturday: not a client question day; no Learn to invest lesson due (Lesson 7 published 2026-12-31). ARTICLE: Home Buyers' Plan 2026 repayment due March 1, 2027 (new topic; HBP repayment not covered before). Expires 2027-03-01. Dropped first choice (ACWB January 12 payment) because two CRA pages disagree on the date (see sources-checked.md). GUIDE: refresh of the guide with the oldest 'updated' date, international-students-work-permit-holders-tax-guide, rewritten into the short shape; same slug, published 2026-11-06, updated 2027-01-02. On publish, save guide.json as content/guides/international-students-work-permit-holders-tax-guide.json (replacing the old one), run build_guides.py and publish_article.py --rebuild. INSTAGRAM: for the article (style A, cream: last log entry style B, cream after sage). No tips post (Friday run). MORNING RUN: re-read the four CRA HBP pages (repay, HBP main, participate, important dates); for the guide re-read the CRA newcomers page (April 30, 2027 first-return line, $679), P105, line 13010, CGEB pages, T4114, IRCC help centre qnum=503 and eligibility page, ESDC SIN employer page, B.C. health fee page."
+ "notes": "Saturday: not a client question day; no Learn to invest lesson due (Lesson 7 published 2026-12-31). ARTICLE: Home Buyers' Plan 2026 repayment due March 1, 2027 (new topic; HBP repayment not covered before). Expires 2027-03-01. Dropped first choice (ACWB January 12 payment) because two CRA pages disagree on the date (see sources-checked.md). GUIDE: refresh of the guide with the oldest 'updated' date, international-students-work-permit-holders-tax-guide, rewritten into the short shape; same slug, published 2026-11-06, updated 2027-01-02. On publish, save guide.json as content/guides/international-students-work-permit-holders-tax-guide.json (replacing the old one), run build_guides.py and publish_article.py --rebuild. INSTAGRAM: for the article (style A, cream: last log entry style B, cream after sage). No tips post (Friday run). MORNING RUN: re-read the four CRA HBP pages (repay, HBP main, participate, important dates); for the guide re-read the CRA newcomers page (April 30, 2027 first-return line, $679), P105, line 13010, CGEB pages, T4114, IRCC help centre qnum=503 and eligibility page, ESDC SIN employer page, B.C. health fee page.",
+ "published_at": "2027-01-02T05:55-08:00",
+ "morning_notes": "No owner reply: published as drafted. Morning re-check (Jan 2): all article facts confirmed on the 4 CRA pages. Guide facts confirmed; added two supporting links: CRA 'Completing your return for newcomers' (world income, modified 2026-09-17) and B.C. 'Health fee for international students' main page (wait period and private insurance, modified 2026-01-30). No fact changed."
 }

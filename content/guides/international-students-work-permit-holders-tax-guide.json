@@ -1,137 +1,135 @@
 {
  "slug": "international-students-work-permit-holders-tax-guide",
  "title": "International students and work-permit holders: taxes and benefits in Canada",
- "seo_title": "International Students & Work-Permit Holders: Canadian Tax Guide (2026)",
- "description": "How tax residency works on a study or work permit, your SIN, work limits, scholarships, the tuition credit, benefits you can get, B.C. MSP and filing.",
+ "seo_title": "International Students & Work-Permit Holders: Canadian Tax Guide (2026 returns)",
+ "description": "On a study or work permit? How tax residency works, student work hours, scholarships and tuition, benefits you can get, B.C. MSP and filing.",
  "topic": "Newcomers",
  "audience": "individuals",
- "updated": "2026-11-06",
+ "updated": "2027-01-02",
  "published": "2026-11-06",
- "lead": "Studying or working in Canada on a temporary permit? You may owe tax here, and you may also be able to get benefits. This guide covers what is different for international students and temporary workers in B.C., from your SIN and work hours to tuition slips and filing your return.",
  "figures_for": "2026",
+ "quick_version": "Your permit doesn't decide your tax. Your ties to Canada, such as a home here, do. If you rent a home and live here all year, you are likely a resident. Residents file a return and can get benefits like the grocery benefit. Full-time students usually pay no tax on scholarships, and unused tuition carries forward. File every year, even with little income.",
  "key_points": [
-  "Your tax residency depends on your ties to Canada, such as a home here, not on your permit type.",
-  "Eligible students can work up to 24 hours a week off campus during classes, and without a weekly limit in scheduled breaks.",
-  "Full-time students usually pay no tax on scholarships, and unused tuition amounts can be carried forward to a year you owe tax.",
-  "Tax residents 19 and older can get the Canada Groceries and Essentials Benefit by applying with Form RC151 and filing each year.",
-  "Temporary residents can get the Canada child benefit after 18 months in Canada, with a valid permit in the 19th month.",
-  "File your 2026 return by April 30, 2027, even with little or no income."
+  "Tax residency depends on your ties to Canada, not on your permit.",
+  "Students can work up to 24 hours a week off campus during classes, with more allowed in scheduled breaks.",
+  "Full-time students usually pay no tax on scholarships, and unused tuition can be carried forward.",
+  "File a return every year to keep benefits coming and keep your tuition on record."
  ],
+ "lead": "Studying or working in Canada on a temporary permit? You may owe tax here, and you may also get benefits. Here is what's different for you in B.C.",
  "sections": [
   {
    "id": "residency",
-   "heading": "Are you a Canadian resident for tax?",
-   "html": "<p>Your study permit or work permit decides whether you can study or work here. It does not decide how Canada taxes you. For tax, what counts is your <strong>residency status</strong>, which the Canada Revenue Agency (CRA) works out from your <strong>residential ties</strong>: the links between your daily life and Canada.</p> <ul> <li><strong>Significant ties</strong> are a home in Canada, a spouse or common-law partner in Canada, or dependants (such as children) in Canada.</li> <li><strong>Secondary ties</strong> include a car or furniture here, a Canadian bank account or credit card, a B.C. driver's licence, memberships in local clubs or religious groups, and provincial health coverage.</li> </ul> <p>Many international students and most work-permit holders who rent a place and live here year-round become <strong>residents</strong> for tax. A resident reports <strong>world income</strong> (income from every country) from the day they settled here. The CRA notes that a student who goes home for long stretches, or lives abroad when not in classes, may not have set up significant ties.</p> <h3>The four possible results</h3> <ul> <li><strong>Resident:</strong> you have significant ties, even if you lived here only part of the year.</li> <li><strong>Non-resident:</strong> no significant ties and fewer than 183 days in Canada in the year. You are taxed only on certain Canadian income, such as pay for work done here.</li> <li><strong>Deemed resident:</strong> no significant ties, but 183 days or more in Canada in a calendar year (and not treated as a resident of your home country under a tax treaty). You report world income for the whole year and pay a federal <strong>surtax</strong> (an extra federal tax) instead of B.C. tax. You can't claim B.C. credits.</li> <li><strong>Deemed non-resident:</strong> you have ties here, but a <strong>tax treaty</strong> (an agreement between two countries that decides which one taxes you) says you are a resident of the other country. Non-resident rules then apply.</li> </ul> <p>Not sure which applies? You can send the CRA <strong>Form NR74</strong>, <em>Determination of Residency Status (entering Canada)</em>, for its opinion. The opinion isn't binding, so the CRA can look at your situation again later. If you are a resident, our <a href=\"/guides/newcomers-tax-guide.html\">first-year guide for newcomers</a> explains your first return, your entry date and property you brought with you.</p>"
+   "heading": "Am I a Canadian resident for tax?",
+   "html": "<p>Your permit doesn't decide how you are taxed. The Canada Revenue Agency (CRA) looks at your <strong>residency status</strong>. That depends on your <strong>residential ties</strong>: the links between your life and Canada (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html\">CRA newcomers page</a>).</p>\n<ul>\n<li><strong>Significant ties</strong> are a home in Canada, a spouse or common-law partner here, or dependants (such as children) here.</li>\n<li><strong>Secondary ties</strong> include a car, a Canadian bank account, a Canadian driver's licence and provincial health coverage.</li>\n</ul>\n<p>If you rent a home and live here through the year, you are likely a <strong>resident</strong>. A resident reports <strong>world income</strong>, meaning income from every country, from the day they settle here (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants/completing-return-newcomers.html\">CRA: completing your return</a>). Income you earned before you arrived is generally not taxed in Canada. With no significant ties and fewer than 183 days here in a year, you are usually a <strong>non-resident</strong> (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/determining-your-residency-status.html\">CRA</a>). If you are a resident, our <a href=\"/guides/newcomers-tax-guide.html\">first-year guide for newcomers</a> walks you through your first return.</p>"
   },
   {
-   "id": "sin-and-work",
-   "heading": "Your SIN, work limits and payroll deductions",
-   "html": "<h3>Your Social Insurance Number</h3> <p>You need a <strong>Social Insurance Number (SIN)</strong>, a nine-digit number from Service Canada, to work and to file a tax return. A SIN given to a temporary resident always starts with <strong>9</strong> and <strong>expires on the same date as your permit</strong>. When you get a new permit with a later date, update your SIN record. If your SIN expires while you are waiting for IRCC to decide on your permit extension, you can keep working until the decision.</p> <h3>How much students can work off campus</h3> <p>Immigration, Refugees and Citizenship Canada (IRCC) sets the work rules, not the CRA. As of its page updated April 15, 2026:</p> <ul> <li>Eligible full-time students can work up to <strong>24 hours a week</strong> off campus during an academic session, counting all jobs together. This applies even if your permit still says 20 hours, as long as you meet the other conditions.</li> <li>During a <strong>scheduled break</strong> set by your school (such as summer, winter break or reading week), there is no weekly limit. If your program has no scheduled breaks, the 24-hour limit applies all year.</li> <li>Your study permit must show work conditions, and you can't work off campus while on an authorized leave from studies.</li> </ul> <div class=\"callout\"><strong>Check IRCC's rules before you take extra shifts.</strong> Working more than you're allowed is an immigration problem, not a tax one, and it can affect your permit. Paying tax on the income doesn't make the work allowed.</div> <h3>What comes off your pay cheque</h3> <p>When you start a job, you fill in a <strong>TD1</strong> form so your employer knows how much income tax to hold back. Your employer also deducts <strong>Canada Pension Plan (CPP)</strong> contributions (from age 18) and <strong>Employment Insurance (EI)</strong> premiums, and adds its own matching share. Being on a temporary permit doesn't exempt you from these. By the end of February, your employer must give you a <strong>T4 slip</strong> showing your pay and deductions for the year. If too much tax was held back, you get it back when you file. Running your own business, or hiring help, works differently: see our <a href=\"/guides/hiring-first-employee-payroll-bc.html\">payroll guide for B.C. employers</a>.</p>"
+   "id": "work-and-pay",
+   "heading": "How many hours can I work, and what comes off my pay?",
+   "html": "<p>You need a <strong>Social Insurance Number (SIN)</strong>, a nine-digit number from Service Canada, to work. A SIN that starts with <strong>9</strong> is for temporary residents. It is valid only until the expiry date on your permit (<a href=\"https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers-sin.html\">Service Canada employer page</a>). When you get a new permit, give it to Service Canada so your SIN record is updated.</p>\n<p>Immigration, Refugees and Citizenship Canada (IRCC) sets the work rules. To work off campus, your study permit must allow it. You must also have started your program, study full time (or part time in your last term) and have a SIN (<a href=\"https://ircc.canada.ca/english/study/study-assess.asp\">IRCC eligibility page</a>).</p>\n<ul>\n<li><strong>During classes:</strong> up to <strong>24 hours a week</strong> off campus.</li>\n<li><strong>During scheduled breaks</strong> (such as summer): you can usually work more than 24 hours a week. IRCC sets conditions on which breaks count, so check its <a href=\"https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=503&amp;top=15\">help centre page</a> first.</li>\n</ul>\n<div class=\"callout\"><strong>Check IRCC's rules before extra shifts.</strong> Working too many hours is an immigration problem, and paying tax on it doesn't fix that.</div>\n<p>Your employer holds back income tax from your pay, based on the <strong>TD1</strong> form you fill in when you start. If too much comes off, you get it back when you file (<a href=\"https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc643/working-canada-temporarily.html\">CRA RC643</a>).</p>"
   },
   {
-   "id": "student-items",
-   "heading": "Scholarships, tuition and money from home",
-   "html": "<h3>Scholarships and bursaries</h3> <p>Scholarships and bursaries from your school are reported on a <strong>T4A slip</strong> (box 105). If you are a <strong>full-time</strong> student in a qualifying post-secondary program, they are usually <strong>not taxable at all</strong>. For part-time students, the tax-free part is limited to tuition and required program materials, plus a <strong>$500</strong> basic exemption. Research grants and postdoctoral fellowships follow different rules.</p> <h3>The tuition tax credit and your T2202</h3> <p>Your college or university gives you a <strong>T2202</strong>, the <em>Tuition and Enrolment Certificate</em>, usually through your student account. It shows the eligible tuition you paid in the calendar year. Fees paid to each school must be more than <strong>$100</strong>. You claim the amount on <strong>Schedule 11</strong> of your return.</p> <p>The tuition amount is a <strong>non-refundable credit</strong>: it lowers tax you owe, but it doesn't pay you cash if you owe nothing. Many international students earn little while studying, so they don't need the credit right away. In that case you can:</p> <ul> <li><strong>Carry it forward</strong> to a later year when you owe tax, such as your first year of full-time work. You must use it in the first year you owe tax.</li> <li><strong>Transfer</strong> up to <strong>$5,000</strong> of the current year's federal amount (less what you used yourself) to a spouse or common-law partner, parent or grandparent. This only helps if that person files a Canadian return and owes Canadian tax, so it rarely helps parents who live abroad. Once an amount is carried forward, it can't be transferred later.</li> </ul> <div class=\"callout\"><strong>File every year, even with no income.</strong> The CRA says that if you are carrying tuition forward and skip filing a return for a year, the amount won't carry forward and you lose it. Each return also keeps your benefits flowing.</div> <p><strong>Illustration (made-up numbers):</strong> Mei pays $20,000 of tuition in 2026 and earns $8,000 from a part-time job. She owes no tax, so her tuition amount is carried forward. In 2028 she starts a full-time job and uses the carried-forward amount to cut her tax that year.</p> <h3>Moving costs</h3> <p>If your T2202 has an amount in <strong>box C</strong> (full-time attendance), you may be able to deduct moving costs. For a move to attend school, the deduction only reduces the taxable part of scholarships, bursaries and research grants. Your new home must be at least <strong>40 kilometres</strong> closer to the school or new job.</p> <h3>Money your family sends you</h3> <p>Most gifts and inheritances aren't taxed in Canada, so money your parents send for fees and rent isn't income. But interest or other income you earn on that money is taxable once you are a resident. If you have bank deposits or investments abroad, see our <a href=\"/guides/newcomers-tax-guide.html\">newcomers guide</a> for foreign income and the T1135 form.</p>"
+   "id": "scholarships-tuition",
+   "heading": "Is my scholarship taxed, and what happens to my tuition?",
+   "html": "<p>Your school reports scholarships and bursaries on a <strong>T4A slip</strong>. If you are a <strong>full-time</strong> student in a qualifying post-secondary program, they are generally <strong>not taxed</strong>. Part-time students can exclude their tuition and required program materials, plus $500; anything above that is taxable (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-13000-other-income/line-13010-scholarships-fellowships-bursaries-artists-project-grants-awards.html\">CRA scholarships page</a>).</p>\n<p>Your school also gives you a <strong>T2202</strong>, the tuition slip. Fees paid to each school must be more than $100. The tuition amount is a <strong>non-refundable credit</strong>. It cuts tax you owe, but isn't paid out as cash (<a href=\"https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/p105/p105-students-income-tax.html\">CRA guide P105 for 2026</a>).</p>\n<p>If you owe no tax while studying, you can <strong>carry the amount forward</strong> to a later year when you do. You can also <strong>transfer</strong> up to $5,000 of this year's federal amount, minus what you used, to a spouse or partner, parent or grandparent. That only helps if they pay Canadian tax, so it rarely helps parents abroad. An amount you carry forward can't be transferred later (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-2-students/income-tax-folio-s1-f2-c2-tuition-tax-credit.html\">CRA tuition credit folio</a>).</p>\n<p><strong>For example</strong> (made-up numbers): Arjun pays $20,000 of tuition in 2026 and earns $8,000 from a part-time job. He owes no tax, so the $20,000 tuition amount is carried forward. In 2028 he starts a full-time job and uses it to lower his tax that year. He files a return with his T2202 every year, so the CRA keeps track of it.</p>"
   },
   {
-   "id": "benefits",
-   "heading": "Benefits you may be able to get",
-   "html": "<p>Benefits are paid by the CRA based on your tax return. Being a temporary resident doesn't rule you out, but each benefit has its own rules.</p> <table> <thead><tr><th>Benefit</th><th>Can students and temporary workers get it?</th><th>How</th></tr></thead> <tbody> <tr><td>Canada Groceries and Essentials Benefit (formerly the GST/HST credit)</td><td>Yes, if you are a tax resident, 19 or older, and your income is low or modest</td><td>Form RC151 in your first year, then file a return every year</td></tr> <tr><td>Canada child benefit (CCB)</td><td>Yes, for children under 18, once you have lived in Canada for 18 months and hold a valid permit in the 19th month</td><td>Forms RC66 and RC66SCH</td></tr> <tr><td>B.C. family benefit</td><td>Yes, if your child is registered for the CCB</td><td>Automatic, paid with the CCB</td></tr> <tr><td>Canada carbon rebate</td><td>No. It is closed, and it was never paid in B.C.</td><td>Not applicable</td></tr> <tr><td>B.C. climate action tax credit</td><td>No. B.C. cancelled it, with the final payment in April 2025</td><td>Not applicable</td></tr> </tbody> </table> <h3>Canada Groceries and Essentials Benefit (CGEB)</h3> <p>The CGEB is a tax-free payment made four times a year to people with low and modest incomes. It replaced the GST/HST credit. You must be a resident for tax at the end of the month before, and at the start of the month of, each payment. For the current period, payments are scheduled for <strong>July 5, 2026</strong>, <strong>October 5, 2026</strong>, <strong>January 5, 2027</strong> and <strong>April 5, 2027</strong>, based on your 2025 return. In the year you become a resident, apply with <strong>Form RC151</strong>. After that, filing your return each year is how you keep getting it. Budget 2026, tabled on November 5, 2026, proposes a one-time extra CGEB payment in early 2027; see <a href=\"/news/federal-budget-2026-what-it-means-for-you-november-2026.html\">our Budget 2026 article</a>.</p> <h3>Canada child benefit and the B.C. family benefit</h3> <p>The <strong>Canada child benefit (CCB)</strong> is a tax-free monthly payment for children under 18. If you or your spouse is a temporary resident, you qualify only after living in Canada for the <strong>previous 18 months</strong>, and you must hold a valid permit in the <strong>19th month</strong>. A permit marked \"does not confer status\" doesn't count. Once your child is registered for the CCB, the <strong>B.C. family benefit</strong> is added to the same monthly payment. Our <a href=\"/guides/canada-child-benefit-bc-family-benefits-guide.html\">CCB and B.C. family benefits guide</a> has the details.</p> <p>If you are not a resident of Canada for tax, you can't get the CGEB.</p>"
+   "id": "benefits-health",
+   "heading": "Which benefits can I get, and do I need MSP?",
+   "html": "<p>The CRA pays benefits based on your tax return. A temporary permit doesn't rule you out.</p>\n<ul>\n<li><strong>Canada Groceries and Essentials Benefit (CGEB):</strong> tax-free quarterly payments for people with low and modest incomes. It replaced the GST/HST credit in July 2026 (<a href=\"https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit.html\">CRA CGEB page</a>). You must be 19 or older and a resident for tax (<a href=\"https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit/who-eligible.html\">who is eligible</a>). In your first year as a resident, apply with <strong>Form RC151</strong>. After that, filing your return each year keeps it coming (<a href=\"https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit/get-benefit.html\">how to get it</a>). A single person can get up to $679 a year (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html\">CRA</a>). See our <a href=\"/news/grocery-benefit-supplement-now-law-january-2027-december-2026.html\">latest news on the grocery benefit</a>.</li>\n<li><strong>Canada child benefit (CCB):</strong> a tax-free monthly payment for children under 18. A temporary resident must have lived in Canada for the previous 18 months and hold a valid permit in the 19th month. Apply with <strong>Form RC66</strong>. The <strong>B.C. family benefit</strong> is added to the same payment (<a href=\"https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html\">CRA CCB booklet</a>). Our <a href=\"/guides/canada-child-benefit-bc-family-benefits-guide.html\">CCB and B.C. family benefits guide</a> has more.</li>\n</ul>\n<p><strong>B.C. health coverage.</strong> Is your study permit valid for six months or more? Then you must enrol in the <strong>Medical Services Plan (MSP)</strong>, B.C.'s health insurance, and pay a monthly health fee (<a href=\"https://www2.gov.bc.ca/gov/content/health/accessing-health-care/health-fee-international-students/pay\">B.C.</a>). Coverage doesn't start right away, so keep private health insurance until it does (<a href=\"https://www2.gov.bc.ca/gov/content/health/accessing-health-care/health-fee-international-students\">B.C. health fee page</a>).</p>"
   },
   {
-   "id": "health-fee",
-   "heading": "B.C. health coverage for students",
-   "html": "<p>B.C.'s <strong>Medical Services Plan (MSP)</strong> is the provincial health insurance that pays for doctor visits and hospital care. It isn't a tax, but it is a monthly cost that many students don't plan for.</p> <ul> <li>If your study permit is valid for <strong>six months or longer</strong> and you are in B.C. for at least six months of the year, enrolling in MSP is <strong>mandatory</strong>.</li> <li>Each international student pays a health fee of <strong>$75 a month</strong>, whatever their income.</li> <li>Coverage starts after a waiting period: the rest of the month you arrive plus two more months. Keep private health insurance until then.</li> <li>A spouse without their own study permit doesn't pay the student fee. A family member with their own study permit of six months or more pays it too.</li> </ul> <p>Apply as soon as you arrive. Work-permit holders should check their own MSP eligibility, as the student fee rules apply to study permit holders.</p>"
+   "id": "checklist",
+   "heading": "Checklist: before you file",
+   "html": "<ul>\n<li><strong>File every year</strong>, even with little or no income. It keeps benefits coming and records your tuition (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/students.html\">CRA students page</a>).</li>\n<li><strong>Meet the deadline.</strong> If you arrived in 2026, your first return is due April 30, 2027 (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html\">CRA</a>). See our guide <a href=\"/guides/when-is-my-tax-return-due-canada.html\">When is my tax return due?</a></li>\n<li><strong>Gather your slips:</strong> T4, T4A and T2202, plus records of any income from abroad.</li>\n<li><strong>Update your SIN</strong> each time you get a new permit.</li>\n<li><strong>Mark the date</strong> you pass 18 months in Canada if you have children, and apply for the CCB.</li>\n</ul>"
   },
   {
-   "id": "filing",
-   "heading": "Filing your return",
-   "html": "<p>Your 2026 return is due on <strong>April 30, 2027</strong>, and any balance owing is due the same day. If you or your spouse or common-law partner are self-employed, you have until <strong>June 15, 2027</strong> to file, but tax owing is still due April 30, 2027.</p> <p>File even if you earned little or nothing. A return is how you:</p> <ul> <li>get back extra tax your employer held back;</li> <li>keep CGEB payments and child benefits coming;</li> <li>record your tuition amount so it can be carried forward.</li> </ul> <p>Gather your T4 slips, T4A slips, your T2202, and records of any income from outside Canada. The CRA aims to send your <strong>notice of assessment</strong> (its summary of your return) about two weeks after you file online, or about eight weeks for paper. Save a copy, as you may be asked for it later. Our guide to <a href=\"/guides/often-missed-tax-credits.html\">often-missed tax credits</a> lists other amounts worth checking.</p> <h3>When you finish your studies or leave</h3> <p>Moving from a study permit to a work permit doesn't change your tax status by itself: your ties to Canada do. If you leave Canada for good, you may stop being a resident on your departure date. You'll file a final return and tell the CRA, so benefits stop on time. Our <a href=\"/guides/leaving-canada-tax-guide.html\">guide to leaving Canada</a> covers the steps.</p>"
+   "id": "official-sources",
+   "heading": "Official sources: read the full rules",
+   "html": "<ul><li><a href=\"https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html\">CRA: Newcomers to Canada</a></li><li><a href=\"https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/p105/p105-students-income-tax.html\">CRA: Students and income tax (P105)</a></li><li><a href=\"https://ircc.canada.ca/english/study/study-assess.asp\">IRCC: Work off campus</a></li><li><a href=\"https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit/get-benefit.html\">CRA: Grocery benefit, how to get it</a></li><li><a href=\"https://www2.gov.bc.ca/gov/content/health/accessing-health-care/health-fee-international-students/pay\">B.C.: Health fee for students</a></li></ul>"
   },
   {
-   "id": "common-mistakes",
-   "heading": "Common mistakes to avoid",
-   "html": "<ol> <li><strong>Assuming a temporary permit means you're not a tax resident.</strong> Your ties decide it, not your permit.</li> <li><strong>Not filing because your income was low.</strong> You can miss benefits and refunds, and the CRA warns you can lose tuition carried forward.</li> <li><strong>Forgetting the T2202.</strong> Download it from your school's student portal every year.</li> <li><strong>Expecting your parents abroad to use your tuition transfer.</strong> It only helps someone who owes Canadian tax.</li> <li><strong>Letting your SIN lapse.</strong> Update your SIN record whenever you get a new permit.</li> <li><strong>Working past your permitted hours.</strong> Check IRCC's current rules, especially between breaks and classes.</li> <li><strong>Applying for child benefits too early, or not at all.</strong> Note the date you'll pass 18 months in Canada and apply then.</li> <li><strong>Leaving out income from abroad.</strong> Once you are a resident, interest, rent or other income earned outside Canada belongs on your return.</li> </ol>"
+   "id": "residency-forms",
+   "heading": "Residency types, forms and line numbers",
+   "deeper": true,
+   "html": "<p><strong>Deemed resident.</strong> With no significant ties but 183 days or more in Canada in a year, you are a <strong>deemed resident</strong>. You report world income for the year and pay a federal <strong>surtax</strong> (an extra tax) instead of provincial tax (<a href=\"https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc643/working-canada-temporarily.html\">CRA RC643</a>).</p>\n<p><strong>Deemed non-resident.</strong> If you have ties here, but a <strong>tax treaty</strong> (an agreement between two countries) makes you a resident of the other country, non-resident rules apply (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/determining-your-residency-status.html\">CRA residency page</a>).</p>\n<p><strong>Ask the CRA.</strong> Send <strong>Form NR74</strong> for the CRA's opinion on your status when entering Canada. The opinion isn't binding.</p>\n<p><strong>Forms and lines.</strong> Scholarships are in box 105 of the T4A. Subtract your exemption and report any rest on line 13010. Tuition is worked out on <strong>Schedule 11</strong>. File Schedule 11 even with no tax owing, so the CRA can update your unused amount. A student with only a study permit and no SIN can ask for an individual tax number with <strong>Form T1261</strong> (<a href=\"https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/p105/p105-students-income-tax.html\">P105</a>).</p>\n<p><strong>Moving costs.</strong> If you moved at least 40 km closer to your school, you can deduct moving costs only from the taxable part of scholarships, bursaries and research grants.</p>"
+  },
+  {
+   "id": "edge-cases",
+   "heading": "Permits, extensions and children's benefits",
+   "deeper": true,
+   "html": "<p><strong>Permits marked \"does not confer status\".</strong> This kind of permit doesn't count for the CCB. Your application then only registers your child for the CGEB and other CRA programs, and you reapply once you meet all the conditions. Newcomers who became residents in the last 2 years also send <strong>Form RC66SCH</strong> (<a href=\"https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html\">T4114</a>).</p>\n<p><strong>Waiting on an extension.</strong> If you applied to extend your permit before it expired, you have <strong>maintained status</strong>. You can keep working under the same conditions while IRCC decides (<a href=\"https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers-sin.html\">Service Canada</a>). The CRA says you may also stay eligible for the CCB until a decision. Send the CRA your renewed permit (<a href=\"https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html\">CRA</a>).</p>"
   }
  ],
- "cta_heading": "Studying or working in Canada on a permit?",
- "cta_text": "We help international students and temporary workers confirm their residency status, apply for benefits, claim tuition and scholarship amounts correctly and file on time each year.",
+ "cta_heading": "On a study or work permit? We can help",
+ "cta_text": "We confirm your residency status, apply for the grocery benefit and child benefits, claim your scholarships and T2202 tuition correctly, and file your return on time each year. Book a free consultation or write to us.",
  "sources": [
   {
-   "title": "Taxes for international students studying in Canada (CRA)",
-   "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/international-students-studying-canada.html"
+   "title": "Newcomers to Canada and the CRA (CRA)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html"
+  },
+  {
+   "title": "Completing your return for newcomers (CRA)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants/completing-return-newcomers.html"
+  },
+  {
+   "title": "Determining your residency status (CRA)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/determining-your-residency-status.html"
   },
   {
    "title": "Working in Canada temporarily, RC643 (CRA)",
    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc643/working-canada-temporarily.html"
   },
   {
-   "title": "Deemed residents of Canada (CRA)",
-   "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/deemed-residents.html"
+   "title": "Can I work as many hours as I want if I'm eligible to work off campus? (IRCC Help Centre)",
+   "url": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=503&top=15"
   },
   {
-   "title": "SIN for temporary residents in Canada (Service Canada)",
-   "url": "https://www.canada.ca/en/employment-social-development/services/sin/temporary-residents.html"
+   "title": "Find out if you can work off campus as an international student (IRCC)",
+   "url": "https://ircc.canada.ca/english/study/study-assess.asp"
   },
   {
-   "title": "Work off campus as an international student (IRCC)",
-   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html"
-  },
-  {
-   "title": "Starting to work (CRA)",
-   "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/educational-programs/starting-work.html"
+   "title": "Employer information: Social Insurance Number (Service Canada)",
+   "url": "https://www.canada.ca/en/employment-social-development/programs/ei/ei-list/ei-employers-sin.html"
   },
   {
    "title": "Line 13010: Taxable scholarships, fellowships, bursaries and artists' project grants (CRA)",
    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-13000-other-income/line-13010-scholarships-fellowships-bursaries-artists-project-grants-awards.html"
   },
   {
-   "title": "Line 32300: Your federal tuition amount (CRA)",
-   "url": "https://www.canada.ca/line-32300"
-  },
-  {
-   "title": "Eligible tuition fees (CRA)",
-   "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-32300-your-tuition-education-textbook-amounts/eligible-tuition-fees.html"
-  },
-  {
-   "title": "Transferring and carrying forward tuition amounts (CRA)",
-   "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-32300-your-tuition-education-textbook-amounts/transferring-carrying-forward-amounts.html"
-  },
-  {
-   "title": "P105, Students and income tax (CRA)",
+   "title": "P105, Students and income tax 2026 (CRA)",
    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/p105/p105-students-income-tax.html"
   },
   {
-   "title": "Amounts that are not reported or taxed (CRA)",
-   "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/amounts-that-taxed.html"
+   "title": "Income Tax Folio S1-F2-C2, Tuition tax credit (CRA)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-2-students/income-tax-folio-s1-f2-c2-tuition-tax-credit.html"
   },
   {
-   "title": "Canada Groceries and Essentials Benefit, RC4210 (CRA)",
-   "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4210/canada-groceries-essentials-benefit.html"
+   "title": "Canada Groceries and Essentials Benefit (CRA)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit.html"
   },
   {
-   "title": "Canada child benefit: who can apply (CRA)",
-   "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/who-apply.html"
+   "title": "Canada Groceries and Essentials Benefit: who is eligible (CRA)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit/who-eligible.html"
   },
   {
-   "title": "B.C. family benefit (Government of British Columbia)",
-   "url": "https://www2.gov.bc.ca/gov/content/family-social-supports/affordability/family-benefit"
+   "title": "Canada Groceries and Essentials Benefit: how to get the benefit (CRA)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit/get-benefit.html"
   },
   {
-   "title": "Closed: Canada Carbon Rebate for individuals (CRA)",
-   "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-carbon-rebate.html"
+   "title": "Canada child benefit, T4114 (CRA)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html"
   },
   {
-   "title": "B.C. ends consumer carbon tax and climate action tax credit (BC Gov News, March 31, 2025)",
-   "url": "https://news.gov.bc.ca/releases/2025FIN0014-000280"
+   "title": "Students and the CRA (CRA)",
+   "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/students.html"
+  },
+  {
+   "title": "Paying your health fee (Government of British Columbia)",
+   "url": "https://www2.gov.bc.ca/gov/content/health/accessing-health-care/health-fee-international-students/pay"
   },
   {
    "title": "Health fee for international students (Government of British Columbia)",
    "url": "https://www2.gov.bc.ca/gov/content/health/accessing-health-care/health-fee-international-students"
-  },
-  {
-   "title": "2027 tax deadlines for businesses and self-employed individuals (Government of Canada)",
-   "url": "https://www.canada.ca/en/services/taxes/resources-for-small-and-medium-businesses/2026-tax-deadlines-canadian-businesses-self-employed-individuals.html"
   }
  ]
 }
