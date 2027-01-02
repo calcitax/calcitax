@@ -303,6 +303,21 @@
       "answer_key_notes": "Tax on $845,000 = $14,900. Full exemption at this value = $8,000 x (860,000-845,000)/25,000 = $4,800; Jaspreet's 50% share = $2,400; payable $12,500. Residency: 12 months in B.C. before registration met (March 2025 to March 2027); PR; never owned anywhere. Mother not eligible. Move in within 92 days, occupy to first anniversary; keep move-in evidence; lawyer applies exemption on return.",
       "answered": "no",
       "notes": "India comparison omitted (no official Indian page read)."
+    },
+    {
+      "date": "2027-01-01",
+      "area": "personal tax",
+      "topic": "2026 return deadlines: April 30 filing and payment, June 15 filing for self-employed and their spouse, 7% Q1 2027 interest compounded daily, late-filing penalty 5%+1%/month (repeat 10%+2%/month)",
+      "level": "core",
+      "official_sources": [
+        "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-150.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/important-dates-individuals.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/interest-penalties/late-filing-penalty.html",
+        "https://www.canada.ca/en/revenue-agency/services/tax/prescribed-interest-rates/2027-q1.html"
+      ],
+      "question": "Raj (salaried, owes ~$1,500) and Simran (self-employed, owes ~$4,000) plan to file both returns June 15, 2027 and pay then. Deadlines, cost of their plan, advice?",
+      "answer_key_notes": "Both may file by June 15, 2027 (spouse of self-employed, ITA 150(1)(d)(ii)). Both must pay by April 30, 2027; interest 7% (Q1 2027 rate, changes quarterly) compounded daily from May 1 on about $5,500 combined; no late-filing penalty if filed by June 15. Advise paying an estimate by April 30.",
+      "answered": "no"
     }
   ]
 }
